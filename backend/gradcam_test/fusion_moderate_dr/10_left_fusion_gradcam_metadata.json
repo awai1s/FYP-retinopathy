@@ -1,0 +1,60 @@
+{
+  "method": "Fusion-aware Grad-CAM",
+  "model": "BRSET Late Fusion V3 image branch \u2014 EfficientNet-B3",
+  "target_layer": "features[-1]",
+  "target_grade": 2,
+  "target_class": "Moderate DR",
+  "reconstructed_final_predicted_grade": 2,
+  "reconstructed_final_predicted_class": "Moderate DR",
+  "raw_image_probabilities": {
+    "No DR": 0.7529345750808716,
+    "Mild DR": 0.055414073169231415,
+    "Moderate DR": 0.14525648951530457,
+    "Severe DR": 0.02785324677824974,
+    "Proliferative DR": 0.018541725352406502
+  },
+  "image_calibrated_probabilities": {
+    "No DR": 0.3784586191177368,
+    "Mild DR": 0.16463017463684082,
+    "Moderate DR": 0.34256741404533386,
+    "Severe DR": 0.07546409219503403,
+    "Proliferative DR": 0.03887968510389328
+  },
+  "fixed_clinical_probabilities": {
+    "No DR": 0.957085,
+    "Mild DR": 0.015571,
+    "Moderate DR": 0.01586,
+    "Severe DR": 0.003471,
+    "Proliferative DR": 0.008013
+  },
+  "pre_boost_fused_probabilities": {
+    "No DR": 0.41317620873451233,
+    "Mild DR": 0.155686616897583,
+    "Moderate DR": 0.32296496629714966,
+    "Severe DR": 0.07114450633525848,
+    "Proliferative DR": 0.03702768310904503
+  },
+  "reconstructed_final_probabilities": {
+    "No DR": 0.2715873420238495,
+    "Mild DR": 0.20467062294483185,
+    "Moderate DR": 0.42458009719848633,
+    "Severe DR": 0.07482308149337769,
+    "Proliferative DR": 0.024338889867067337
+  },
+  "expected_mongodb_final_probabilities": {
+    "No DR": 0.27158827158827165,
+    "Mild DR": 0.2046702046702047,
+    "Moderate DR": 0.4245794245794246,
+    "Severe DR": 0.07482307482307483,
+    "Proliferative DR": 0.02433902433902434
+  },
+  "max_raw_image_probability_difference_vs_original_predictor": 0.0,
+  "max_final_probability_difference_vs_rounded_mongodb_record": 9.295644221585242e-07,
+  "fusion_alpha_image_weight": 0.94,
+  "clinical_branch_held_fixed": true,
+  "interpretation_note": "This Grad-CAM differentiates the selected final V3 class probability through the image branch while holding the recorded CatBoost clinical probabilities fixed. It is an image-side, conditional explanation of the fused score, not a standalone explanation of CatBoost, lesion segmentation, or a clinical finding.",
+  "source_image": "F:\\Fyp retinopathy\\BRSET_LateFusion_V3_Integration_Package\\Test images\\10_left.jpeg",
+  "clinical_probabilities_source_file": "F:\\Fyp retinopathy\\backend\\10_left_clinical_probabilities.json",
+  "overlay_file": "F:\\Fyp retinopathy\\backend\\gradcam_test\\fusion_moderate_dr\\10_left_fusion_gradcam_overlay.png",
+  "heatmap_file": "F:\\Fyp retinopathy\\backend\\gradcam_test\\fusion_moderate_dr\\10_left_fusion_gradcam_heatmap.png"
+}

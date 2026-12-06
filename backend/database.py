@@ -427,7 +427,7 @@ def init_db() -> Database:
             url,
             serverSelectionTimeoutMS=10000,
             connectTimeoutMS=10000,
-            socketTimeoutMS=10000,
+            socketTimeoutMS=config.MONGODB_SOCKET_TIMEOUT_MS,
         )
         # Verify connection
         client.admin.command("ping")

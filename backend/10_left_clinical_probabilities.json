@@ -1,0 +1,17 @@
+{
+  "clinical_probabilities": {
+    "No DR": 0.957085,
+    "Mild DR": 0.015571,
+    "Moderate DR": 0.015860,
+    "Severe DR": 0.003471,
+    "Proliferative DR": 0.008013
+  },
+  "expected_final_probabilities": {
+    "No DR": 0.271588,
+    "Mild DR": 0.204670,
+    "Moderate DR": 0.424579,
+    "Severe DR": 0.074823,
+    "Proliferative DR": 0.024339
+  },
+  "expected_predicted_grade": 2
+}

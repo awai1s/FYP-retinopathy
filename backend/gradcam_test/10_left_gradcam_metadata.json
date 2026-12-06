@@ -1,0 +1,21 @@
+{
+  "method": "Grad-CAM",
+  "model": "BRSET Late Fusion V3 image branch \u2014 EfficientNet-B3",
+  "target_layer": "features[-1]",
+  "target_grade": 2,
+  "target_class": "Moderate DR",
+  "image_branch_argmax_grade": 0,
+  "image_branch_argmax_class": "No DR",
+  "image_branch_probabilities": {
+    "No DR": 0.7529345750808716,
+    "Mild DR": 0.055414073169231415,
+    "Moderate DR": 0.14525648951530457,
+    "Severe DR": 0.02785324677824974,
+    "Proliferative DR": 0.018541725352406502
+  },
+  "gradcam_forward_max_probability_difference": 0.0,
+  "source_image": "F:\\Fyp retinopathy\\BRSET_LateFusion_V3_Integration_Package\\Test images\\10_left.jpeg",
+  "overlay_file": "F:\\Fyp retinopathy\\backend\\gradcam_test\\10_left_gradcam_overlay.png",
+  "heatmap_file": "F:\\Fyp retinopathy\\backend\\gradcam_test\\10_left_gradcam_heatmap.png",
+  "interpretation_note": "This visualization highlights image regions that influenced the selected EfficientNet-B3 class score. It is not lesion segmentation, a clinical finding, or an explanation of the CatBoost clinical branch."
+}

@@ -847,12 +847,6 @@ def build_pdf_bytes(
             image.hAlign = "CENTER"
             story.append(image)
             story.append(Spacer(1, 2 * mm))
-            story.append(
-                Paragraph(
-                    xml_escape(_label(language, "Highlighted regions show areas that most influenced the model output.", "نمایاں حصے وہ علاقے دکھاتے ہیں جنہوں نے ماڈل کے نتیجے پر زیادہ اثر ڈالا۔")),
-                    styles["small"],
-                )
-            )
         except Exception:
             context.gradcam_bytes = None
     if not context.gradcam_bytes:
@@ -999,7 +993,7 @@ def generate_or_get_report(
             },
             sort=[("created_at", -1)],
         )
-        if existing:
+        if existing and str(existing.get("gradCamFileId") or "") == str(prediction.get("gradCamFileId") or ""):
             return _report_metadata(existing, reused=True)
 
     now = datetime.utcnow()
@@ -1009,6 +1003,7 @@ def generate_or_get_report(
         "reportKind": PDF_REPORT_KIND,
         "patientId": patient_id,
         "predictionId": prediction_id,
+        "gradCamFileId": str(prediction.get("gradCamFileId") or ""),
         "language": language,
         "generatedByUserId": str(generated_by_user_id),
         "generatedByRole": generated_by_role,
@@ -1101,3 +1096,5 @@ def generate_or_get_report(
             {"$set": {"status": "Failed", "updated_at": datetime.utcnow(), "generationError": str(exc)[:500]}},
         )
         raise
+
+# gradcam_caption_removed_for_image_only_display

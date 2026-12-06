@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import logging
 from pathlib import Path
 
 from bson import ObjectId
 from fastapi import HTTPException, UploadFile
 from gridfs import GridFS, NoFile
+from pymongo.errors import PyMongoError
 
 import config
 from database import get_db
@@ -18,6 +20,7 @@ ALLOWED_TYPES = {
     "application/pdf": {".pdf"},
 }
 MAX_SIZE = config.UPLOAD_MAX_MB * 1024 * 1024
+logger = logging.getLogger(__name__)
 
 
 def get_fs():
@@ -58,7 +61,14 @@ def upload_file_to_gridfs(file: UploadFile) -> str:
         raise HTTPException(status_code=400, detail="Uploaded file content does not match its declared type")
 
     fs = get_fs()
-    file_id = fs.put(content, filename=filename, content_type=content_type)
+    try:
+        file_id = fs.put(content, filename=filename, content_type=content_type)
+    except PyMongoError as exc:
+        logger.warning("Document storage upload failed: %s", exc)
+        raise HTTPException(
+            status_code=503,
+            detail="Document storage is temporarily unavailable. Please try uploading again.",
+        ) from exc
     return str(file_id)
 
 

@@ -1,16 +1,22 @@
 from datetime import date, datetime, timedelta
 import math
+import logging
+import base64
 import re
 from typing import Literal, Optional
 
 from bson import ObjectId
+from gridfs import GridFS
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
 from pydantic import BaseModel, Field
 
 from database import get_db
 from dependencies import RoleChecker, get_current_user
 from models import PatientProfileUpdate
-from storage import upload_file_to_gridfs
+from storage import get_file_from_gridfs, upload_file_to_gridfs
+
+logger = logging.getLogger(__name__)
+
 
 router = APIRouter(
     prefix="/api/patient",
@@ -1703,6 +1709,81 @@ def patient_history(current_user: dict = Depends(get_current_user)):
     return {"history": unique}
 
 
+
+def _available_brset_clinical_data(db, current_user: dict) -> Optional[dict]:
+    """Return only explicit, supported patient age/sex values for BRSET V3.
+
+    Diabetes duration and insulin are intentionally omitted because the current
+    patient profile schema does not guarantee those fields.
+    """
+    patient_id = current_user["_id"]
+    profile = db["patient_profiles"].find_one(
+        {"userId": patient_id}, {"age": 1, "gender": 1}
+    ) or {}
+
+    raw_age = profile.get("age")
+    if raw_age in (None, ""):
+        raw_age = current_user.get("age")
+
+    patient_age = None
+    try:
+        parsed_age = float(raw_age)
+        if math.isfinite(parsed_age) and 0 <= parsed_age <= 120:
+            patient_age = parsed_age
+    except (TypeError, ValueError):
+        pass
+
+    raw_gender = profile.get("gender")
+    if raw_gender in (None, ""):
+        raw_gender = current_user.get("gender")
+
+    patient_sex = None
+    if raw_gender not in (None, ""):
+        normalized_gender = str(raw_gender).strip().lower()
+        if normalized_gender in {"male", "m"}:
+            patient_sex = "male"
+        elif normalized_gender in {"female", "f"}:
+            patient_sex = "female"
+        elif normalized_gender in {"1", "1.0"}:
+            patient_sex = 1
+        elif normalized_gender in {"2", "2.0"}:
+            patient_sex = 2
+
+    clinical_data = {}
+    if patient_age is not None:
+        clinical_data["patient_age"] = patient_age
+    if patient_sex is not None:
+        clinical_data["patient_sex"] = patient_sex
+
+    return clinical_data or None
+
+
+def _brset_screening_recommendations(stage: str) -> list[str]:
+    """Existing app-level stage guidance; these are not model-generated."""
+    label = str(stage or "").lower()
+    if any(term in label for term in ("proliferative", "severe", "pdr")):
+        return [
+            "Arrange prompt ophthalmology review.",
+            "Maintain strict diabetes, blood-pressure, and lipid control with your treating clinician.",
+            "Seek urgent assessment if there is sudden vision change, flashes, floaters, or eye pain.",
+        ]
+    if "moderate" in label:
+        return [
+            "Schedule ophthalmology/retina follow-up according to the clinician's recommended interval.",
+            "Optimize glucose and blood-pressure control and continue prescribed medicines.",
+            "Repeat retinal screening as advised by your eye-care professional.",
+        ]
+    if "mild" in label:
+        return [
+            "Continue regular diabetic eye examinations.",
+            "Maintain glucose, blood-pressure, and lipid control.",
+            "Return earlier if vision changes occur.",
+        ]
+    return [
+        "Continue routine diabetic retinal screening at the interval recommended by your clinician.",
+        "Maintain good glucose, blood-pressure, and medication control.",
+    ]
+
 # ─── Phase 7: Patient document upload / retinal-screening submission ───────────
 @router.post("/upload")
 def patient_upload_report(
@@ -1712,17 +1793,12 @@ def patient_upload_report(
     file: UploadFile = File(...),
     current_user: dict = Depends(get_current_user),
 ):
-    """Store ordinary documents as reports and retinal images as predictions.
+    """Store documents normally and run BRSET V3 for retinal-image uploads.
 
-    Phase 7 deliberately creates only the prediction *contract*. The AI model is
-    not invoked here. A retinal image is persisted in GridFS and a Pending
-    prediction record is created so a later model worker can update that exact
-    document through Pending -> Processing -> Completed.
-
-    `uploadType` is optional for backward compatibility. New clients should send
-    either `retinal_image` or `document`. If it is omitted, only an image whose
-    report type explicitly looks like a retinal/fundus screening is treated as a
-    screening. Other images remain normal documents.
+    Retinal images retain the existing GridFS file and MongoDB prediction ID.
+    The prediction is updated in place through Pending -> Processing ->
+    Completed/Failed. Inference runs synchronously in this sync route's worker
+    thread, so a process restart cannot silently discard an enqueued task.
     """
     normalized_upload_type = str(uploadType or "").strip().lower().replace("-", "_")
     content_type = str(file.content_type or "").strip().lower()
@@ -1753,7 +1829,7 @@ def patient_upload_report(
             detail="Retinal screening requires a JPEG or PNG fundus image",
         )
 
-    # Existing storage helper keeps the current MIME allow-list and 5 MB limit.
+    # Keep the current upload validation, file-size policy, and GridFS storage.
     file_id = upload_file_to_gridfs(file)
     db = get_db()
     now = datetime.utcnow()
@@ -1767,11 +1843,17 @@ def patient_upload_report(
             "contentType": content_type or "image/jpeg",
             "source": "PatientUpload",
             "status": "Pending",
-            # Reserved model-output fields. A future model worker updates these
-            # on this same prediction document instead of creating a new record.
             "stage": None,
+            "diagnosis": None,
             "confidence": None,
             "riskScore": None,
+            "riskLevel": None,
+            "predictedGrade": None,
+            "probabilities": None,
+            "imageCalibratedProbabilities": None,
+            "clinicalProbabilities": None,
+            "inferenceMode": None,
+            "modelVersion": None,
             "findings": [],
             "recommendations": [],
             "gradCam": None,
@@ -1779,16 +1861,143 @@ def patient_upload_report(
             "created_at": now,
             "updated_at": now,
         }
-        result = db["predictions"].insert_one(prediction_doc)
-        prediction_id = str(result.inserted_id)
+        inserted = db["predictions"].insert_one(prediction_doc)
+        prediction_id = str(inserted.inserted_id)
+        prediction_filter = {
+            "_id": inserted.inserted_id,
+            "patientId": patient_id,
+        }
+
+        try:
+            db["predictions"].update_one(
+                prediction_filter,
+                {"$set": {"status": "Processing", "updated_at": datetime.utcnow()}},
+            )
+
+            # Retrieve the just-uploaded file from GridFS. The patient route is
+            # authenticated and this file ID was created by this same request.
+            grid_out, stored_filename, stored_content_type = get_file_from_gridfs(file_id)
+            image_bytes = grid_out.read()
+            if not image_bytes:
+                raise ValueError("Stored retinal image is empty")
+
+            clinical_data = _available_brset_clinical_data(db, current_user)
+
+            # Lazy import keeps non-screening API startup independent of model
+            # initialization. The service verifies model hashes on first use.
+            from dr_model_service import predict_retinal_image
+
+            model_result = predict_retinal_image(
+                image_bytes,
+                clinical_data=clinical_data,
+            )
+
+            stage = str(model_result["class_name"])
+            confidence_percent = str(model_result["confidence_percent"])
+            completed_at = datetime.utcnow()
+
+            update_result = db["predictions"].update_one(
+                prediction_filter,
+                {
+                    "$set": {
+                        "status": "Completed",
+                        "stage": stage,
+                        "diagnosis": stage,
+                        "predictedGrade": int(model_result["predicted_grade"]),
+                        # Frontend expects percentage units, e.g. "43.15%".
+                        "confidence": confidence_percent,
+                        "riskScore": None,
+                        "riskLevel": None,
+                        "probabilities": model_result["probabilities"],
+                        "imageCalibratedProbabilities": model_result[
+                            "image_calibrated_probabilities"
+                        ],
+                        "clinicalProbabilities": model_result[
+                            "clinical_probabilities"
+                        ],
+                        "inferenceMode": model_result["mode"],
+                        "modelVersion": model_result["model_version"],
+                        "clinicalFieldsUsed": sorted((clinical_data or {}).keys()),
+                        # The classifier does not produce lesion findings or Grad-CAM.
+                        "findings": [],
+                        "recommendations": _brset_screening_recommendations(stage),
+                        "recommendationSource": "application_stage_guidance",
+                        "gradCam": None,
+                        "processingError": None,
+                        "completed_at": completed_at,
+                        "updated_at": completed_at,
+                    }
+                },
+            )
+            if update_result.matched_count != 1:
+                raise RuntimeError("Prediction record could not be updated after inference")
+
+            # Optional explainability: run Grad-CAM after the prediction is safely
+            # committed. Any Grad-CAM failure must not change screening status.
+            try:
+                from gradcam_service import generate_gradcam_overlay
+
+                gradcam_result = generate_gradcam_overlay(
+                    image_bytes=image_bytes,
+                    filename=file.filename or "retinal-fundus-image.jpg",
+                    model_result=model_result,
+                )
+                if gradcam_result and gradcam_result.get("image_bytes"):
+                    gradcam_file_id = GridFS(db).put(
+                        gradcam_result["image_bytes"],
+                        filename=f"{prediction_id}_gradcam.png",
+                        content_type="image/png",
+                        metadata={
+                            "predictionId": prediction_id,
+                            "method": gradcam_result.get("metadata", {}).get("method"),
+                            "modelVersion": model_result.get("model_version"),
+                        },
+                    )
+                    db["predictions"].update_one(
+                        prediction_filter,
+                        {
+                            "$set": {
+                                "gradCamFileId": str(gradcam_file_id),
+                                "gradCamContentType": "image/png",
+                                "gradCamMethod": gradcam_result.get("metadata", {}).get("method"),
+                                "gradCamMetadata": gradcam_result.get("metadata", {}),
+                                "updated_at": datetime.utcnow(),
+                            }
+                        },
+                    )
+                    logger.info("Grad-CAM image stored for prediction %s", prediction_id)
+            except Exception:
+                logger.exception("Optional Grad-CAM generation failed for prediction %s", prediction_id)
+
+            status = "Completed"
+            message = "Retinal screening completed successfully"
+
+        except Exception:
+            logger.exception(
+                "BRSET V3 inference failed for prediction %s",
+                prediction_id,
+            )
+            db["predictions"].update_one(
+                prediction_filter,
+                {
+                    "$set": {
+                        "status": "Failed",
+                        "processingError": "The retinal image could not be processed. Please try another image.",
+                        "updated_at": datetime.utcnow(),
+                    }
+                },
+            )
+            status = "Failed"
+            message = "Retinal image uploaded, but screening could not be completed"
 
         return {
-            "message": "Retinal screening submitted successfully",
+            "message": message,
             "predictionId": prediction_id,
-            "status": "Pending",
+            "status": status,
             "type": "retinal_image",
         }
 
+    # Ordinary document uploads keep the existing reports collection contract.
     report_doc = {
         "reportType": reportType,
         "description": description,
@@ -1810,7 +2019,8 @@ def patient_upload_report(
     }
 
 
-# â”€â”€â”€ Patient Reports â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+
+# ─── Patient Reports ─────────────────────────────────────────────
 @router.get("/reports")
 def list_patient_reports(current_user: dict = Depends(get_current_user)):
     db = get_db()
@@ -1834,6 +2044,23 @@ def get_prediction(prediction_id: str, current_user: dict = Depends(get_current_
     pred = db["predictions"].find_one({"_id": object_id, "patientId": current_user["_id"]})
     if not pred:
         raise HTTPException(status_code=404, detail="Prediction not found")
+
+    # Return the optional Grad-CAM image only after patient ownership is verified.
+    # The image itself lives in GridFS; base64 is included only in this result response.
+    pred["gradCamDataUri"] = None
+    gradcam_file_id = pred.get("gradCamFileId")
+    if gradcam_file_id:
+        try:
+            gradcam_stream, _gradcam_name, gradcam_content_type = get_file_from_gridfs(str(gradcam_file_id))
+            gradcam_bytes = gradcam_stream.read()
+            if gradcam_bytes and len(gradcam_bytes) <= 5 * 1024 * 1024:
+                import base64
+                mime_type = gradcam_content_type if str(gradcam_content_type).startswith("image/") else "image/png"
+                pred["gradCamDataUri"] = (
+                    f"data:{mime_type};base64," + base64.b64encode(gradcam_bytes).decode("ascii")
+                )
+        except Exception:
+            logger.exception("Could not read optional Grad-CAM image for prediction %s", prediction_id)
 
     pred["id"] = str(pred.pop("_id"))
     pred["predictionId"] = pred["id"]

@@ -55,6 +55,7 @@ export interface PredictionResult {
   findings: string[];
   recommendations: string[];
   gradCam: unknown | null;
+  gradCamDataUri?: string | null;
   fileId?: string;
   fileName?: string;
   createdAt?: string;
@@ -439,6 +440,8 @@ export const getPredictionResult = async (
         data.gradCamUrl ??
         data.heatmap ??
         null,
+      gradCamDataUri:
+        typeof data.gradCamDataUri === "string" ? data.gradCamDataUri : null,
       fileId: data.fileId ? String(data.fileId) : undefined,
       fileName: data.fileName ? String(data.fileName) : undefined,
       createdAt: String(data.createdAt || data.created_at || data.date || ""),

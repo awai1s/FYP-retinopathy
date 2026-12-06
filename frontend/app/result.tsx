@@ -2,6 +2,7 @@ import { Alert } from "../services/alert";
 import React, { useEffect, useState } from "react";
 import {
   ActivityIndicator,
+  Image,
   Platform,
   ScrollView,
   StyleSheet,
@@ -375,7 +376,7 @@ export default function ResultScreen() {
               </View>
             </Card>
 
-            {result.gradCam ? (
+            {result.gradCamDataUri ? (
               <Card style={styles.gradCamCard}>
                 <View style={styles.cardHeaderTitleRow}>
                   <IconContainer
@@ -386,10 +387,12 @@ export default function ResultScreen() {
                   />
                   <Text style={styles.cardHeaderTitle}>Grad-CAM Explainability</Text>
                 </View>
-                <Text style={styles.noDataText}>
-                  Explainability data is attached to this completed prediction and
-                  is available for the medical-report pipeline.
-                </Text>
+                <Image
+                  source={{ uri: result.gradCamDataUri }}
+                  style={styles.gradCamImage}
+                  resizeMode="contain"
+                  accessible={false}
+                />
               </Card>
             ) : null}
 
@@ -723,6 +726,12 @@ const styles = StyleSheet.create({
   gradCamCard: {
     backgroundColor: colors.surface,
     marginBottom: spacing.md,
+  },
+  gradCamImage: {
+    width: "100%",
+    height: 260,
+    backgroundColor: colors.teal50,
+    borderRadius: radius.md,
   },
   loadingCenter: {
     flex: 1,
