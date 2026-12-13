@@ -1,0 +1,17 @@
+{
+  "schema_version": "2.0",
+  "document_count": 37,
+  "corpus_fingerprint": "84cce2b684a9a33257ff38dec9089e3c33b394b1cba779d92460961636628d78",
+  "source_snapshot_date": "2026-12-11",
+  "source_status": "verified",
+  "source_file_count": 74,
+  "source_file_full_match_count": 74,
+  "source_file_prefix_match_count": 0,
+  "source_file_drift_count": 0,
+  "llm_generation": false,
+  "database_access": false,
+  "private_patient_data": false,
+  "role_filter_before_retrieval": true,
+  "app_owner_review": "pending",
+  "live_release_status": "blocked_pending_full_snapshot_and_app_owner_review"
+}

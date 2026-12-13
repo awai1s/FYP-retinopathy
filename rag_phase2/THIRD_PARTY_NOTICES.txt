@@ -1,0 +1,22 @@
+THIRD-PARTY COMPONENTS AND MODEL LICENSES
+
+FastEmbed
+- Project: https://github.com/qdrant/fastembed
+- License: Apache License 2.0
+- Used for local ONNX text embedding generation.
+
+BAAI/bge-small-en-v1.5
+- Model publisher: BAAI
+- License: MIT (as listed in the FastEmbed model registry)
+
+sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+- Model publisher: sentence-transformers
+- License: Apache-2.0 (as listed in the FastEmbed model registry)
+
+NumPy
+- Project: https://numpy.org/
+- License: BSD 3-Clause
+
+Review each upstream license and model card before distributing the application
+or bundling model weights in a production release. This Phase 2 ZIP contains no
+third-party model weights.

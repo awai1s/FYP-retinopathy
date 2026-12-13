@@ -1,0 +1,18 @@
+{
+  "package": "EyeCare AI RAG Phase 3",
+  "version": "3.0.0",
+  "directory": "rag_phase3",
+  "purpose": "Grounded LLM answer generation with citation validation and clinical source governance",
+  "requires": [
+    "rag_phase1",
+    "rag_phase2",
+    "Python 3.11"
+  ],
+  "default_retriever": "bm25",
+  "default_release_mode": "strict (blocked until clinician source approval)",
+  "draft_mode": "explicit --draft-mode; watermarked; NEI/CDC currentness-review sources only; NIDDK clinical-review-required source excluded",
+  "provider": "OpenAI-compatible Chat Completions; configured by environment variables / rag_phase3/.env",
+  "live_application_modified": false,
+  "private_patient_data_indexed": false,
+  "tests": "python -m unittest discover -s rag_phase3.tests -v"
+}

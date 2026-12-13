@@ -1,0 +1,1273 @@
+{
+  "repo_root_name": "EyeCare AI reconstructed project snapshot (2026-12-11)",
+  "expo_route_count": 78,
+  "expo_routes": [
+    {
+      "route": "/add-prescription",
+      "file": "frontend/app/add-prescription.tsx"
+    },
+    {
+      "route": "/amsler-grid",
+      "file": "frontend/app/amsler-grid.tsx"
+    },
+    {
+      "route": "/analytics",
+      "file": "frontend/app/analytics.tsx"
+    },
+    {
+      "route": "/appointments",
+      "file": "frontend/app/appointments.tsx"
+    },
+    {
+      "route": "/auth/forgot-password",
+      "file": "frontend/app/auth/forgot-password.tsx"
+    },
+    {
+      "route": "/auth/login",
+      "file": "frontend/app/auth/login.tsx"
+    },
+    {
+      "route": "/auth/signup/step1",
+      "file": "frontend/app/auth/signup/step1.tsx"
+    },
+    {
+      "route": "/auth/signup/step2",
+      "file": "frontend/app/auth/signup/step2.tsx"
+    },
+    {
+      "route": "/auth/signup/step4",
+      "file": "frontend/app/auth/signup/step4.tsx"
+    },
+    {
+      "route": "/auth/signup/verifyEmail",
+      "file": "frontend/app/auth/signup/verifyEmail.tsx"
+    },
+    {
+      "route": "/auth/signup",
+      "file": "frontend/app/auth/signup.tsx"
+    },
+    {
+      "route": "/book-appointment",
+      "file": "frontend/app/book-appointment.tsx"
+    },
+    {
+      "route": "/clinic-locator",
+      "file": "frontend/app/clinic-locator.tsx"
+    },
+    {
+      "route": "/color-vision",
+      "file": "frontend/app/color-vision.tsx"
+    },
+    {
+      "route": "/connections",
+      "file": "frontend/app/connections.tsx"
+    },
+    {
+      "route": "/dev",
+      "file": "frontend/app/dev.tsx"
+    },
+    {
+      "route": "/doctor/appointments",
+      "file": "frontend/app/doctor/appointments.tsx"
+    },
+    {
+      "route": "/doctor/connections",
+      "file": "frontend/app/doctor/connections.tsx"
+    },
+    {
+      "route": "/doctor/consultation/:id",
+      "file": "frontend/app/doctor/consultation/[id].tsx"
+    },
+    {
+      "route": "/doctor/consultations",
+      "file": "frontend/app/doctor/consultations.tsx"
+    },
+    {
+      "route": "/doctor/dashboard",
+      "file": "frontend/app/doctor/dashboard.tsx"
+    },
+    {
+      "route": "/doctor/medication-reconciliation/:id",
+      "file": "frontend/app/doctor/medication-reconciliation/[id].tsx"
+    },
+    {
+      "route": "/doctor/patient-profile",
+      "file": "frontend/app/doctor/patient-profile.tsx"
+    },
+    {
+      "route": "/doctor/prescription",
+      "file": "frontend/app/doctor/prescription.tsx"
+    },
+    {
+      "route": "/doctor/privileges",
+      "file": "frontend/app/doctor/privileges.tsx"
+    },
+    {
+      "route": "/doctor/profile/edit",
+      "file": "frontend/app/doctor/profile/edit.tsx"
+    },
+    {
+      "route": "/doctor/profile",
+      "file": "frontend/app/doctor/profile.tsx"
+    },
+    {
+      "route": "/doctor/retinal-images",
+      "file": "frontend/app/doctor/retinal-images.tsx"
+    },
+    {
+      "route": "/doctor/search-patient",
+      "file": "frontend/app/doctor/search-patient.tsx"
+    },
+    {
+      "route": "/doctor/tools",
+      "file": "frontend/app/doctor/tools.tsx"
+    },
+    {
+      "route": "/doctor/watchlist",
+      "file": "frontend/app/doctor/watchlist.tsx"
+    },
+    {
+      "route": "/doctor-profile",
+      "file": "frontend/app/doctor-profile.tsx"
+    },
+    {
+      "route": "/doctor-summary",
+      "file": "frontend/app/doctor-summary.tsx"
+    },
+    {
+      "route": "/education/:id",
+      "file": "frontend/app/education/[id].tsx"
+    },
+    {
+      "route": "/education",
+      "file": "frontend/app/education/index.tsx"
+    },
+    {
+      "route": "/health-card",
+      "file": "frontend/app/health-card/index.tsx"
+    },
+    {
+      "route": "/health-card/q/:token",
+      "file": "frontend/app/health-card/q/[token].tsx"
+    },
+    {
+      "route": "/hospital/audit-logs",
+      "file": "frontend/app/hospital/audit-logs.tsx"
+    },
+    {
+      "route": "/hospital/dashboard",
+      "file": "frontend/app/hospital/dashboard.tsx"
+    },
+    {
+      "route": "/hospital/doctors/:doctorId",
+      "file": "frontend/app/hospital/doctors/[doctorId]/index.tsx"
+    },
+    {
+      "route": "/hospital/doctors",
+      "file": "frontend/app/hospital/doctors/index.tsx"
+    },
+    {
+      "route": "/hospital/equipment/:id/edit",
+      "file": "frontend/app/hospital/equipment/[id]/edit.tsx"
+    },
+    {
+      "route": "/hospital/equipment/:id/event",
+      "file": "frontend/app/hospital/equipment/[id]/event.tsx"
+    },
+    {
+      "route": "/hospital/equipment/:id",
+      "file": "frontend/app/hospital/equipment/[id]/index.tsx"
+    },
+    {
+      "route": "/hospital/equipment",
+      "file": "frontend/app/hospital/equipment/index.tsx"
+    },
+    {
+      "route": "/hospital/equipment/new",
+      "file": "frontend/app/hospital/equipment/new.tsx"
+    },
+    {
+      "route": "/hospital/notification",
+      "file": "frontend/app/hospital/notification.tsx"
+    },
+    {
+      "route": "/hospital/overview",
+      "file": "frontend/app/hospital/overview.tsx"
+    },
+    {
+      "route": "/hospital/patient-profile",
+      "file": "frontend/app/hospital/patient-profile.tsx"
+    },
+    {
+      "route": "/hospital/profile",
+      "file": "frontend/app/hospital/profile.tsx"
+    },
+    {
+      "route": "/hospital/reports",
+      "file": "frontend/app/hospital/reports.tsx"
+    },
+    {
+      "route": "/hospital/search-patient",
+      "file": "frontend/app/hospital/search-patient.tsx"
+    },
+    {
+      "route": "/hospital/upload-report",
+      "file": "frontend/app/hospital/upload-report.tsx"
+    },
+    {
+      "route": "/",
+      "file": "frontend/app/index.tsx"
+    },
+    {
+      "route": "/messages/:conversationId",
+      "file": "frontend/app/messages/[conversationId].tsx"
+    },
+    {
+      "route": "/messages",
+      "file": "frontend/app/messages.tsx"
+    },
+    {
+      "route": "/notifications",
+      "file": "frontend/app/notifications.tsx"
+    },
+    {
+      "route": "/offline",
+      "file": "frontend/app/offline.tsx"
+    },
+    {
+      "route": "/prescriptions",
+      "file": "frontend/app/prescriptions.tsx"
+    },
+    {
+      "route": "/privacy",
+      "file": "frontend/app/privacy.tsx"
+    },
+    {
+      "route": "/provider-verification",
+      "file": "frontend/app/provider-verification.tsx"
+    },
+    {
+      "route": "/result",
+      "file": "frontend/app/result.tsx"
+    },
+    {
+      "route": "/settings",
+      "file": "frontend/app/settings.tsx"
+    },
+    {
+      "route": "/superadmin/audit",
+      "file": "frontend/app/superadmin/audit.tsx"
+    },
+    {
+      "route": "/superadmin/dashboard",
+      "file": "frontend/app/superadmin/dashboard.tsx"
+    },
+    {
+      "route": "/superadmin/verification/:id",
+      "file": "frontend/app/superadmin/verification/[id].tsx"
+    },
+    {
+      "route": "/superadmin/verifications",
+      "file": "frontend/app/superadmin/verifications.tsx"
+    },
+    {
+      "route": "/tabs/dashboard",
+      "file": "frontend/app/tabs/dashboard.tsx"
+    },
+    {
+      "route": "/tabs/history",
+      "file": "frontend/app/tabs/history.tsx"
+    },
+    {
+      "route": "/tabs/profile",
+      "file": "frontend/app/tabs/profile.tsx"
+    },
+    {
+      "route": "/upload",
+      "file": "frontend/app/upload.tsx"
+    },
+    {
+      "route": "/vision-simulator",
+      "file": "frontend/app/vision-simulator.tsx"
+    },
+    {
+      "route": "/vision-tests",
+      "file": "frontend/app/vision-tests.tsx"
+    },
+    {
+      "route": "/vision-vault/:id",
+      "file": "frontend/app/vision-vault/[id].tsx"
+    },
+    {
+      "route": "/vision-vault/add",
+      "file": "frontend/app/vision-vault/add.tsx"
+    },
+    {
+      "route": "/vision-vault",
+      "file": "frontend/app/vision-vault/index.tsx"
+    },
+    {
+      "route": "/visit-summary/:id",
+      "file": "frontend/app/visit-summary/[id].tsx"
+    },
+    {
+      "route": "/visual-acuity",
+      "file": "frontend/app/visual-acuity.tsx"
+    }
+  ],
+  "fastapi_route_count": 157,
+  "fastapi_routes": [
+    {
+      "method": "GET",
+      "path": "/api/ai-assistant/health",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/ai-assistant/context-options",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/ai-assistant/authorized-patients",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/ai-assistant/sessions",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/ai-assistant/sessions",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/ai-assistant/sessions/{session_id}/messages",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/ai-assistant/sessions/{session_id}/messages",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/ai-assistant/transcribe",
+      "router_variable": "router",
+      "router_file": "backend/routers/ai_assistant.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments/patient",
+      "router_variable": "router",
+      "router_file": "backend/routers/appointments.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/appointments/doctor",
+      "router_variable": "router",
+      "router_file": "backend/routers/appointments.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/appointments",
+      "router_variable": "router",
+      "router_file": "backend/routers/appointments.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/appointments/{appointment_id}/status",
+      "router_variable": "router",
+      "router_file": "backend/routers/appointments.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinics/nearby",
+      "router_variable": "router",
+      "router_file": "backend/routers/clinics.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinics/search",
+      "router_variable": "router",
+      "router_file": "backend/routers/clinics.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/connections",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/connections/requests",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/connections/directory",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/connections/directory/{target_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/connections/request",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/accept",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/decline",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/reject",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/cancel",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/revoke",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/connections/{connection_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/block",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/connections/{connection_id}/unblock",
+      "router_variable": "router",
+      "router_file": "backend/routers/connections.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/consultations/education-options",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/consultations/from-appointment/{appointment_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/consultations/doctor",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/consultations/patient",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/consultations/{encounter_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/consultations/{encounter_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/consultations/{encounter_id}/complete",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/consultations/{encounter_id}/addenda",
+      "router_variable": "router",
+      "router_file": "backend/routers/consultations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/catalog",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/hospital/dashboard",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/hospital/doctor-directory",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/hospital/doctors",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/credentials-privileges/hospital/affiliations",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/credentials-privileges/hospital/affiliations/{doctor_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/hospital/doctors/{doctor_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/credentials-privileges/hospital/doctors/{doctor_id}/privileges",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/doctor/affiliations",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/credentials-privileges/doctor/affiliations/{hospital_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/credentials_privileges.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/profile",
+      "router_variable": "router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/doctor/profile",
+      "router_variable": "router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/doctor/prescriptions",
+      "router_variable": "router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/prescriptions",
+      "router_variable": "router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/dashboard",
+      "router_variable": "router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/availability",
+      "router_variable": "router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctors/{doctor_id}/availability",
+      "router_variable": "public_doctor_router",
+      "router_file": "backend/routers/doctor.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/education/assignments",
+      "router_variable": "router",
+      "router_file": "backend/routers/education.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/patient/education/assignments/{assignment_id}/viewed",
+      "router_variable": "router",
+      "router_file": "backend/routers/education.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/equipment/summary",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/equipment",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/hospital/equipment",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/equipment/{equipment_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/hospital/equipment/{equipment_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/equipment/{equipment_id}/events",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/hospital/equipment/{equipment_id}/events",
+      "router_variable": "router",
+      "router_file": "backend/routers/equipment.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/profile",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/hospital/profile",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/reports",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/hospital/reports/upload",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/reports/{report_id}/download",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/audit-logs",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/dashboard",
+      "router_variable": "router",
+      "router_file": "backend/routers/hospital.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/vision-tests",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/vision-tests",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/gamification",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/image-quality",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinical/patients/{patient_id}/retinal-images",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinical/patients/{patient_id}/retinal-images/{prediction_id}/download",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/alerts",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/doctor/notes",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/doctor/follow-ups",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/patients",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/doctors",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/statistics",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/hospital/activity",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/messages/conversations",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/messages/conversations/{conversation_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/messages/conversations/{conversation_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/messages/conversations/{conversation_id}/read",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/messages/conversations/{conversation_id}/references",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "POST",
+      "path": "/messages/conversations/{conversation_id}/references",
+      "router_variable": "router",
+      "router_file": "backend/routers/integrations.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/medication-reconciliations/encounter/{encounter_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/medication_reconciliation.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/medication-reconciliations/encounter/{encounter_id}/actions",
+      "router_variable": "router",
+      "router_file": "backend/routers/medication_reconciliation.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/medication-reconciliations/encounter/{encounter_id}/complete",
+      "router_variable": "router",
+      "router_file": "backend/routers/medication_reconciliation.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications",
+      "router_variable": "router",
+      "router_file": "backend/routers/notifications.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/notifications/{notification_id}/read",
+      "router_variable": "router",
+      "router_file": "backend/routers/notifications.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/notifications/read-all",
+      "router_variable": "router",
+      "router_file": "backend/routers/notifications.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/profile",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/patient/profile",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/prescriptions",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/prescriptions/{prescription_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/prescriptions",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/patient/prescriptions/{prescription_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/patient/prescriptions/{prescription_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/medication-adherence",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/prescriptions/{prescription_id}/adherence",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/health-metrics",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/health-metrics",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/analytics",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/consent",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/consent",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/care-navigation",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/dashboard",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/history",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/upload",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/reports",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/predictions/{prediction_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/patient.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/privacy/summary",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/privacy/access-logs",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/privacy/health-card",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/patient/privacy/health-card/settings",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/privacy/health-card/emergency-qr",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/privacy/health-card/temporary-qr",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/privacy/health-card/shares",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/patient/privacy/health-card/shares/{share_id}/revoke",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/privacy/health-card/shares/revoke-all",
+      "router_variable": "patient_privacy_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/health-card/{token}",
+      "router_variable": "public_health_card_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/health-card/{token}/reports/{report_id}/download",
+      "router_variable": "public_health_card_router",
+      "router_file": "backend/routers/privacy.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/provider-verification/status",
+      "router_variable": "router",
+      "router_file": "backend/routers/provider_verification.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/provider-verification/details",
+      "router_variable": "router",
+      "router_file": "backend/routers/provider_verification.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/provider-verification/documents/{document_type}",
+      "router_variable": "router",
+      "router_file": "backend/routers/provider_verification.py"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/provider-verification/documents/{file_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/provider_verification.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/provider-verification/documents/{file_id}/download",
+      "router_variable": "router",
+      "router_file": "backend/routers/provider_verification.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/provider-verification/submit",
+      "router_variable": "router",
+      "router_file": "backend/routers/provider_verification.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/reports/generate/{prediction_id}",
+      "router_variable": "patient_report_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/reports/prediction/{prediction_id}",
+      "router_variable": "patient_report_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/reports/{report_id}/download",
+      "router_variable": "patient_report_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinical/summary/patient/{patient_id}/latest",
+      "router_variable": "clinical_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinical/summary/{prediction_id}",
+      "router_variable": "clinical_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/clinical/summary/{prediction_id}/download",
+      "router_variable": "clinical_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/verify/{report_id}",
+      "router_variable": "report_verification_router",
+      "router_file": "backend/routers/reports.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patients/search",
+      "router_variable": "router",
+      "router_file": "backend/routers/shared.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patients/{patient_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/shared.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/superadmin/dashboard",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/superadmin/verifications",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/superadmin/verifications/{verification_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/superadmin/verifications/{verification_id}/documents/{file_id}/download",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/superadmin/verifications/{verification_id}/decision",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/superadmin/doctors/{doctor_id}/credentials",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/superadmin/doctors/{doctor_id}/credentials",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/superadmin/audit",
+      "router_variable": "router",
+      "router_file": "backend/routers/superadmin.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/vision-prescriptions",
+      "router_variable": "router",
+      "router_file": "backend/routers/vision_prescriptions.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/vision-prescriptions/{prescription_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/vision_prescriptions.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/vision-prescriptions",
+      "router_variable": "router",
+      "router_file": "backend/routers/vision_prescriptions.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/patient/vision-prescriptions/{prescription_id}/attachment",
+      "router_variable": "router",
+      "router_file": "backend/routers/vision_prescriptions.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/patient/vision-prescriptions/{prescription_id}/attachment/download",
+      "router_variable": "router",
+      "router_file": "backend/routers/vision_prescriptions.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/watchlist",
+      "router_variable": "router",
+      "router_file": "backend/routers/watchlist.py"
+    },
+    {
+      "method": "GET",
+      "path": "/api/doctor/watchlist/patient/{patient_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/watchlist.py"
+    },
+    {
+      "method": "POST",
+      "path": "/api/doctor/watchlist",
+      "router_variable": "router",
+      "router_file": "backend/routers/watchlist.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/doctor/watchlist/{watchlist_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/watchlist.py"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/doctor/watchlist/{watchlist_id}",
+      "router_variable": "router",
+      "router_file": "backend/routers/watchlist.py"
+    }
+  ],
+  "unmapped_router_decorators": [],
+  "excluded": [
+    ".env files",
+    "MongoDB documents",
+    "GridFS objects",
+    "uploads",
+    "tokens",
+    "credentials",
+    "runtime logs"
+  ]
+}

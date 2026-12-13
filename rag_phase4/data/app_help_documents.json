@@ -1,0 +1,1783 @@
+{
+  "schema_version": "2.0",
+  "corpus_name": "eyecare_app_help",
+  "content_language": "en",
+  "snapshot_name": "digest(20261211-035119).txt + rag_phase4_source_reconciliation.zip",
+  "snapshot_date": "2026-12-11",
+  "release_status": "app_owner_review_pending",
+  "documents": [
+    {
+      "doc_id": "common.navigation",
+      "title": "Open the navigation drawer",
+      "category": "navigation",
+      "roles": [
+        "Patient",
+        "Doctor",
+        "Hospital",
+        "SuperAdmin"
+      ],
+      "provider_access": "basic",
+      "route": "role_home",
+      "keywords": [
+        "menu",
+        "drawer",
+        "sidebar",
+        "navigation",
+        "workspace",
+        "screen",
+        "page",
+        "where",
+        "open",
+        "go to"
+      ],
+      "question_variants": [
+        "How do I open the app menu?",
+        "How do I navigate to another screen?",
+        "Where do I find the sidebar?"
+      ],
+      "answer_markdown": "Open the drawer using the menu control in the header, then choose a destination listed for your current workspace. The available destinations are role-based. Doctor and Hospital navigation is reduced until the account is both verified and active. Do not assume that a route visible to another role is available to your account.",
+      "source_refs": [
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        },
+        {
+          "source_id": "mobile_sidebar",
+          "start_line": 1,
+          "end_line": 204
+        },
+        {
+          "source_id": "role_navigation",
+          "start_line": 1,
+          "end_line": 67
+        }
+      ]
+    },
+    {
+      "doc_id": "common.provider_verification",
+      "title": "Understand Doctor and Hospital verification access",
+      "category": "access",
+      "roles": [
+        "Doctor",
+        "Hospital"
+      ],
+      "provider_access": "basic",
+      "route": "/provider-verification",
+      "keywords": [
+        "provider",
+        "verification",
+        "pending",
+        "under review",
+        "needs changes",
+        "rejected",
+        "verified",
+        "suspended",
+        "disabled",
+        "restricted",
+        "limited options",
+        "account status"
+      ],
+      "question_variants": [
+        "Why are my Doctor tools locked?",
+        "Why does my Hospital account show limited options?",
+        "What does provider verification pending mean?"
+      ],
+      "answer_markdown": "Doctor and Hospital accounts have separate verification and account-status states. Protected clinical features require a verified provider and an active account. While restricted, the app limits navigation to basic account areas such as the dashboard, profile, provider-verification page, notifications and appearance settings. Complete or correct the information requested on the Provider Verification screen. Verification and reactivation decisions are not self-service bypasses; protected backend endpoints enforce the access rules as well.",
+      "source_refs": [
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        },
+        {
+          "source_id": "backend_dependencies",
+          "start_line": 1,
+          "end_line": 55
+        },
+        {
+          "source_id": "provider_verification_router",
+          "start_line": 1,
+          "end_line": 253
+        }
+      ]
+    },
+    {
+      "doc_id": "common.appearance",
+      "title": "Change appearance and accessibility preferences",
+      "category": "settings",
+      "roles": [
+        "Patient",
+        "Doctor",
+        "Hospital",
+        "SuperAdmin"
+      ],
+      "provider_access": "basic",
+      "route": "/settings",
+      "keywords": [
+        "appearance",
+        "settings",
+        "theme",
+        "dark mode",
+        "light mode",
+        "system mode",
+        "eye friendly",
+        "text size",
+        "large text",
+        "reduce motion",
+        "accessibility"
+      ],
+      "question_variants": [
+        "How do I enable dark mode?",
+        "Where can I change text size?",
+        "How do I turn on Eye-Friendly Mode?"
+      ],
+      "answer_markdown": "Open Appearance in the workspace navigation. The settings screen provides System, Light and Dark theme choices, Eye-Friendly Mode, text-size choices and a Reduce Motion preference. These are presentation and accessibility settings; they do not change screening results or clinical permissions.",
+      "source_refs": [
+        {
+          "source_id": "patient_settings",
+          "start_line": 1,
+          "end_line": 329
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        }
+      ]
+    },
+    {
+      "doc_id": "common.notifications_messages",
+      "title": "View notifications and conversations",
+      "category": "communication",
+      "roles": [
+        "Patient",
+        "Doctor",
+        "Hospital",
+        "SuperAdmin"
+      ],
+      "provider_access": "basic",
+      "route": "/notifications",
+      "keywords": [
+        "notifications",
+        "messages",
+        "inbox",
+        "conversation",
+        "unread",
+        "mark read",
+        "communication",
+        "chat"
+      ],
+      "question_variants": [
+        "Where do I see notifications?",
+        "How do I mark notifications as read?",
+        "Where can I open my messages?"
+      ],
+      "answer_markdown": "Open Notifications to review notification items and mark an item or the available set as read. Open Messages to see conversations and select a conversation to view its messages. The information shown depends on the authenticated account and the server response; this guide cannot read the contents of your notifications or conversations.",
+      "source_refs": [
+        {
+          "source_id": "patient_notifications",
+          "start_line": 1,
+          "end_line": 463
+        },
+        {
+          "source_id": "patient_messages",
+          "start_line": 1,
+          "end_line": 397
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        }
+      ]
+    },
+    {
+      "doc_id": "common.ai_assistant",
+      "title": "Use the floating AI Assistant",
+      "category": "assistant",
+      "roles": [
+        "Patient",
+        "Doctor",
+        "Hospital"
+      ],
+      "provider_access": "verified",
+      "route": "floating_widget",
+      "keywords": [
+        "assistant",
+        "chat",
+        "ask a question",
+        "voice",
+        "microphone",
+        "listen",
+        "speak",
+        "urdu",
+        "english",
+        "source",
+        "session history"
+      ],
+      "question_variants": [
+        "How do I ask the AI Assistant a question?",
+        "Can I use voice input in the Assistant?",
+        "How do I switch between English and Urdu?"
+      ],
+      "answer_markdown": "When the Assistant is available in your workspace and the app is online, open the floating AI Assistant. You can type a question, choose the supported answer language, use the microphone where the device/browser supports voice input, review prior sessions, and use the Listen control on an answer where available. The Assistant is not displayed for SuperAdmin in the current AppShell, for restricted Doctor/Hospital accounts, or while offline. Availability of speech recognition and Urdu speech voices depends on the device/browser configuration. This guide describes the interface only; it does not promise that every question is answerable.",
+      "source_refs": [
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        },
+        {
+          "source_id": "assistant_widget",
+          "start_line": 1,
+          "end_line": 1073
+        },
+        {
+          "source_id": "assistant_service",
+          "start_line": 1,
+          "end_line": 170
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.dashboard",
+      "title": "Use the Patient dashboard",
+      "category": "patient_workspace",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/tabs/dashboard",
+      "keywords": [
+        "patient dashboard",
+        "home",
+        "start screening",
+        "quick action",
+        "latest screening",
+        "progress shortcut"
+      ],
+      "question_variants": [
+        "What can I open from the Patient dashboard?",
+        "Where do I start a retinal screening?"
+      ],
+      "answer_markdown": "The Patient dashboard is the entry point to the patient workspace. It presents screening and progress information with shortcuts to available patient features. Use the dashboard actions or the navigation drawer to open Upload Screening, Health History, Analytics, appointments, prescriptions, vision tools, education, clinic discovery, care connections and privacy features. The displayed personal metrics and latest result are account-specific and are not included in this static help guide.",
+      "source_refs": [
+        {
+          "source_id": "patient_dashboard",
+          "start_line": 1,
+          "end_line": 364
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.upload_retinal_image",
+      "title": "Upload a retinal image for screening",
+      "category": "patient_screening",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/upload",
+      "keywords": [
+        "retinal image",
+        "fundus image",
+        "screening upload",
+        "camera",
+        "gallery",
+        "image quality",
+        "prediction id",
+        "upload screening"
+      ],
+      "question_variants": [
+        "How do I upload a retinal screening image?",
+        "Where do I upload a fundus photograph?",
+        "What happens after I submit a retinal image?"
+      ],
+      "answer_markdown": "Open Upload Screening and choose the retinal-image screening path. Select or capture an image using the available camera/gallery flow and complete the on-screen quality checks. Submit the image. A completed screening flow depends on the backend returning a prediction identifier; the application then opens the Result screen for that prediction. This is an explanation of the upload workflow, not an interpretation or diagnosis of the resulting grade.",
+      "source_refs": [
+        {
+          "source_id": "patient_upload",
+          "start_line": 1,
+          "end_line": 463
+        },
+        {
+          "source_id": "patient_router",
+          "start_line": 1,
+          "end_line": 2068
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.upload_documents",
+      "title": "Upload a supporting medical document",
+      "category": "patient_records",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/upload",
+      "keywords": [
+        "lab report",
+        "prescription document",
+        "hospital report",
+        "clinical document",
+        "pdf",
+        "document picker",
+        "upload document"
+      ],
+      "question_variants": [
+        "How do I upload a lab report?",
+        "How do I add a hospital report document?",
+        "Can I upload a PDF?"
+      ],
+      "answer_markdown": "Open Upload Screening and select the document-upload option rather than the retinal-image screening option. Choose the relevant document type and select a supported PDF or image file through the file picker. Follow the form and submit it. Document upload does not itself run the retinal image classifier; it is a separate records workflow.",
+      "source_refs": [
+        {
+          "source_id": "patient_upload",
+          "start_line": 1,
+          "end_line": 463
+        },
+        {
+          "source_id": "patient_router",
+          "start_line": 1,
+          "end_line": 2068
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.result_history",
+      "title": "Open a completed screening result",
+      "category": "patient_screening",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/result",
+      "keywords": [
+        "screening result",
+        "prediction",
+        "grade",
+        "result screen",
+        "previous screening",
+        "open result"
+      ],
+      "question_variants": [
+        "Where can I find my screening result?",
+        "How do I reopen a previous retinal screening?",
+        "How do I open a result from Health History?"
+      ],
+      "answer_markdown": "Open a completed screening record from the latest-screening area on the Patient dashboard or select a screening record in Health History. The app navigates to the Result screen using the selected prediction identifier. This help content only explains navigation. Questions such as what your own result means or what treatment you need require an authorized clinical workflow and must not be answered from static app-help content.",
+      "source_refs": [
+        {
+          "source_id": "patient_upload",
+          "start_line": 1,
+          "end_line": 463
+        },
+        {
+          "source_id": "patient_dashboard",
+          "start_line": 1,
+          "end_line": 364
+        },
+        {
+          "source_id": "patient_history",
+          "start_line": 1,
+          "end_line": 969
+        },
+        {
+          "source_id": "patient_router",
+          "start_line": 1,
+          "end_line": 2068
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.health_history",
+      "title": "Review Health History, longitudinal trends and medical records",
+      "category": "patient_records",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/tabs/history",
+      "keywords": [
+        "health history",
+        "timeline",
+        "medical records",
+        "screening history",
+        "hba1c trend",
+        "risk trend",
+        "dr progression",
+        "retinal severity trend",
+        "medication adherence history",
+        "prescription records",
+        "trend period",
+        "1m",
+        "3m",
+        "6m",
+        "1y"
+      ],
+      "question_variants": [
+        "Where is Health History?",
+        "How do I see previous screenings?",
+        "Where can I review historical health records?",
+        "How do I view DR progression over time?",
+        "Where are my HbA1c and medication adherence trends?",
+        "How do I filter my Health History to the last six months?"
+      ],
+      "answer_markdown": "Open **Health History** from the Patient navigation. Use the **Trend Period** controls to choose 1M, 3M, 6M or 1Y. The screen presents separate views for HbA1c, DR progression from screening/prediction history, clinical risk-score trend, and medication adherence. It also shows medication/prescription records and the All Medical Records list. Select a screening record to open its Result screen. These charts and records are loaded for the signed-in account; this static guide cannot read, repeat or interpret your personal values.",
+      "source_refs": [
+        {
+          "source_id": "patient_history",
+          "start_line": 319,
+          "end_line": 594
+        },
+        {
+          "source_id": "patient_router",
+          "start_line": 1,
+          "end_line": 2068
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.analytics",
+      "title": "Use My Analytics and record a health metric",
+      "category": "patient_records",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/analytics",
+      "keywords": [
+        "analytics",
+        "my analytics",
+        "progress overview",
+        "progress monitoring",
+        "health snapshot",
+        "trend",
+        "hba1c",
+        "blood glucose",
+        "glucose metric",
+        "risk score",
+        "dr risk",
+        "screenings count",
+        "reports count",
+        "appointments count",
+        "vision tests count",
+        "record metric",
+        "health metric",
+        "detailed trends"
+      ],
+      "question_variants": [
+        "Where can I see my health trends?",
+        "How do I open My Analytics?",
+        "Where is my progress dashboard?",
+        "How can I record an HbA1c value?",
+        "How do I enter blood glucose in My Analytics?",
+        "Where can I see the latest screening summary?",
+        "Where is the View Detailed Trends button?"
+      ],
+      "answer_markdown": "Open **My Analytics** from the Patient navigation or the Patient dashboard progress shortcut. The screen shows a Current Health Snapshot for HbA1c, risk score and medication adherence; activity totals for screenings, reports, appointments and vision tests; and a latest-screening summary when one is available. Use **Record Metric** to add at least one HbA1c value and/or blood-glucose value with its recorded date, then save. Use **View Detailed Trends** to open Health History, where the longer-range trend charts are displayed. The guide does not contain your measurements and cannot interpret a personal trend or tell you whether a value is clinically safe.",
+      "source_refs": [
+        {
+          "source_id": "patient_analytics",
+          "start_line": 153,
+          "end_line": 403
+        },
+        {
+          "source_id": "patient_dashboard",
+          "start_line": 1,
+          "end_line": 364
+        },
+        {
+          "source_id": "patient_history",
+          "start_line": 319,
+          "end_line": 594
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.appointments",
+      "title": "Review or manage appointments",
+      "category": "patient_appointments",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/appointments",
+      "keywords": [
+        "appointments",
+        "upcoming visit",
+        "past visit",
+        "cancel appointment",
+        "book visit",
+        "booking list"
+      ],
+      "question_variants": [
+        "Where can I see my appointments?",
+        "How do I cancel an appointment?",
+        "Where are my past visits?"
+      ],
+      "answer_markdown": "Open Appointments in the Patient workspace to review the appointment lists shown by the app. Use the booking action to start a new request. The screen requires confirmation for cancellation, and it indicates that cancellation is no longer available through this page once a doctor has started the consultation. For your actual appointment date or status, consult the authenticated account data.",
+      "source_refs": [
+        {
+          "source_id": "patient_appointments",
+          "start_line": 1,
+          "end_line": 420
+        },
+        {
+          "source_id": "appointments_router",
+          "start_line": 1,
+          "end_line": 199
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.book_appointment",
+      "title": "Request a new appointment",
+      "category": "patient_appointments",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/book-appointment",
+      "keywords": [
+        "book appointment",
+        "schedule visit",
+        "request appointment",
+        "date",
+        "time slot",
+        "connected doctor"
+      ],
+      "question_variants": [
+        "How do I book an appointment?",
+        "How do I request a visit with my doctor?",
+        "Why is no doctor listed when I try to book?"
+      ],
+      "answer_markdown": "Open Book Appointment. Select a connected doctor, choose a date and an available time slot, and enter the visit reason. Complete the required fields and submit the request. A successful submission is shown only after the server accepts it; it is not automatically a confirmed appointment. If the doctor you need is not listed, open My Care Team/Connections and review the care-connection workflow.",
+      "source_refs": [
+        {
+          "source_id": "patient_booking",
+          "start_line": 1,
+          "end_line": 553
+        },
+        {
+          "source_id": "connection_screen",
+          "start_line": 1,
+          "end_line": 446
+        },
+        {
+          "source_id": "appointments_router",
+          "start_line": 1,
+          "end_line": 199
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.medication_tracker",
+      "title": "Use Prescriptions and medication adherence",
+      "category": "patient_medications",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/prescriptions",
+      "keywords": [
+        "prescriptions",
+        "medication tracker",
+        "dose taken",
+        "missed dose",
+        "skipped dose",
+        "snooze",
+        "adherence",
+        "medication history"
+      ],
+      "question_variants": [
+        "How do I mark a medicine as taken?",
+        "Where is my medication history?",
+        "Can I edit a doctor-issued prescription?"
+      ],
+      "answer_markdown": "Open Prescriptions/Medication. The screen separates the Today schedule, My Medications and History & Adherence views. A scheduled dose can be recorded using the available Taken, Missed, Skipped or Snoozed actions. The UI distinguishes doctor-issued prescriptions from medicines a patient added personally; doctor-issued prescriptions are not editable by the patient in this workflow. This feature records medication/adherence information and does not recommend or change a clinical dose.",
+      "source_refs": [
+        {
+          "source_id": "patient_prescriptions",
+          "start_line": 1,
+          "end_line": 236
+        },
+        {
+          "source_id": "patient_router",
+          "start_line": 1,
+          "end_line": 2068
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.vision_tests",
+      "title": "Open the vision-test hub",
+      "category": "patient_vision",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/vision-tests",
+      "keywords": [
+        "vision test",
+        "visual acuity",
+        "tumbling e",
+        "amsler grid",
+        "ishihara",
+        "color vision"
+      ],
+      "question_variants": [
+        "Which vision tests are available?",
+        "Where can I open the Amsler Grid?",
+        "How do I start the color vision test?"
+      ],
+      "answer_markdown": "Open Vision Tests to see the available test cards, including Visual Acuity (Tumbling E), Amsler Grid and Ishihara Color Vision. Follow the instructions shown by each test. The app describes these as screening/educational tests; they do not replace a formal eye examination or professional diagnosis.",
+      "source_refs": [
+        {
+          "source_id": "patient_vision_tests",
+          "start_line": 1,
+          "end_line": 233
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.vision_simulator",
+      "title": "Use the Vision Simulator",
+      "category": "patient_vision",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/vision-simulator",
+      "keywords": [
+        "vision simulator",
+        "blur",
+        "contrast",
+        "obscuration",
+        "floaters",
+        "glare",
+        "severity preset",
+        "dr illustration"
+      ],
+      "question_variants": [
+        "How do I use the Vision Simulator?",
+        "How do I adjust blur in the simulator?",
+        "Can the simulator diagnose my DR stage?"
+      ],
+      "answer_markdown": "Open Vision Simulator and choose a built-in scene or a custom image. Select one of the available severity or DR-illustration presets and use the comparison slider to compare the original and simulated view. The simulator exposes visual-effect layers such as blur, contrast wash, obscuration, floaters and glare. It is an educational visual simulation only; it does not measure retinal damage, visual acuity, disease severity, or treatment need, and its DR labels are illustrative.",
+      "source_refs": [
+        {
+          "source_id": "patient_vision_simulator",
+          "start_line": 1,
+          "end_line": 349
+        },
+        {
+          "source_id": "patient_dashboard",
+          "start_line": 1,
+          "end_line": 364
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.vision_lens_vault",
+      "title": "Store and review glasses and contact-lens prescriptions in Vision & Lens Vault",
+      "category": "patient_records",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/vision-vault",
+      "keywords": [
+        "vision vault",
+        "lens vault",
+        "glasses prescription",
+        "contact lens prescription",
+        "lens history",
+        "eye prescription",
+        "sph",
+        "cyl",
+        "axis",
+        "add power",
+        "pd",
+        "base curve",
+        "diameter",
+        "lens brand",
+        "replacement schedule",
+        "prescription expiry",
+        "attach original prescription",
+        "prescription document",
+        "expiring soon"
+      ],
+      "question_variants": [
+        "Where can I store my glasses prescription?",
+        "How do I view my contact lens details?",
+        "Where is Vision & Lens Vault?",
+        "How do I add an updated glasses prescription?",
+        "Can I attach the original prescription document?",
+        "Where can I view an older contact lens prescription?",
+        "How do I check when my lens prescription expires?"
+      ],
+      "answer_markdown": "Open **Vision & Lens Vault**. The tabs separate current glasses, contact-lens records, prescription History and Expiring Soon items. Use **Add Glasses** or **Add Contact** to choose the record type. Glasses fields include right/left SPH, CYL and AXIS, plus optional ADD and PD. Contact-lens fields include right/left power, base curve, diameter, brand, lens type and replacement schedule. Enter the issue date; expiry date, prescribing professional, clinic and notes are available as record details. You can attach the original prescription file when creating a record or add it later from the record details, where the attachment can be downloaded/shared. When you save an updated prescription of the same type, the former current record moves to History instead of being overwritten. The app also displays expiry state and can create expiry reminders. This is a record-keeping feature; it does not calculate or prescribe lens power.",
+      "source_refs": [
+        {
+          "source_id": "patient_vision_vault",
+          "start_line": 31,
+          "end_line": 288
+        },
+        {
+          "source_id": "patient_vision_vault_add",
+          "start_line": 81,
+          "end_line": 299
+        },
+        {
+          "source_id": "patient_vision_vault_detail",
+          "start_line": 73,
+          "end_line": 189
+        },
+        {
+          "source_id": "vision_prescriptions_router",
+          "start_line": 1,
+          "end_line": 275
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.education_library",
+      "title": "Read Eye Health education content",
+      "category": "patient_education",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/education",
+      "keywords": [
+        "education",
+        "learn",
+        "articles",
+        "eye health",
+        "search education",
+        "recommended content"
+      ],
+      "question_variants": [
+        "Where can I read eye-health articles?",
+        "How do I search the education library?",
+        "Where can I open an assigned learning article?"
+      ],
+      "answer_markdown": "Open Learn & Eye Health to browse the education library. Use its search and category/recommended areas where shown, then select an article card to open the article detail page. The page uses the app language setting to choose available English or Urdu content. Educational material is not a substitute for personal clinical advice.",
+      "source_refs": [
+        {
+          "source_id": "patient_education",
+          "start_line": 1,
+          "end_line": 241
+        },
+        {
+          "source_id": "patient_education_detail",
+          "start_line": 1,
+          "end_line": 153
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.clinic_locator",
+      "title": "Find eye-care facilities with Clinic Locator",
+      "category": "patient_navigation",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/clinic-locator",
+      "keywords": [
+        "clinic locator",
+        "nearby clinic",
+        "eye hospital",
+        "ophthalmology clinic",
+        "map",
+        "location permission"
+      ],
+      "question_variants": [
+        "How do I find nearby eye clinics?",
+        "Where is Clinic Locator?",
+        "Why is the map not showing my location?"
+      ],
+      "answer_markdown": "Open Clinic Locator from the Patient workspace. The screen uses the clinic/map experience to help discover eye-care facilities. Location permission, device location availability and network access can affect nearby results and map presentation. This guide cannot see your current location or confirm clinic availability.",
+      "source_refs": [
+        {
+          "source_id": "patient_clinic_locator",
+          "start_line": 1,
+          "end_line": 1055
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.care_connections",
+      "title": "Manage your care-team connections",
+      "category": "patient_connections",
+      "roles": [
+        "Patient",
+        "Doctor"
+      ],
+      "provider_access": "verified",
+      "route": "/connections",
+      "keywords": [
+        "care team",
+        "connections",
+        "connect doctor",
+        "care request",
+        "accept request",
+        "decline request",
+        "revoke connection",
+        "block provider"
+      ],
+      "question_variants": [
+        "How do I connect with a doctor?",
+        "How can I accept a care request?",
+        "How do I remove a doctor from my care team?"
+      ],
+      "answer_markdown": "Open My Care Team/Connections. The screen separates accepted connections and incoming/outgoing requests and provides actions to send, accept, decline, cancel, revoke or block a request/relationship as available to your role. A Patient can search the directory and send a care request to an eligible provider. A request is not an accepted connection until the other party accepts it. Protected provider access to patient clinical records depends on an accepted care connection and the backend authorization rules.",
+      "source_refs": [
+        {
+          "source_id": "connection_screen",
+          "start_line": 1,
+          "end_line": 446
+        },
+        {
+          "source_id": "connections_router",
+          "start_line": 1,
+          "end_line": 625
+        },
+        {
+          "source_id": "connection_service",
+          "start_line": 1,
+          "end_line": 158
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.privacy_access",
+      "title": "Manage Privacy & Access, consent and QR-share history",
+      "category": "patient_privacy",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/privacy",
+      "keywords": [
+        "privacy",
+        "access log",
+        "access history",
+        "who accessed my records",
+        "consent",
+        "screening consent",
+        "qr sharing consent",
+        "turn off qr sharing",
+        "revoke all qr shares",
+        "revoke share",
+        "connected providers",
+        "clinical access",
+        "historical records",
+        "expired shares",
+        "revoked qr"
+      ],
+      "question_variants": [
+        "Where can I review access to my records?",
+        "How do I change privacy consent?",
+        "How can I revoke a QR share?",
+        "What happens if I turn off QR sharing consent?",
+        "Can I see expired or revoked Health Card shares?",
+        "Does removing a care connection delete old medical records?",
+        "Can I delete access history?"
+      ],
+      "answer_markdown": "Open **Privacy & Access**. Recent Access shows event metadata—who accessed a category, through which channel and when—not the clinical content itself. The page also shows connected providers and active QR shares, plus a share-history list for expired or revoked shares. You can manage the patient-owned screening-storage and QR-sharing consent controls here. Turning QR-sharing consent off revokes all active QR shares. You can revoke an individual QR share; it stops working immediately while its historical entry remains visible. Removing a connected provider stops that provider’s general access to current clinical records, but historical medical records are not deleted. Access history cannot be deleted by the patient. Use the Health Card page for creation and scope settings; this guide cannot inspect your actual access log or share tokens.",
+      "source_refs": [
+        {
+          "source_id": "patient_privacy",
+          "start_line": 61,
+          "end_line": 230
+        },
+        {
+          "source_id": "privacy_router",
+          "start_line": 1,
+          "end_line": 466
+        },
+        {
+          "source_id": "privacy_service",
+          "start_line": 1,
+          "end_line": 514
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.health_card_qr",
+      "title": "Create and manage Emergency and Temporary Digital Health Card QR shares",
+      "category": "patient_privacy",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "any",
+      "route": "/health-card",
+      "keywords": [
+        "health card",
+        "digital health card",
+        "qr code",
+        "share qr",
+        "emergency qr",
+        "temporary medical qr",
+        "temporary qr",
+        "share scopes",
+        "latest screening share",
+        "medication share",
+        "hba1c share",
+        "reports share",
+        "revoke qr",
+        "rotate emergency qr",
+        "offline emergency card",
+        "opaque secure link"
+      ],
+      "question_variants": [
+        "Where is my Health Card QR code?",
+        "How do I create a temporary QR share?",
+        "How can I revoke a QR share?",
+        "Can I create a temporary medical QR while offline?",
+        "What information can a temporary QR share?",
+        "What happens when I replace my Emergency QR?",
+        "Does the QR code contain my medical records?"
+      ],
+      "answer_markdown": "Open **Digital Health Card**. The screen displays your patient-controlled emergency information and offers a longer-lived Emergency QR with selectable disclosure fields, plus Temporary Medical QR sharing where you select the information categories and a duration. Temporary categories include items such as the latest screening, active medications, recent reports and latest HbA1c. The QR contains an opaque secure share link, not the medical information itself; the backend checks the token, expiry, revocation state and allowed fields before returning data. You can open the shared view, replace the Emergency QR (the previous QR stops working), or revoke a temporary share. Your last-synchronized emergency information may be visible offline, but creating/opening secure QR shares, changing disclosure settings and revoking shares require an internet connection. Review consent and selected scopes before sharing; turning QR-sharing consent off in Privacy & Access revokes all active shares.",
+      "source_refs": [
+        {
+          "source_id": "patient_health_card",
+          "start_line": 71,
+          "end_line": 365
+        },
+        {
+          "source_id": "patient_privacy",
+          "start_line": 61,
+          "end_line": 230
+        },
+        {
+          "source_id": "privacy_service",
+          "start_line": 1,
+          "end_line": 514
+        },
+        {
+          "source_id": "privacy_router",
+          "start_line": 1,
+          "end_line": 466
+        }
+      ]
+    },
+    {
+      "doc_id": "patient.offline_mode",
+      "title": "Understand Patient Offline Mode and pending synchronization",
+      "category": "patient_offline",
+      "roles": [
+        "Patient"
+      ],
+      "provider_access": "basic",
+      "route": "/offline",
+      "keywords": [
+        "offline",
+        "no internet",
+        "last synchronized",
+        "last sync",
+        "pending actions",
+        "sync now",
+        "saved education",
+        "offline cache",
+        "offline status banner",
+        "queued action",
+        "cached emergency information"
+      ],
+      "question_variants": [
+        "Why does the app say Offline Mode?",
+        "How do I see the last synchronized data?",
+        "How do I sync pending actions?",
+        "What can I use when EyeCare AI is offline?",
+        "Does the Health Card QR work offline?"
+      ],
+      "answer_markdown": "When the Patient app detects loss of connectivity, the Offline Status banner appears above the workspace. Tap it to open **Offline Mode**, which shows connection state, last synchronization information, cached content and pending actions. Use the sync action after connectivity returns. Offline access is limited: some previously synchronized information and selected cached content may remain available, but not every feature or action works offline. The Digital Health Card may show the last-synchronized emergency information; secure QR creation/opening, disclosure-setting changes and revocation still require the backend. Treat cached information as a prior snapshot until synchronization completes.",
+      "source_refs": [
+        {
+          "source_id": "offline_banner",
+          "start_line": 1,
+          "end_line": 38
+        },
+        {
+          "source_id": "patient_offline",
+          "start_line": 1,
+          "end_line": 159
+        },
+        {
+          "source_id": "network_provider",
+          "start_line": 1,
+          "end_line": 134
+        }
+      ]
+    },
+    {
+      "doc_id": "doctor.dashboard",
+      "title": "Use the Doctor dashboard",
+      "category": "doctor_workspace",
+      "roles": [
+        "Doctor"
+      ],
+      "provider_access": "basic",
+      "route": "/doctor/dashboard",
+      "keywords": [
+        "doctor dashboard",
+        "doctor home",
+        "quick actions",
+        "connected patients",
+        "case watchlist",
+        "consultation cockpit"
+      ],
+      "question_variants": [
+        "What is on the Doctor dashboard?",
+        "Where do I start a consultation?",
+        "Which tools are available in the Doctor workspace?"
+      ],
+      "answer_markdown": "The Doctor dashboard is the entry point to the Doctor workspace and provides shortcuts to patient search, screening-report summaries, clinical tools, connected patients, Watchlist, appointments, consultations and messages. Some clinical actions require a verified, active provider account and current patient-specific authorization. A dashboard shortcut does not itself grant access to a patient record.",
+      "source_refs": [
+        {
+          "source_id": "doctor_dashboard",
+          "start_line": 1,
+          "end_line": 688
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "doctor.find_patients",
+      "title": "Find a patient and request a care connection",
+      "category": "doctor_access",
+      "roles": [
+        "Doctor"
+      ],
+      "provider_access": "verified",
+      "route": "/doctor/search-patient",
+      "keywords": [
+        "find patients",
+        "search patient",
+        "patient directory",
+        "care request",
+        "connect to patient",
+        "patient profile"
+      ],
+      "question_variants": [
+        "How do I search for a patient?",
+        "How do I request access to a patient?",
+        "Why can I find a patient but not open clinical details?"
+      ],
+      "answer_markdown": "Use Find Patients/Search Patient in the Doctor workspace. The directory/search flow is for finding a patient and initiating the formal care-connection request. Basic directory identity does not automatically grant access to clinical records. The patient must accept the connection before protected clinical access becomes available, and the backend checks provider verification, account status, relationship status and the required clinical scope.",
+      "source_refs": [
+        {
+          "source_id": "doctor_dashboard",
+          "start_line": 1,
+          "end_line": 688
+        },
+        {
+          "source_id": "doctor_search_patient",
+          "start_line": 1,
+          "end_line": 11
+        },
+        {
+          "source_id": "connection_screen",
+          "start_line": 1,
+          "end_line": 446
+        },
+        {
+          "source_id": "connections_router",
+          "start_line": 1,
+          "end_line": 625
+        },
+        {
+          "source_id": "connection_service",
+          "start_line": 1,
+          "end_line": 158
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "doctor.appointments_consultations",
+      "title": "Manage Doctor appointment requests and Consultation Cockpit records",
+      "category": "doctor_clinical",
+      "roles": [
+        "Doctor"
+      ],
+      "provider_access": "verified",
+      "route": "/doctor/appointments",
+      "keywords": [
+        "doctor appointment",
+        "confirm visit",
+        "decline visit",
+        "reject appointment",
+        "start consultation",
+        "continue consultation",
+        "consultation cockpit",
+        "consultation records",
+        "in progress encounter",
+        "completed encounter",
+        "completed visit read only",
+        "addendum",
+        "autosaved consultation",
+        "clinical summary"
+      ],
+      "question_variants": [
+        "How do I confirm an appointment request?",
+        "How do I decline a requested visit?",
+        "How do I start or continue a consultation?",
+        "Where are my in-progress consultation drafts?",
+        "How do I view a completed clinical summary?",
+        "Can I edit a completed consultation?",
+        "How do I add a correction to a completed consultation?"
+      ],
+      "answer_markdown": "Open **Doctor Appointments** to review requested visits. For a Pending request, use Confirm Visit or Decline. For a Confirmed visit, use Start Consultation; when an encounter draft already exists, the action becomes Continue Consultation. The Consultation Cockpit lists encounters separately as In Progress and Completed. In-progress work is autosaved and can be continued. Open a completed encounter to view its clinical summary; the completed encounter is read-only. If a correction is needed later, add an addendum rather than changing the completed encounter. Completion also updates the appointment, visit history and patient summary. Protected operations still depend on the authenticated Doctor account and backend patient-access checks.",
+      "source_refs": [
+        {
+          "source_id": "doctor_appointments",
+          "start_line": 56,
+          "end_line": 155
+        },
+        {
+          "source_id": "doctor_consultations",
+          "start_line": 52,
+          "end_line": 101
+        },
+        {
+          "source_id": "doctor_consultation_detail",
+          "start_line": 146,
+          "end_line": 350
+        },
+        {
+          "source_id": "consultations_router",
+          "start_line": 1,
+          "end_line": 623
+        },
+        {
+          "source_id": "appointments_router",
+          "start_line": 1,
+          "end_line": 199
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "doctor.medication_reconciliation",
+      "title": "Reconcile a patient medication list during a Doctor consultation",
+      "category": "doctor_clinical",
+      "roles": [
+        "Doctor"
+      ],
+      "provider_access": "verified",
+      "route": "/doctor/medication-reconciliation/:id",
+      "keywords": [
+        "medication reconciliation",
+        "reconcile medication",
+        "confirm medication",
+        "change medication",
+        "stop medication",
+        "start medication",
+        "medication schedule",
+        "morning noon evening night",
+        "dosage field",
+        "intake instruction",
+        "clinical instructions",
+        "reason note",
+        "reconciliation history",
+        "prescription history"
+      ],
+      "question_variants": [
+        "Where do I reconcile patient medication information?",
+        "How do I confirm a current medication?",
+        "How do I record a medication change or stop?",
+        "How do I add a medication schedule during a consultation?",
+        "Where can I review medication reconciliation history?"
+      ],
+      "answer_markdown": "Open the Medication Reconciliation workflow from the relevant Doctor consultation/encounter. Review the active medication list and use the available **Confirmed**, **Change** or **Stop** actions; use **Start New Medication** to record a new item. The editor includes medication name, dosage, a Morning/Noon/Evening/Night schedule, intake instructions, clinical instructions and a reason/note. Reconciliation History records the actions and reasons. Stopping a medication keeps it in history; changing or starting a medication creates a new historical record rather than overwriting the existing prescription. The encounter’s completed state disables editing. This is a clinician workflow only; the Assistant must not recommend a medicine or dose.",
+      "source_refs": [
+        {
+          "source_id": "doctor_medication_reconciliation",
+          "start_line": 33,
+          "end_line": 268
+        },
+        {
+          "source_id": "medication_reconciliation_router",
+          "start_line": 1,
+          "end_line": 380
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "doctor.watchlist",
+      "title": "Use the Doctor Case Watchlist",
+      "category": "doctor_clinical",
+      "roles": [
+        "Doctor"
+      ],
+      "provider_access": "verified",
+      "route": "/doctor/watchlist",
+      "keywords": [
+        "watchlist",
+        "bookmark patient",
+        "bookmarked case",
+        "follow up",
+        "review reminder",
+        "saved patient"
+      ],
+      "question_variants": [
+        "Where are my bookmarked patient cases?",
+        "How do I open my Watchlist?",
+        "Does a bookmark grant access to a patient record?"
+      ],
+      "answer_markdown": "Open Watchlist/Case Watchlist from the Doctor workspace. It is used to return to cases the Doctor has bookmarked for later attention. A bookmark is not a care connection and does not grant clinical access. If the underlying patient authorization is no longer valid, the case may appear as locked until access is restored through the approved workflow.",
+      "source_refs": [
+        {
+          "source_id": "doctor_watchlist",
+          "start_line": 1,
+          "end_line": 385
+        },
+        {
+          "source_id": "watchlist_router",
+          "start_line": 1,
+          "end_line": 253
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "doctor.hospital_privileges",
+      "title": "View Hospital Privileges assigned to your Doctor account",
+      "category": "doctor_clinical",
+      "roles": [
+        "Doctor"
+      ],
+      "provider_access": "verified",
+      "route": "/doctor/privileges",
+      "keywords": [
+        "hospital privileges",
+        "doctor privileges",
+        "affiliation",
+        "clinical authority",
+        "license status",
+        "privilege expiry",
+        "oct review"
+      ],
+      "question_variants": [
+        "Where can I see my hospital privileges?",
+        "Can I edit my hospital privileges?",
+        "Why is a clinical procedure unavailable?"
+      ],
+      "answer_markdown": "Open Hospital Privileges in the Doctor workspace. This is a read-only view of the Doctor’s hospital affiliations, credential state and institution-specific privileges. A Hospital manages its own affiliation and granted privileges; SuperAdmin owns the global verified professional credential. Expired, revoked or inactive privileges do not authorize the governed clinical action. Ask the relevant Hospital administrator about a hospital-specific privilege issue.",
+      "source_refs": [
+        {
+          "source_id": "doctor_privileges",
+          "start_line": 1,
+          "end_line": 95
+        },
+        {
+          "source_id": "credential_privilege_service",
+          "start_line": 1,
+          "end_line": 312
+        },
+        {
+          "source_id": "credentials_privileges_router",
+          "start_line": 1,
+          "end_line": 441
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "hospital.dashboard",
+      "title": "Use the Hospital dashboard",
+      "category": "hospital_workspace",
+      "roles": [
+        "Hospital"
+      ],
+      "provider_access": "basic",
+      "route": "/hospital/dashboard",
+      "keywords": [
+        "hospital dashboard",
+        "facility dashboard",
+        "patient directory",
+        "equipment summary",
+        "hospital analytics",
+        "doctors privileges",
+        "audit logs"
+      ],
+      "question_variants": [
+        "What can I do from the Hospital dashboard?",
+        "Where are Hospital operations shortcuts?"
+      ],
+      "answer_markdown": "The Hospital dashboard provides shortcuts to the patient directory, clinical report upload, screening reports, Hospital analytics, Eye Equipment, Doctors & Privileges and Audit Logs. It also displays facility/operational summaries. Protected clinical and management actions require a verified, active Hospital account and are further constrained by backend authorization and Hospital-specific privileges.",
+      "source_refs": [
+        {
+          "source_id": "hospital_dashboard",
+          "start_line": 1,
+          "end_line": 488
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "hospital.upload_report",
+      "title": "Upload a clinical report for an authorized patient",
+      "category": "hospital_clinical",
+      "roles": [
+        "Hospital"
+      ],
+      "provider_access": "verified",
+      "route": "/hospital/upload-report",
+      "keywords": [
+        "hospital report upload",
+        "clinical report",
+        "upload report",
+        "report type",
+        "clinical findings",
+        "patient id"
+      ],
+      "question_variants": [
+        "How does Hospital staff upload a clinical report?",
+        "Where can I upload a report for a patient?"
+      ],
+      "answer_markdown": "Open Upload Clinical Report in the Hospital workspace. Complete the report classification/type and clinical findings or notes, select the supported file, and provide a patient association only where the application authorizes it. Submit the form and review the success/error result. The backend enforces provider verification and patient-access requirements before protected upload/storage operations.",
+      "source_refs": [
+        {
+          "source_id": "hospital_report_upload",
+          "start_line": 1,
+          "end_line": 252
+        },
+        {
+          "source_id": "hospital_router",
+          "start_line": 1,
+          "end_line": 318
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "hospital.reports_analytics_audit",
+      "title": "Review Hospital screening reports, overview metrics and audit logs",
+      "category": "hospital_clinical",
+      "roles": [
+        "Hospital"
+      ],
+      "provider_access": "verified",
+      "route": "/hospital/reports",
+      "keywords": [
+        "screening reports",
+        "hospital analytics",
+        "hospital overview",
+        "audit logs",
+        "security events",
+        "access history",
+        "audit action",
+        "resource id",
+        "audit timestamp",
+        "refresh logs"
+      ],
+      "question_variants": [
+        "Where can I see Hospital screening reports?",
+        "Where are Hospital analytics?",
+        "How do I review Hospital audit logs?",
+        "What details are shown in Hospital Audit Logs?"
+      ],
+      "answer_markdown": "Use **Screening Reports** to review report records available to the authenticated Hospital account. Open **Overview/Analytics** for the facility-level metrics displayed by the app. Open **Audit Logs** to review security/compliance events; each item displays an action, resource and optional resource ID, plus its recorded date/time. The list can be refreshed. These areas are permission-controlled and do not make every patient record visible to every Hospital user.",
+      "source_refs": [
+        {
+          "source_id": "hospital_reports",
+          "start_line": 1,
+          "end_line": 267
+        },
+        {
+          "source_id": "hospital_overview",
+          "start_line": 1,
+          "end_line": 257
+        },
+        {
+          "source_id": "hospital_audit_logs",
+          "start_line": 25,
+          "end_line": 109
+        },
+        {
+          "source_id": "privacy_service",
+          "start_line": 1,
+          "end_line": 514
+        },
+        {
+          "source_id": "privacy_router",
+          "start_line": 1,
+          "end_line": 466
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "hospital.equipment_lifecycle",
+      "title": "Manage Hospital equipment inventory and lifecycle events",
+      "category": "hospital_operations",
+      "roles": [
+        "Hospital"
+      ],
+      "provider_access": "verified",
+      "route": "/hospital/equipment",
+      "keywords": [
+        "eye equipment",
+        "ophthalmic equipment",
+        "fundus camera",
+        "oct scanner",
+        "slit lamp",
+        "retinal laser",
+        "tonometer",
+        "service due",
+        "calibration due",
+        "downtime",
+        "out of service",
+        "under maintenance",
+        "repair",
+        "retire device",
+        "retirement permanent",
+        "lifecycle history",
+        "next service date",
+        "next calibration date"
+      ],
+      "question_variants": [
+        "Where can I track eye equipment?",
+        "How do I record device calibration?",
+        "How do I mark equipment out of service?",
+        "How do I report equipment downtime?",
+        "How do I add a service record and next due date?",
+        "Can I reactivate retired equipment?",
+        "Where can I review equipment lifecycle history?"
+      ],
+      "answer_markdown": "Open **Equipment** in the Hospital workspace. The inventory provides equipment search/filter controls and operational summaries, including service due, calibration due and out-of-service states. Open an asset to see its details, due information and Lifecycle History. Available events include Service, Calibration, Downtime Start/End, Repair, Status Change and Retirement. Service and calibration entries can include the next due date; work fields include performed-by/vendor, reference/work-order, cost and notes where applicable. Downtime Start marks the device Out of Service; Downtime End returns it to Operational. Retirement is permanent: the asset and its lifecycle history remain visible read-only and cannot be reactivated. For temporary unavailability, use Out of Service or Under Maintenance instead of Retirement.",
+      "source_refs": [
+        {
+          "source_id": "hospital_equipment",
+          "start_line": 1,
+          "end_line": 230
+        },
+        {
+          "source_id": "hospital_equipment_detail",
+          "start_line": 50,
+          "end_line": 220
+        },
+        {
+          "source_id": "hospital_equipment_event",
+          "start_line": 29,
+          "end_line": 250
+        },
+        {
+          "source_id": "equipment_service",
+          "start_line": 1,
+          "end_line": 336
+        },
+        {
+          "source_id": "equipment_router",
+          "start_line": 1,
+          "end_line": 480
+        }
+      ]
+    },
+    {
+      "doc_id": "hospital.doctors_privileges",
+      "title": "Manage Hospital Doctor affiliations and institution-specific privileges",
+      "category": "hospital_operations",
+      "roles": [
+        "Hospital"
+      ],
+      "provider_access": "verified",
+      "route": "/hospital/doctors",
+      "keywords": [
+        "doctors privileges",
+        "hospital doctor affiliation",
+        "affiliated doctor",
+        "add verified doctor",
+        "search verified doctor",
+        "grant privilege",
+        "revoke privilege",
+        "pause affiliation",
+        "end affiliation",
+        "reactivate affiliation",
+        "license expiry",
+        "credential status",
+        "global credential",
+        "institution privilege expiry",
+        "global Doctor medical license",
+        "edit global Doctor credential",
+        "change global medical license",
+        "update global Doctor license",
+        "read-only global credential",
+        "global verified credential"
+      ],
+      "question_variants": [
+        "How do I add a Doctor to my Hospital?",
+        "Where do I grant Doctor privileges?",
+        "Can Hospital change a Doctor global license?",
+        "How do I pause or end a Doctor affiliation?",
+        "Why can’t I grant a privilege to a Doctor?",
+        "Can I set an expiry date for a Hospital privilege?",
+        "Can Hospital edit the global Doctor medical license?",
+        "Can a Hospital update a verified Doctor global credential?",
+        "Why can Hospital only view the global Doctor license?"
+      ],
+      "answer_markdown": "Open **Doctors & Privileges** in the Hospital workspace. Search the verified-Doctor directory by name, specialization or license number, then add an eligible Doctor to establish a Hospital affiliation. Open the Doctor’s detail to update affiliation information such as department, position and join date; pause, reactivate or end the affiliation; and grant/revoke the available Hospital-specific privileges, optionally setting an expiry date. The privilege editor is blocked unless the affiliation is active and the global professional credential is valid or expiring; invalid/expired credentials do not authorize grants. Ending or pausing an affiliation revokes the Hospital’s active privileges while retaining historical records. Hospital users can view the global verified credential but cannot edit it—global credential maintenance belongs to SuperAdmin. Changes are audited.",
+      "source_refs": [
+        {
+          "source_id": "hospital_doctors",
+          "start_line": 25,
+          "end_line": 175
+        },
+        {
+          "source_id": "hospital_doctor_detail",
+          "start_line": 71,
+          "end_line": 218
+        },
+        {
+          "source_id": "credential_privilege_service",
+          "start_line": 1,
+          "end_line": 312
+        },
+        {
+          "source_id": "credentials_privileges_router",
+          "start_line": 1,
+          "end_line": 441
+        },
+        {
+          "source_id": "backend_access_control",
+          "start_line": 1,
+          "end_line": 493
+        }
+      ]
+    },
+    {
+      "doc_id": "superadmin.dashboard",
+      "title": "Use the SuperAdmin governance dashboard",
+      "category": "superadmin_workspace",
+      "roles": [
+        "SuperAdmin"
+      ],
+      "provider_access": "internal_only",
+      "route": "/superadmin/dashboard",
+      "keywords": [
+        "superadmin dashboard",
+        "provider verification queue",
+        "verified accounts",
+        "suspended accounts",
+        "audit history"
+      ],
+      "question_variants": [
+        "What is on the SuperAdmin dashboard?",
+        "Where can SuperAdmin open the verification queue?"
+      ],
+      "answer_markdown": "The SuperAdmin dashboard is the provider-verification and account-governance workspace. It links to the verification queue and audit history and displays the account/verification summaries implemented by the application. The current AppShell does not expose the floating AI Assistant to SuperAdmin accounts; this entry is retained for the internal Phase 4 content catalogue and is not returned by the query interface.",
+      "source_refs": [
+        {
+          "source_id": "superadmin_dashboard",
+          "start_line": 1,
+          "end_line": 110
+        },
+        {
+          "source_id": "superadmin_verifications",
+          "start_line": 1,
+          "end_line": 119
+        },
+        {
+          "source_id": "app_shell",
+          "start_line": 1,
+          "end_line": 207
+        }
+      ],
+      "assistant_exposed": false
+    },
+    {
+      "doc_id": "superadmin.review_verification",
+      "title": "Review and decide Doctor or Hospital provider verification",
+      "category": "superadmin_governance",
+      "roles": [
+        "SuperAdmin"
+      ],
+      "provider_access": "internal_only",
+      "route": "/superadmin/verifications",
+      "keywords": [
+        "verification queue",
+        "approve provider",
+        "verify doctor",
+        "verify hospital",
+        "request changes",
+        "reject provider",
+        "suspend account",
+        "reactivate account",
+        "disable account",
+        "verification status",
+        "under review",
+        "ready to submit",
+        "missing documents",
+        "search provider"
+      ],
+      "question_variants": [
+        "How does SuperAdmin review a provider?",
+        "Where can I approve or reject a verification?",
+        "How do I suspend a provider account?",
+        "How can I filter the verification queue by Doctor or Hospital?",
+        "Why is Approve & Verify disabled?"
+      ],
+      "answer_markdown": "In the SuperAdmin workspace, open **Verification Queue**. Filter the provider list using the available verification-status, account-status and role controls, then search/open the provider record. Review the submitted identity, credential fields and uploaded documents. Every decision requires a reason and is written to verification audit history. Approve & Verify is available only when the application reports the provider as under review and ready to submit. Other available decisions include Request Changes, Reject, Suspend, Reactivate and Disable Account; the action shown depends on the current verification/account state. This privileged governance workflow is not available to Patient, Doctor or Hospital users, and the current Assistant is not exposed to SuperAdmin.",
+      "source_refs": [
+        {
+          "source_id": "superadmin_verifications",
+          "start_line": 25,
+          "end_line": 98
+        },
+        {
+          "source_id": "superadmin_verification_detail",
+          "start_line": 61,
+          "end_line": 190
+        },
+        {
+          "source_id": "provider_verification_router",
+          "start_line": 1,
+          "end_line": 253
+        },
+        {
+          "source_id": "superadmin_router",
+          "start_line": 1,
+          "end_line": 366
+        }
+      ],
+      "assistant_exposed": false
+    },
+    {
+      "doc_id": "superadmin.credentials_audit",
+      "title": "Maintain global Doctor credentials and review provider audit history",
+      "category": "superadmin_governance",
+      "roles": [
+        "SuperAdmin"
+      ],
+      "provider_access": "internal_only",
+      "route": "/superadmin/verification/:id",
+      "keywords": [
+        "global doctor credential",
+        "license maintenance",
+        "medical license",
+        "licensing authority",
+        "credential expiry",
+        "credential update",
+        "credential audit",
+        "review reason",
+        "audit history",
+        "verification audit"
+      ],
+      "question_variants": [
+        "Where can SuperAdmin update a verified Doctor credential?",
+        "Where can I review provider decisions?",
+        "Why does credential update require a reason?",
+        "Can Hospital edit the global Doctor license record?"
+      ],
+      "answer_markdown": "Open a provider’s SuperAdmin verification-detail screen. For an eligible verified Doctor, the **Global Doctor Credential Maintenance** section lets SuperAdmin update the canonical professional-credential fields. A reason is required; the update is written to credential audit history. The SuperAdmin Audit History screen lists provider review events. Hospital users may view a Doctor’s global credential but cannot edit it; their authority is limited to their own affiliation and Hospital-specific privileges. These are privileged governance operations and are not exposed through the Assistant.",
+      "source_refs": [
+        {
+          "source_id": "superadmin_verification_detail",
+          "start_line": 61,
+          "end_line": 155
+        },
+        {
+          "source_id": "superadmin_audit",
+          "start_line": 1,
+          "end_line": 54
+        },
+        {
+          "source_id": "superadmin_router",
+          "start_line": 1,
+          "end_line": 366
+        },
+        {
+          "source_id": "credential_privilege_service",
+          "start_line": 1,
+          "end_line": 312
+        }
+      ],
+      "assistant_exposed": false
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import {
   ActivityIndicator,
   Animated,
@@ -35,10 +35,8 @@ import { useLanguage } from "../services/i18n";
 import { useAppTheme } from "../providers/AppThemeProvider";
 import {
   createAssistantSession,
-  getAssistantHealth,
   getAssistantMessages,
   getAuthorizedAssistantPatients,
-  type AssistantHealth,
   type AssistantLanguage,
   type AssistantMessage,
   type AssistantSession,
@@ -65,7 +63,7 @@ const COPY = {
     empty: "Ask about diabetic retinopathy, screening, HbA1c, medicines, or your saved EyeCare AI record.",
     listen: "Listen",
     stop: "Stop",
-    source: "Sources",
+    source: "Source",
     voiceReady: "Tap the microphone and speak in English.",
     listening: "Listening... tap again to finish",
     transcribing: "Converting voice to text...",
@@ -77,8 +75,6 @@ const COPY = {
     patientsError: "Unable to load authorized patients.",
     contextError: "Unable to change patient context.",
     speechError: "A matching speech voice is not available on this device.",
-    english: "English",
-    urdu: "اردو",
   },
   ur: {
     title: "آئی کیئر ہیلتھ اسسٹنٹ",
@@ -93,7 +89,7 @@ const COPY = {
     empty: "ذیابیطس ریٹینوپیتھی، اسکریننگ، HbA1c، ادویات یا اپنے محفوظ ریکارڈ کے بارے میں سوال کریں۔",
     listen: "سنیں",
     stop: "روکیں",
-    source: "ذرائع",
+    source: "ماخذ",
     voiceReady: "مائیک دبائیں اور اردو میں بولیں۔",
     listening: "سن رہا ہے... ختم کرنے کے لیے دوبارہ دبائیں",
     transcribing: "آواز کو متن میں بدلا جا رہا ہے...",
@@ -105,8 +101,6 @@ const COPY = {
     patientsError: "مجاز مریضوں کی فہرست لوڈ نہیں ہو سکی۔",
     contextError: "مریض کا ریکارڈ تبدیل نہیں ہو سکا۔",
     speechError: "اس ڈیوائس پر مناسب اردو آواز دستیاب نہیں ہے۔",
-    english: "English",
-    urdu: "اردو",
   },
 } as const;
 
@@ -129,6 +123,98 @@ function welcomeMessage(language: AssistantLanguage, sessionId = ""): AssistantM
 const isUrduMessage = (message: AssistantMessage) =>
   message.language === "ur" || /[\u0600-\u06FF]/.test(message.content || "");
 
+
+// Only show sources that point to a real Expo app screen. Backend files,
+// patient-record labels, unknown paths, and generic source IDs are intentionally hidden.
+const FRONTEND_PAGE_SOURCE_LABELS: Record<string, string> = {
+  "frontend/app/upload.tsx": "Upload Screening",
+  "frontend/app/result.tsx": "Screening Result",
+  "frontend/app/tabs/dashboard.tsx": "Patient Dashboard",
+  "frontend/app/tabs/history.tsx": "Health History",
+  "frontend/app/analytics.tsx": "My Analytics",
+  "frontend/app/appointments.tsx": "Appointments",
+  "frontend/app/book-appointment.tsx": "Book Appointment",
+  "frontend/app/prescriptions.tsx": "Prescriptions",
+  "frontend/app/vision-tests.tsx": "Vision Tests",
+  "frontend/app/vision-simulator.tsx": "Vision Simulator",
+  "frontend/app/vision-vault/index.tsx": "Vision Vault",
+  "frontend/app/education/index.tsx": "Education Library",
+  "frontend/app/clinic-locator.tsx": "Clinic Locator",
+  "frontend/app/connections.tsx": "Care Connections",
+  "frontend/app/privacy.tsx": "Privacy & Access",
+  "frontend/app/health-card/index.tsx": "Health Card",
+  "frontend/app/offline.tsx": "Offline Mode",
+  "frontend/app/settings.tsx": "Settings",
+  "frontend/app/notifications.tsx": "Notifications",
+  "frontend/app/messages.tsx": "Messages",
+  "frontend/app/doctor/dashboard.tsx": "Doctor Dashboard",
+  "frontend/app/doctor/search-patient.tsx": "Patient Search",
+  "frontend/app/doctor/appointments.tsx": "Doctor Appointments",
+  "frontend/app/doctor/consultations.tsx": "Doctor Consultations",
+  "frontend/app/doctor/consultation/[id].tsx": "Consultation Details",
+  "frontend/app/doctor/medication-reconciliation/[id].tsx": "Medication Reconciliation",
+  "frontend/app/doctor/watchlist.tsx": "Doctor Watchlist",
+  "frontend/app/doctor/privileges.tsx": "Hospital Privileges",
+  "frontend/app/hospital/dashboard.tsx": "Hospital Dashboard",
+  "frontend/app/hospital/upload-report.tsx": "Upload Clinical Report",
+  "frontend/app/hospital/reports.tsx": "Hospital Reports",
+  "frontend/app/hospital/overview.tsx": "Hospital Overview",
+  "frontend/app/hospital/equipment/index.tsx": "Equipment Management",
+  "frontend/app/hospital/equipment/[id]/index.tsx": "Equipment Details",
+  "frontend/app/hospital/equipment/[id]/event.tsx": "Equipment Events",
+  "frontend/app/hospital/doctors/index.tsx": "Hospital Doctors",
+  "frontend/app/hospital/doctors/[doctorid]/index.tsx": "Doctor Details",
+  "frontend/app/hospital/audit-logs.tsx": "Hospital Audit Logs",
+  "frontend/app/superadmin/dashboard.tsx": "SuperAdmin Dashboard",
+  "frontend/app/superadmin/verifications.tsx": "Provider Verifications",
+  "frontend/app/superadmin/verification/[id].tsx": "Verification Details",
+  "frontend/app/superadmin/audit.tsx": "SuperAdmin Audit",
+};
+
+type AssistantSource = NonNullable<AssistantMessage["sources"]>[number];
+
+function getFrontendPageSources(
+  sources: AssistantMessage["sources"]
+): Array<{ source: AssistantSource; label: string }> {
+  if (!sources?.length) return [];
+
+  const seen = new Set<string>();
+  const visible: Array<{ source: AssistantSource; label: string }> = [];
+
+  for (const source of sources) {
+    const metadata = source as AssistantSource & {
+      path?: string;
+      source_id?: string;
+      sourceId?: string;
+    };
+    const candidates = [
+      metadata.path,
+      metadata.title,
+      metadata.source_id,
+      metadata.sourceId,
+      metadata.url,
+    ];
+
+    let label: string | undefined;
+    for (const candidate of candidates) {
+      if (typeof candidate !== "string") continue;
+      const normalized = candidate.replace(/\\/g, "/");
+      const match = normalized.match(/(frontend\/app\/[^\s"'<>]+\.tsx?)/i);
+      if (!match) continue;
+      const pagePath = match[1].replace(/[),.;]+$/, "").toLowerCase();
+      label = FRONTEND_PAGE_SOURCE_LABELS[pagePath];
+      if (label) break;
+    }
+
+    // Hide sources that are not explicitly mapped to a real frontend page.
+    if (!label || seen.has(label)) continue;
+    seen.add(label);
+    visible.push({ source, label });
+  }
+
+  return visible;
+}
+
 export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
   const { language: appLanguage } = useLanguage();
   const { reduceMotion } = useAppTheme();
@@ -146,7 +232,6 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
   const [authorizedPatients, setAuthorizedPatients] = useState<AuthorizedAssistantPatient[]>([]);
-  const [assistantHealth, setAssistantHealth] = useState<AssistantHealth | null>(null);
   const [voiceState, setVoiceState] = useState<"idle" | "listening" | "transcribing">("idle");
   const [speakingMessageId, setSpeakingMessageId] = useState<string | null>(null);
 
@@ -256,11 +341,7 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
     setLoading(true);
     setError("");
     try {
-      const [activeSession, health] = await Promise.all([
-        ensureSession(),
-        getAssistantHealth().catch(() => null),
-      ]);
-      if (health) setAssistantHealth(health);
+      const activeSession = await ensureSession();
       const result = await getAssistantMessages(activeSession.id);
       setMessages(
         result.messages.length
@@ -499,11 +580,6 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
     return undefined;
   }, [messages.length]);
 
-  const modeLabel = useMemo(() => {
-    if (!assistantHealth) return "RAG";
-    return assistantHealth.answerMode === "rag_llm" ? "RAG + LLM" : "Local RAG";
-  }, [assistantHealth]);
-
   return (
     <>
       <Pressable
@@ -554,9 +630,6 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
                     <Text style={[styles.panelTitle, isRTL && styles.rtlText]}>
                       {copy.title}
                     </Text>
-                    <Text style={[styles.panelSubtitle, isRTL && styles.rtlText]}>
-                      {role} · {modeLabel} · {session?.patientId ? copy.authorizedContext : copy.basicMode}
-                    </Text>
                   </View>
                 </View>
                 <Pressable
@@ -569,30 +642,6 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
                 >
                   <Ionicons name="close" size={22} color={colors.white} />
                 </Pressable>
-              </View>
-
-              <View style={[styles.languageRow, isRTL && styles.rowReverse]}>
-                <Text style={[styles.languageLabel, isRTL && styles.rtlText]}>
-                  {answerLanguage === "ur" ? "جواب کی زبان" : "Answer language"}
-                </Text>
-                <View style={styles.languageToggle}>
-                  <Pressable
-                    onPress={() => setAnswerLanguage("en")}
-                    style={[styles.languageButton, answerLanguage === "en" && styles.languageButtonActive]}
-                  >
-                    <Text style={[styles.languageButtonText, answerLanguage === "en" && styles.languageButtonTextActive]}>
-                      {copy.english}
-                    </Text>
-                  </Pressable>
-                  <Pressable
-                    onPress={() => setAnswerLanguage("ur")}
-                    style={[styles.languageButton, answerLanguage === "ur" && styles.languageButtonActive]}
-                  >
-                    <Text style={[styles.languageButtonText, answerLanguage === "ur" && styles.languageButtonTextActive]}>
-                      {copy.urdu}
-                    </Text>
-                  </Pressable>
-                </View>
               </View>
 
               <View style={[styles.notice, isRTL && styles.rowReverse]}>
@@ -699,6 +748,7 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
                   renderItem={({ item }) => {
                     const messageUrdu = isUrduMessage(item);
                     const speaking = speakingMessageId === item.id;
+                    const pageSources = getFrontendPageSources(item.sources);
                     return (
                       <View
                         style={[
@@ -742,43 +792,41 @@ export default function AIAssistantWidget({ role }: AIAssistantWidgetProps) {
                                     : messageUrdu ? COPY.ur.listen : COPY.en.listen}
                                 </Text>
                               </Pressable>
-                              {item.mode ? (
-                                <View style={styles.modeChip}>
-                                  <Text style={styles.modeChipText}>
-                                    {item.mode === "rag_llm" ? "RAG + LLM" : "RAG"}
-                                  </Text>
-                                </View>
-                              ) : null}
                             </View>
                           ) : null}
 
-                          {item.role === "assistant" && item.sources?.length ? (
+                          {item.role === "assistant" && pageSources.length > 0 ? (
                             <View style={styles.sourcesBox}>
                               <Text style={[styles.sourcesTitle, messageUrdu && styles.rtlText]}>
                                 {messageUrdu ? COPY.ur.source : COPY.en.source}
                               </Text>
-                              {item.sources.map((source, index) => (
-                                <Pressable
-                                  key={`${source.id}-${index}`}
-                                  disabled={!source.url}
-                                  onPress={() => {
-                                    if (source.url) void Linking.openURL(source.url);
-                                  }}
-                                  style={({ pressed }) => [styles.sourceRow, pressed && styles.pressed]}
-                                >
-                                  <Ionicons
-                                    name={source.kind === "patient_context" ? "person-circle-outline" : "link-outline"}
-                                    size={13}
-                                    color={colors.teal800}
-                                  />
-                                  <Text
-                                    numberOfLines={2}
-                                    style={[styles.sourceText, messageUrdu && styles.rtlText]}
+                              {pageSources.map(({ source, label }, index) => {
+                                const sourceUrl = typeof source.url === "string" && /^https?:\/\//i.test(source.url)
+                                  ? source.url
+                                  : undefined;
+                                return (
+                                  <Pressable
+                                    key={`${source.id}-${label}-${index}`}
+                                    disabled={!sourceUrl}
+                                    onPress={() => {
+                                      if (sourceUrl) void Linking.openURL(sourceUrl);
+                                    }}
+                                    style={({ pressed }) => [styles.sourceRow, pressed && styles.pressed]}
                                   >
-                                    {source.title}
-                                  </Text>
-                                </Pressable>
-                              ))}
+                                    <Ionicons
+                                      name="document-text-outline"
+                                      size={13}
+                                      color={colors.teal800}
+                                    />
+                                    <Text
+                                      numberOfLines={2}
+                                      style={[styles.sourceText, messageUrdu && styles.rtlText]}
+                                    >
+                                      {label}
+                                    </Text>
+                                  </Pressable>
+                                );
+                              })}
                             </View>
                           ) : null}
                         </View>
@@ -945,7 +993,6 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.subtitle,
     fontWeight: typography.weights.bold,
   },
-  panelSubtitle: { color: colors.textLight, fontSize: typography.sizes.xs, marginTop: 2 },
   closeButton: {
     width: 36,
     height: 36,
@@ -954,26 +1001,6 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     backgroundColor: "rgba(255,255,255,0.14)",
   },
-  languageRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    paddingHorizontal: spacing.md,
-    paddingTop: spacing.md,
-  },
-  languageLabel: { color: colors.textSecondary, fontSize: typography.sizes.xs, fontWeight: typography.weights.semibold },
-  languageToggle: {
-    flexDirection: "row",
-    padding: 3,
-    borderRadius: radius.lg,
-    backgroundColor: colors.teal50,
-    borderWidth: 1,
-    borderColor: colors.border,
-  },
-  languageButton: { paddingHorizontal: 12, paddingVertical: 6, borderRadius: radius.md },
-  languageButtonActive: { backgroundColor: colors.teal800 },
-  languageButtonText: { color: colors.teal800, fontSize: typography.sizes.xs, fontWeight: typography.weights.bold },
-  languageButtonTextActive: { color: colors.white },
   notice: {
     flexDirection: "row",
     alignItems: "flex-start",
@@ -1031,8 +1058,6 @@ const styles = StyleSheet.create({
   messageTools: { flexDirection: "row", alignItems: "center", gap: 8, marginTop: 8 },
   toolButton: { flexDirection: "row", alignItems: "center", gap: 5, paddingVertical: 4, paddingHorizontal: 7, borderRadius: radius.md, backgroundColor: colors.teal50 },
   toolButtonText: { color: colors.teal800, fontSize: typography.sizes.xs, fontWeight: typography.weights.semibold },
-  modeChip: { paddingVertical: 4, paddingHorizontal: 7, borderRadius: radius.md, backgroundColor: colors.pageBackground },
-  modeChipText: { color: colors.textMuted, fontSize: 10, fontWeight: typography.weights.bold },
   sourcesBox: { marginTop: 8, paddingTop: 7, borderTopWidth: 1, borderTopColor: colors.border },
   sourcesTitle: { color: colors.textMuted, fontSize: 10, fontWeight: typography.weights.bold, marginBottom: 4, textTransform: "uppercase" },
   sourceRow: { flexDirection: "row", alignItems: "flex-start", gap: 5, paddingVertical: 3 },

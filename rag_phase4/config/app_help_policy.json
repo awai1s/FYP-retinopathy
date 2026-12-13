@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0",
+  "retriever": "BM25",
+  "content_language": "en",
+  "top_k": 1,
+  "role_filter_before_retrieval": true,
+  "provider_verified_required_for": "verified",
+  "provider_account_active_required_for": "verified",
+  "superadmin_assistant_exposed": false,
+  "personal_context_guard_enabled": true,
+  "medical_question_handoff_enabled": true,
+  "llm_generation_enabled": false,
+  "database_access_enabled": false,
+  "private_patient_data_in_corpus": false,
+  "live_backend_integration_enabled": false,
+  "strict_release_requires_full_local_source_snapshot": true,
+  "strict_release_requires_app_owner_content_review": true,
+  "draft_queries_allowed_with_source_warnings": true,
+  "static_app_help_must_not_access": [
+    "MongoDB",
+    "GridFS",
+    "patient records",
+    "screening images",
+    "predictions",
+    "appointments",
+    "prescriptions",
+    "health metrics",
+    "access tokens",
+    "secrets"
+  ],
+  "source_status_interpretation": {
+    "verified": "All source files exactly match the uploaded snapshot. Still requires app-owner content review.",
+    "partial_reconciled": "Exact matches plus explicitly recorded user-observed 12-hex hash-prefix matches. Draft queries only.",
+    "source_drift": "One or more files are changed beyond the recorded local observations. Draft queries only with warnings; re-capture/review before release."
+  }
+}

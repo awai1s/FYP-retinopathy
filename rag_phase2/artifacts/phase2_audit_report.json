@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "status": "PASS",
+  "corpus_fingerprint": "027c3b12781e6944b0025a02dd24d799cb2a4875fe902df57c9375e034a51d51",
+  "phase1_chunks": 37,
+  "dense_indexes_checked": [
+    "bge_small_en",
+    "multilingual_minilm"
+  ],
+  "issues": []
+}

@@ -1,0 +1,242 @@
+{
+  "snapshot": "digest(20261211-035119).txt",
+  "snapshot_date": "2026-12-11",
+  "roles": {
+    "Patient": {
+      "home_route": "/tabs/dashboard",
+      "assistant_visible_when_online": true,
+      "navigation": [
+        [
+          "Dashboard",
+          "/tabs/dashboard"
+        ],
+        [
+          "Upload Screening",
+          "/upload"
+        ],
+        [
+          "Vision Tests",
+          "/vision-tests"
+        ],
+        [
+          "Vision Simulator",
+          "/vision-simulator"
+        ],
+        [
+          "Vision & Lens Vault",
+          "/vision-vault"
+        ],
+        [
+          "Learn & Eye Health",
+          "/education"
+        ],
+        [
+          "Appointments",
+          "/appointments"
+        ],
+        [
+          "My Care Team",
+          "/connections"
+        ],
+        [
+          "Clinic Locator",
+          "/clinic-locator"
+        ],
+        [
+          "My Analytics",
+          "/analytics"
+        ],
+        [
+          "Prescriptions",
+          "/prescriptions"
+        ],
+        [
+          "Health History",
+          "/tabs/history"
+        ],
+        [
+          "My Profile",
+          "/tabs/profile"
+        ],
+        [
+          "Privacy & Access",
+          "/privacy"
+        ],
+        [
+          "Appearance",
+          "/settings"
+        ]
+      ]
+    },
+    "Doctor": {
+      "home_route": "/doctor/dashboard",
+      "assistant_visible_when_online": true,
+      "navigation": [
+        [
+          "Dashboard",
+          "/doctor/dashboard"
+        ],
+        [
+          "Find Patients",
+          "/doctor/search-patient"
+        ],
+        [
+          "AI Screening Reports",
+          "/doctor-summary"
+        ],
+        [
+          "Clinical Tools",
+          "/doctor/tools"
+        ],
+        [
+          "My Patients",
+          "/doctor/connections"
+        ],
+        [
+          "Watchlist",
+          "/doctor/watchlist"
+        ],
+        [
+          "Appointments",
+          "/doctor/appointments"
+        ],
+        [
+          "Consultations",
+          "/doctor/consultations"
+        ],
+        [
+          "Hospital Privileges",
+          "/doctor/privileges"
+        ],
+        [
+          "Notifications",
+          "/notifications"
+        ],
+        [
+          "Appearance",
+          "/settings"
+        ]
+      ]
+    },
+    "Hospital": {
+      "home_route": "/hospital/dashboard",
+      "assistant_visible_when_online": true,
+      "navigation": [
+        [
+          "Dashboard",
+          "/hospital/dashboard"
+        ],
+        [
+          "Patient Directory",
+          "/hospital/search-patient"
+        ],
+        [
+          "Upload Clinical Report",
+          "/hospital/upload-report"
+        ],
+        [
+          "Screening Reports",
+          "/hospital/reports"
+        ],
+        [
+          "Hospital Analytics",
+          "/hospital/overview"
+        ],
+        [
+          "Equipment",
+          "/hospital/equipment"
+        ],
+        [
+          "Doctors & Privileges",
+          "/hospital/doctors"
+        ],
+        [
+          "Audit Logs",
+          "/hospital/audit-logs"
+        ],
+        [
+          "Notifications",
+          "/notifications"
+        ],
+        [
+          "Appearance",
+          "/settings"
+        ]
+      ]
+    },
+    "SuperAdmin": {
+      "home_route": "/superadmin/dashboard",
+      "assistant_visible_when_online": false,
+      "navigation": [
+        [
+          "Dashboard",
+          "/superadmin/dashboard"
+        ],
+        [
+          "Verification Queue",
+          "/superadmin/verifications"
+        ],
+        [
+          "Audit History",
+          "/superadmin/audit"
+        ],
+        [
+          "Notifications",
+          "/notifications"
+        ],
+        [
+          "Appearance",
+          "/settings"
+        ]
+      ]
+    }
+  },
+  "provider_restricted_navigation": {
+    "Doctor": [
+      [
+        "Dashboard",
+        "/doctor/dashboard"
+      ],
+      [
+        "Profile",
+        "/doctor/profile"
+      ],
+      [
+        "Provider Verification",
+        "/provider-verification"
+      ],
+      [
+        "Notifications",
+        "/notifications"
+      ],
+      [
+        "Appearance",
+        "/settings"
+      ]
+    ],
+    "Hospital": [
+      [
+        "Dashboard",
+        "/hospital/dashboard"
+      ],
+      [
+        "Profile",
+        "/hospital/profile"
+      ],
+      [
+        "Provider Verification",
+        "/provider-verification"
+      ],
+      [
+        "Notifications",
+        "/notifications"
+      ],
+      [
+        "Appearance",
+        "/settings"
+      ]
+    ]
+  },
+  "restriction_rule": "Doctor/Hospital menu is restricted when verificationStatus is not verified OR accountStatus is not active. Backend protected clinical APIs independently require provider verification and patient/Hospital-specific authorization.",
+  "assistant_visibility_rule": "AppShell hides the Assistant for SuperAdmin, for restricted Doctor/Hospital accounts, and while offline."
+}

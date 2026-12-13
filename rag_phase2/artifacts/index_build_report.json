@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "corpus_fingerprint": "027c3b12781e6944b0025a02dd24d799cb2a4875fe902df57c9375e034a51d51",
+  "indexes_built": [
+    {
+      "schema_version": "1.0",
+      "model_key": "bge_small_en",
+      "model_name": "BAAI/bge-small-en-v1.5",
+      "language_scope": "English",
+      "dimension": 384,
+      "chunks": 37,
+      "corpus_fingerprint": "027c3b12781e6944b0025a02dd24d799cb2a4875fe902df57c9375e034a51d51",
+      "index_file": "dense_bge_small_en.npz",
+      "query_embedding_method": "TextEmbedding.query_embed",
+      "passage_embedding_method": "TextEmbedding.passage_embed",
+      "normalized": true,
+      "fastembed_version": "0.8.0",
+      "numpy_version": "1.26.4",
+      "created_by": "EyeCare AI RAG Phase 2"
+    },
+    {
+      "schema_version": "1.0",
+      "model_key": "multilingual_minilm",
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "language_scope": "Multilingual",
+      "dimension": 384,
+      "chunks": 37,
+      "corpus_fingerprint": "027c3b12781e6944b0025a02dd24d799cb2a4875fe902df57c9375e034a51d51",
+      "index_file": "dense_multilingual_minilm.npz",
+      "query_embedding_method": "TextEmbedding.query_embed",
+      "passage_embedding_method": "TextEmbedding.passage_embed",
+      "normalized": true,
+      "fastembed_version": "0.8.0",
+      "numpy_version": "1.26.4",
+      "created_by": "EyeCare AI RAG Phase 2"
+    }
+  ],
+  "status": "PASS"
+}

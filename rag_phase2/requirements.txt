@@ -1,0 +1,3 @@
+# Phase 2 runs in its own virtual environment; this does not alter backend dependencies.
+fastembed==0.8.0
+numpy>=1.26,<2.0

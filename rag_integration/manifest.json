@@ -1,0 +1,22 @@
+{
+  "package": "EyeCare AI Phase 3 + Phase 4 RAG Integration",
+  "version": "1.0.0",
+  "created_on": "2026-12-11",
+  "target_project_root": "F:\\Fyp retinopathy",
+  "integration_style": "additive_reversible_backend_patch",
+  "existing_frontend_api_contract_preserved": true,
+  "new_database_collections": false,
+  "new_python_dependencies": false,
+  "medical_source_approval_modified": false,
+  "clinical_source_approval_required_before_medical_answers": true,
+  "private_patient_data_sent_to_external_llm": false,
+  "phase4_corpus_fingerprint": "84cce2b684a9a33257ff38dec9089e3c33b394b1cba779d92460961636628d78",
+  "integration_tests": 25,
+  "phase4_automated_tests": 46,
+  "phase4_evaluation_cases": 59,
+  "phase4_application_help_documents": 37,
+  "phase4_reviewed_sources": 74,
+  "private_context_strategy": "lazy_authenticated_local_only",
+  "existing_voice_endpoint_preserved": true,
+  "retrieval_uses_prior_conversation_history": false
+}

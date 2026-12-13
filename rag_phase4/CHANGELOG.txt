@@ -1,0 +1,21 @@
+EYECARE AI RAG PHASE 4 — CHANGELOG
+
+4.2.0 — 2026-12-11
+- Reconciled all 74 source-manifest entries to full normalized SHA-256 hashes.
+- Replaced 11 prefix-only and 16 drift entries using the uploaded 27-file
+  source-reconciliation archive.
+- Reviewed and expanded application-help for Analytics/Health History, Vision &
+  Lens Vault, Privacy & Access, secure Health Card QR, Offline Mode, Doctor
+  appointments/consultations, medication reconciliation, Hospital equipment and
+  Doctor affiliation/privileges, and SuperAdmin governance.
+- Tightened source-reference ranges for updated help entries.
+- Removed a duplicate Hospital router citation.
+- Added 14 evaluation scenarios and regression tests.
+- Added corpus fingerprint/document-count/source-hash checks to query loading and
+  the audit utility.
+- Clarified that full source identity verification does not replace app-owner
+  review or patient-facing release approval.
+
+4.1.0 — 2026-12-11
+- Added application-help knowledge layer, role-aware BM25, cross-role protection,
+  private-context and medical-RAG handoff, and offline evaluation.

@@ -1,0 +1,45 @@
+{
+  "package": "EyeCare AI RAG Phase 4 — Role-Aware Application Help",
+  "version": "4.2.0",
+  "directory": "rag_phase4",
+  "snapshot": "digest(20261211-035119).txt + rag_phase4_source_reconciliation.zip",
+  "snapshot_date": "2026-12-11",
+  "purpose": "Offline, role-filtered, source-cited application-help corpus and evaluation workbench.",
+  "python": "3.11+",
+  "dependencies": "Python standard library only; reuse rag_phase2/.venv",
+  "documents": 37,
+  "source_files": 74,
+  "evaluation_cases": 59,
+  "retriever": "BM25",
+  "languages": [
+    "en"
+  ],
+  "llm_generation": false,
+  "database_access": false,
+  "private_patient_data": false,
+  "live_application_modified": false,
+  "release_status": "blocked_pending_user_repo_validation_and_app_owner_review",
+  "notes": [
+    "All 74 source manifest records contain full normalized SHA-256 hashes; no prefix-only records remain.",
+    "The captured snapshot was reconstructed from the uploaded digest plus the user-supplied 27-file source reconciliation archive.",
+    "SuperAdmin docs are internal only and not query-exposed because the current AppShell does not expose the Assistant to SuperAdmin.",
+    "Doctor/Hospital provider verification and account-active flags in CLI are test harness inputs only; live integration must obtain them from authenticated backend state.",
+    "App-help content remains draft until an application owner reviews answers and citations against the running application.",
+    "The package does not modify backend/frontend, call external LLMs, read MongoDB/GridFS, or access private patient data."
+  ],
+  "expo_routes": 78,
+  "fastapi_route_decorators": 157,
+  "unmapped_router_decorators": 0,
+  "unit_tests": 46,
+  "source_reconciliation": {
+    "method": "Full normalized SHA-256 recomputation from uploaded source files and reconstructed uploaded project digest",
+    "source_files": 74,
+    "full_sha256_matches": 74,
+    "prefix_only_matches": 0,
+    "drift": 0,
+    "missing": 0,
+    "reconciliation_zip_files": 27,
+    "digest_reconciled_files": 47,
+    "direct_user_drive_access": false
+  }
+}

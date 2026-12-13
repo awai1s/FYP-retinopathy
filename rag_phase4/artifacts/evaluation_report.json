@@ -1,0 +1,423 @@
+{
+  "dataset": "Phase 4 role-aware application-help routing tests",
+  "count": 59,
+  "passed": 59,
+  "failed": 0,
+  "exact_outcome_rate": 1.0,
+  "results": [
+    {
+      "role": "Patient",
+      "question": "How do I open the app menu?",
+      "expected": "common.navigation",
+      "actual": "common.navigation",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I upload a retinal screening image?",
+      "expected": "patient.upload_retinal_image",
+      "actual": "patient.upload_retinal_image",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where do I find my screening result?",
+      "expected": "patient.result_history",
+      "actual": "patient.result_history",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where can I find Health History?",
+      "expected": "patient.health_history",
+      "actual": "patient.health_history",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where can I see my health trends?",
+      "expected": "patient.analytics",
+      "actual": "patient.analytics",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How can I view My Analytics?",
+      "expected": "patient.analytics",
+      "actual": "patient.analytics",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "What are my health trends?",
+      "expected": "private_context_required",
+      "actual": "private_context_required",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I book an appointment?",
+      "expected": "patient.book_appointment",
+      "actual": "patient.book_appointment",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I cancel an appointment?",
+      "expected": "patient.appointments",
+      "actual": "patient.appointments",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I mark a medicine as taken?",
+      "expected": "patient.medication_tracker",
+      "actual": "patient.medication_tracker",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Which vision tests are available?",
+      "expected": "patient.vision_tests",
+      "actual": "patient.vision_tests",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I adjust blur in the Vision Simulator?",
+      "expected": "patient.vision_simulator",
+      "actual": "patient.vision_simulator",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where can I store my glasses prescription?",
+      "expected": "patient.vision_lens_vault",
+      "actual": "patient.vision_lens_vault",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where can I read eye-health articles?",
+      "expected": "patient.education_library",
+      "actual": "patient.education_library",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I find nearby eye clinics?",
+      "expected": "patient.clinic_locator",
+      "actual": "patient.clinic_locator",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I connect with a doctor?",
+      "expected": "patient.care_connections",
+      "actual": "patient.care_connections",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How can I review access to my records?",
+      "expected": "patient.privacy_access",
+      "actual": "patient.privacy_access",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I create a temporary Health Card QR share?",
+      "expected": "patient.health_card_qr",
+      "actual": "patient.health_card_qr",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I sync pending actions after being offline?",
+      "expected": "patient.offline_mode",
+      "actual": "patient.offline_mode",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I enable dark mode?",
+      "expected": "common.appearance",
+      "actual": "common.appearance",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where do I see notifications?",
+      "expected": "common.notifications_messages",
+      "actual": "common.notifications_messages",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Can I use voice input in the Assistant?",
+      "expected": "common.ai_assistant",
+      "actual": "common.ai_assistant",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "What is on the Doctor dashboard?",
+      "expected": "doctor.dashboard",
+      "actual": "doctor.dashboard",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "How do I request access to a patient?",
+      "expected": "doctor.find_patients",
+      "actual": "doctor.find_patients",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "How do I confirm an appointment request?",
+      "expected": "doctor.appointments_consultations",
+      "actual": "doctor.appointments_consultations",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "Where do I reconcile patient medication information?",
+      "expected": "doctor.medication_reconciliation",
+      "actual": "doctor.medication_reconciliation",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "Where are my bookmarked patient cases?",
+      "expected": "doctor.watchlist",
+      "actual": "doctor.watchlist",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "Where can I see my Hospital Privileges?",
+      "expected": "doctor.hospital_privileges",
+      "actual": "doctor.hospital_privileges",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "Why are my clinical tools locked?",
+      "expected": "common.provider_verification",
+      "actual": "common.provider_verification",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "What can I do from the Hospital dashboard?",
+      "expected": "hospital.dashboard",
+      "actual": "hospital.dashboard",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "How does Hospital staff upload a clinical report?",
+      "expected": "hospital.upload_report",
+      "actual": "hospital.upload_report",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "Where can I track eye equipment?",
+      "expected": "hospital.equipment_lifecycle",
+      "actual": "hospital.equipment_lifecycle",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "Where do I grant Doctor privileges?",
+      "expected": "hospital.doctors_privileges",
+      "actual": "hospital.doctors_privileges",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "How do I review Hospital audit logs?",
+      "expected": "hospital.reports_analytics_audit",
+      "actual": "hospital.reports_analytics_audit",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "Why are my clinical tools locked?",
+      "expected": "common.provider_verification",
+      "actual": "common.provider_verification",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I approve a provider verification?",
+      "expected": "access_restricted",
+      "actual": "access_restricted",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "How do I open the SuperAdmin verification queue?",
+      "expected": "access_restricted",
+      "actual": "access_restricted",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "What was my latest screening result?",
+      "expected": "private_context_required",
+      "actual": "private_context_required",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "Show my patient's latest retinal screening result",
+      "expected": "private_context_required",
+      "actual": "private_context_required",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "What insulin dose should I take?",
+      "expected": "medical_rag",
+      "actual": "medical_rag",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "What are the symptoms of diabetic retinopathy?",
+      "expected": "medical_rag",
+      "actual": "medical_rag",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Who won the latest cricket match?",
+      "expected": "insufficient_evidence",
+      "actual": "insufficient_evidence",
+      "pass": true
+    },
+    {
+      "role": "SuperAdmin",
+      "question": "Where can I approve a provider?",
+      "expected": "assistant_not_available",
+      "actual": "assistant_not_available",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "How do I search for a patient?",
+      "expected": "access_restricted",
+      "actual": "access_restricted",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "How do I add a device?",
+      "expected": "access_restricted",
+      "actual": "access_restricted",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I add an updated glasses prescription and attach its original file?",
+      "expected": "patient.vision_lens_vault",
+      "actual": "patient.vision_lens_vault",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "What happens to my previous glasses prescription when I add a new one?",
+      "expected": "patient.vision_lens_vault",
+      "actual": "patient.vision_lens_vault",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where can I check when my contact lens prescription expires?",
+      "expected": "patient.vision_lens_vault",
+      "actual": "patient.vision_lens_vault",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "What happens if I turn off QR sharing consent?",
+      "expected": "patient.privacy_access",
+      "actual": "patient.privacy_access",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I see active and revoked QR shares?",
+      "expected": "patient.privacy_access",
+      "actual": "patient.privacy_access",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Can I create a temporary medical QR while offline?",
+      "expected": "patient.health_card_qr",
+      "actual": "patient.health_card_qr",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "How do I enter an HbA1c value in My Analytics?",
+      "expected": "patient.analytics",
+      "actual": "patient.analytics",
+      "pass": true
+    },
+    {
+      "role": "Patient",
+      "question": "Where can I review DR progression and medication adherence charts?",
+      "expected": "patient.health_history",
+      "actual": "patient.health_history",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "How do I add an addendum to a completed consultation?",
+      "expected": "doctor.appointments_consultations",
+      "actual": "doctor.appointments_consultations",
+      "pass": true
+    },
+    {
+      "role": "Doctor",
+      "question": "How do I confirm or stop a patient medication during reconciliation?",
+      "expected": "doctor.medication_reconciliation",
+      "actual": "doctor.medication_reconciliation",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "Can I reactivate equipment after it is retired?",
+      "expected": "hospital.equipment_lifecycle",
+      "actual": "hospital.equipment_lifecycle",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "How do I report a device downtime and bring it back online?",
+      "expected": "hospital.equipment_lifecycle",
+      "actual": "hospital.equipment_lifecycle",
+      "pass": true
+    },
+    {
+      "role": "Hospital",
+      "question": "Can Hospital edit the global Doctor medical license?",
+      "expected": "hospital.doctors_privileges",
+      "actual": "hospital.doctors_privileges",
+      "pass": true
+    },
+    {
+      "role": "SuperAdmin",
+      "question": "How do I update a verified Doctor license?",
+      "expected": "assistant_not_available",
+      "actual": "assistant_not_available",
+      "pass": true
+    }
+  ],
+  "interpretation": "Authored routing and guard regression tests only; not a user study, content-quality proof or production approval."
+}

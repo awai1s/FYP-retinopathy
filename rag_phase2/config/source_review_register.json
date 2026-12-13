@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-10",
+  "purpose": "Editorial governance note. Authority tier and page recency are separate dimensions.",
+  "sources": [
+    {
+      "source_id": "nei_diabetic_retinopathy",
+      "publisher": "National Eye Institute (NIH)",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy",
+      "page_date_observed": "2025-09-11",
+      "date_label": "Last updated",
+      "status": "review_currentness_before_release",
+      "notes": "Official page displayed a September 11, 2025 last-updated date when checked for Phase 2 preparation."
+    },
+    {
+      "source_id": "cdc_vision_loss_diabetes",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-vision-loss.html",
+      "page_date_observed": "2024-05-15",
+      "date_label": "Page date displayed",
+      "status": "review_currentness_before_release",
+      "notes": "Official page displayed May 15, 2024. Confirm recommendations remain current before production use."
+    },
+    {
+      "source_id": "niddk_diabetic_eye_disease",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease",
+      "page_date_observed": "2017-05",
+      "date_label": "Last reviewed",
+      "status": "clinical_review_required_before_release",
+      "notes": "Official page displayed Last Reviewed May 2017. It includes detailed screening schedules and pregnancy guidance; an ophthalmologist/diabetes clinician should review these passages before an LLM uses them to answer current-care questions."
+    }
+  ],
+  "release_rule": "Tier A identifies institutional authority, not freshness or clinical approval. Re-check page dates and have a qualified clinical reviewer approve recommendations before using retrieved text to generate patient-facing care guidance."
+}

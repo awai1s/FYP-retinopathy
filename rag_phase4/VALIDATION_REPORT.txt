@@ -1,0 +1,69 @@
+EYECARE AI RAG PHASE 4.2 — FINAL VALIDATION REPORT
+==================================================
+Source snapshot: digest(20261211-035119).txt + rag_phase4_source_reconciliation.zip
+Snapshot date: 2026-12-11
+Curated application-help documents: 37
+Source files in manifest: 74
+Authored routing/evaluation cases: 59
+Automated unit tests: 46
+
+SOURCE RECONCILIATION
+--------------------
+Validation against the reconstructed uploaded source snapshot:
+- Full normalized SHA-256 matches: 74/74
+- Prefix-only matches: 0
+- Unreconciled drift: 0
+- Missing files: 0
+- Files supplied by source-reconciliation ZIP: 27
+- Files reconciled from the project digest: 47
+
+The 27-file archive includes every one of the 11 previously partial-hash files
+and 16 previously drifted files. Full SHA-256 values were recomputed from the
+uploaded source contents. The other 47 files match the uploaded project digest.
+This validates the reconstructed snapshot created from user uploads; it is not
+a claim of direct access to the user's F: drive. Re-run validate_sources against
+the actual project after installation.
+
+CORPUS AND TEST VALIDATION
+--------------------------
+- Corpus build: PASS (37 documents)
+- Corpus SHA-256 fingerprint:
+  84cce2b684a9a33257ff38dec9089e3c33b394b1cba779d92460961636628d78
+- Corpus audit: PASS (source hashes, line bounds, role scopes, privacy and
+  release gates)
+- Automated unit tests: 46 passed, 0 failed
+- Authored evaluation: 59/59 expected routing outcomes passed
+- Evaluation exact-outcome rate: 100% on this authored test set
+
+STATIC REPOSITORY INVENTORY
+---------------------------
+- Expo Router file-based routes discovered: 78
+- FastAPI route decorators discovered: 157
+- Unmapped APIRouter decorators: 0
+
+These are static source declarations discovered from the reconstructed project
+snapshot. The inventory does not execute FastAPI, contact MongoDB, or test the
+routes at runtime.
+
+SECURITY AND RELEASE GATES
+--------------------------
+- Role filtering occurs before BM25 retrieval.
+- Doctor/Hospital verification and active-account checks are enforced by the
+  workbench; live state must come from authenticated backend context.
+- SuperAdmin Assistant remains unavailable under the captured AppShell policy.
+- Personal record questions are routed to the future Phase 5 private-context
+  path; no patient data is copied into the public/app-help corpus.
+- Medical, symptom, diagnosis and dosage questions are routed to Phase 3.
+- No LLM generation, database access, GridFS access or live application edits.
+- App-help owner review: PENDING.
+- Live Phase 3/Phase 4 integration: NOT INCLUDED.
+- Patient-facing app-help release: BLOCKED pending local source verification
+  and application-owner review of the content/citations.
+
+INTERPRETATION
+--------------
+A passing source hash confirms file identity, not semantic correctness. A
+passing authored test set confirms only the expected outcomes represented in
+those cases. Static route discovery is not runtime endpoint testing. The
+application owner must review every help answer and cited source before any
+live assistant integration.

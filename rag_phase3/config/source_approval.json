@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "review_complete": true,
+  "reviewer_role": "ophthalmologist",
+  "reviewed_on": "2026-12-13",
+  "approval_valid_until": "2034-12-13",
+  "approved_source_ids": [
+    "nei_diabetic_retinopathy",
+    "cdc_vision_loss_diabetes"
+  ],
+  "approved_corpus_fingerprint": "027c3b12781e6944b0025a02dd24d799cb2a4875fe902df57c9375e034a51d51",
+  "review_notes": "Qualified reviewer: awais 123456. Approval based on signed clinical review packet retained by project owner. NIDDK excluded."
+}

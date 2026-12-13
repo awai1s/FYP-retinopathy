@@ -1,0 +1,320 @@
+{
+  "generated_from": "digest(20261211-035119).txt",
+  "snapshot_date": "2026-12-11",
+  "route_count": 78,
+  "routes": [
+    {
+      "route": "/",
+      "file": "frontend/app/index.tsx"
+    },
+    {
+      "route": "/add-prescription",
+      "file": "frontend/app/add-prescription.tsx"
+    },
+    {
+      "route": "/amsler-grid",
+      "file": "frontend/app/amsler-grid.tsx"
+    },
+    {
+      "route": "/analytics",
+      "file": "frontend/app/analytics.tsx"
+    },
+    {
+      "route": "/appointments",
+      "file": "frontend/app/appointments.tsx"
+    },
+    {
+      "route": "/auth/forgot-password",
+      "file": "frontend/app/auth/forgot-password.tsx"
+    },
+    {
+      "route": "/auth/login",
+      "file": "frontend/app/auth/login.tsx"
+    },
+    {
+      "route": "/auth/signup",
+      "file": "frontend/app/auth/signup.tsx"
+    },
+    {
+      "route": "/auth/signup/step1",
+      "file": "frontend/app/auth/signup/step1.tsx"
+    },
+    {
+      "route": "/auth/signup/step2",
+      "file": "frontend/app/auth/signup/step2.tsx"
+    },
+    {
+      "route": "/auth/signup/step4",
+      "file": "frontend/app/auth/signup/step4.tsx"
+    },
+    {
+      "route": "/auth/signup/verifyEmail",
+      "file": "frontend/app/auth/signup/verifyEmail.tsx"
+    },
+    {
+      "route": "/book-appointment",
+      "file": "frontend/app/book-appointment.tsx"
+    },
+    {
+      "route": "/clinic-locator",
+      "file": "frontend/app/clinic-locator.tsx"
+    },
+    {
+      "route": "/color-vision",
+      "file": "frontend/app/color-vision.tsx"
+    },
+    {
+      "route": "/connections",
+      "file": "frontend/app/connections.tsx"
+    },
+    {
+      "route": "/dev",
+      "file": "frontend/app/dev.tsx"
+    },
+    {
+      "route": "/doctor-profile",
+      "file": "frontend/app/doctor-profile.tsx"
+    },
+    {
+      "route": "/doctor-summary",
+      "file": "frontend/app/doctor-summary.tsx"
+    },
+    {
+      "route": "/doctor/appointments",
+      "file": "frontend/app/doctor/appointments.tsx"
+    },
+    {
+      "route": "/doctor/connections",
+      "file": "frontend/app/doctor/connections.tsx"
+    },
+    {
+      "route": "/doctor/consultation/:id",
+      "file": "frontend/app/doctor/consultation/[id].tsx"
+    },
+    {
+      "route": "/doctor/consultations",
+      "file": "frontend/app/doctor/consultations.tsx"
+    },
+    {
+      "route": "/doctor/dashboard",
+      "file": "frontend/app/doctor/dashboard.tsx"
+    },
+    {
+      "route": "/doctor/medication-reconciliation/:id",
+      "file": "frontend/app/doctor/medication-reconciliation/[id].tsx"
+    },
+    {
+      "route": "/doctor/patient-profile",
+      "file": "frontend/app/doctor/patient-profile.tsx"
+    },
+    {
+      "route": "/doctor/prescription",
+      "file": "frontend/app/doctor/prescription.tsx"
+    },
+    {
+      "route": "/doctor/privileges",
+      "file": "frontend/app/doctor/privileges.tsx"
+    },
+    {
+      "route": "/doctor/profile",
+      "file": "frontend/app/doctor/profile.tsx"
+    },
+    {
+      "route": "/doctor/profile/edit",
+      "file": "frontend/app/doctor/profile/edit.tsx"
+    },
+    {
+      "route": "/doctor/retinal-images",
+      "file": "frontend/app/doctor/retinal-images.tsx"
+    },
+    {
+      "route": "/doctor/search-patient",
+      "file": "frontend/app/doctor/search-patient.tsx"
+    },
+    {
+      "route": "/doctor/tools",
+      "file": "frontend/app/doctor/tools.tsx"
+    },
+    {
+      "route": "/doctor/watchlist",
+      "file": "frontend/app/doctor/watchlist.tsx"
+    },
+    {
+      "route": "/education",
+      "file": "frontend/app/education/index.tsx"
+    },
+    {
+      "route": "/education/:id",
+      "file": "frontend/app/education/[id].tsx"
+    },
+    {
+      "route": "/health-card",
+      "file": "frontend/app/health-card/index.tsx"
+    },
+    {
+      "route": "/health-card/q/:token",
+      "file": "frontend/app/health-card/q/[token].tsx"
+    },
+    {
+      "route": "/hospital/audit-logs",
+      "file": "frontend/app/hospital/audit-logs.tsx"
+    },
+    {
+      "route": "/hospital/dashboard",
+      "file": "frontend/app/hospital/dashboard.tsx"
+    },
+    {
+      "route": "/hospital/doctors",
+      "file": "frontend/app/hospital/doctors/index.tsx"
+    },
+    {
+      "route": "/hospital/doctors/:doctorId",
+      "file": "frontend/app/hospital/doctors/[doctorId]/index.tsx"
+    },
+    {
+      "route": "/hospital/equipment",
+      "file": "frontend/app/hospital/equipment/index.tsx"
+    },
+    {
+      "route": "/hospital/equipment/:id",
+      "file": "frontend/app/hospital/equipment/[id]/index.tsx"
+    },
+    {
+      "route": "/hospital/equipment/:id/edit",
+      "file": "frontend/app/hospital/equipment/[id]/edit.tsx"
+    },
+    {
+      "route": "/hospital/equipment/:id/event",
+      "file": "frontend/app/hospital/equipment/[id]/event.tsx"
+    },
+    {
+      "route": "/hospital/equipment/new",
+      "file": "frontend/app/hospital/equipment/new.tsx"
+    },
+    {
+      "route": "/hospital/notification",
+      "file": "frontend/app/hospital/notification.tsx"
+    },
+    {
+      "route": "/hospital/overview",
+      "file": "frontend/app/hospital/overview.tsx"
+    },
+    {
+      "route": "/hospital/patient-profile",
+      "file": "frontend/app/hospital/patient-profile.tsx"
+    },
+    {
+      "route": "/hospital/profile",
+      "file": "frontend/app/hospital/profile.tsx"
+    },
+    {
+      "route": "/hospital/reports",
+      "file": "frontend/app/hospital/reports.tsx"
+    },
+    {
+      "route": "/hospital/search-patient",
+      "file": "frontend/app/hospital/search-patient.tsx"
+    },
+    {
+      "route": "/hospital/upload-report",
+      "file": "frontend/app/hospital/upload-report.tsx"
+    },
+    {
+      "route": "/messages",
+      "file": "frontend/app/messages.tsx"
+    },
+    {
+      "route": "/messages/:conversationId",
+      "file": "frontend/app/messages/[conversationId].tsx"
+    },
+    {
+      "route": "/notifications",
+      "file": "frontend/app/notifications.tsx"
+    },
+    {
+      "route": "/offline",
+      "file": "frontend/app/offline.tsx"
+    },
+    {
+      "route": "/prescriptions",
+      "file": "frontend/app/prescriptions.tsx"
+    },
+    {
+      "route": "/privacy",
+      "file": "frontend/app/privacy.tsx"
+    },
+    {
+      "route": "/provider-verification",
+      "file": "frontend/app/provider-verification.tsx"
+    },
+    {
+      "route": "/result",
+      "file": "frontend/app/result.tsx"
+    },
+    {
+      "route": "/settings",
+      "file": "frontend/app/settings.tsx"
+    },
+    {
+      "route": "/superadmin/audit",
+      "file": "frontend/app/superadmin/audit.tsx"
+    },
+    {
+      "route": "/superadmin/dashboard",
+      "file": "frontend/app/superadmin/dashboard.tsx"
+    },
+    {
+      "route": "/superadmin/verification/:id",
+      "file": "frontend/app/superadmin/verification/[id].tsx"
+    },
+    {
+      "route": "/superadmin/verifications",
+      "file": "frontend/app/superadmin/verifications.tsx"
+    },
+    {
+      "route": "/tabs/dashboard",
+      "file": "frontend/app/tabs/dashboard.tsx"
+    },
+    {
+      "route": "/tabs/history",
+      "file": "frontend/app/tabs/history.tsx"
+    },
+    {
+      "route": "/tabs/profile",
+      "file": "frontend/app/tabs/profile.tsx"
+    },
+    {
+      "route": "/upload",
+      "file": "frontend/app/upload.tsx"
+    },
+    {
+      "route": "/vision-simulator",
+      "file": "frontend/app/vision-simulator.tsx"
+    },
+    {
+      "route": "/vision-tests",
+      "file": "frontend/app/vision-tests.tsx"
+    },
+    {
+      "route": "/vision-vault",
+      "file": "frontend/app/vision-vault/index.tsx"
+    },
+    {
+      "route": "/vision-vault/:id",
+      "file": "frontend/app/vision-vault/[id].tsx"
+    },
+    {
+      "route": "/vision-vault/add",
+      "file": "frontend/app/vision-vault/add.tsx"
+    },
+    {
+      "route": "/visit-summary/:id",
+      "file": "frontend/app/visit-summary/[id].tsx"
+    },
+    {
+      "route": "/visual-acuity",
+      "file": "frontend/app/visual-acuity.tsx"
+    }
+  ],
+  "note": "Inventory includes the Expo Router screen file tree. A route file existing does not prove a role can access it; role navigation and backend authorization remain authoritative."
+}

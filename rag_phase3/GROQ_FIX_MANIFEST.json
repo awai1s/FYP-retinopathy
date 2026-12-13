@@ -1,0 +1,31 @@
+{
+  "package": "EyeCare AI RAG Phase 3 \u2014 Groq Reliability Fix",
+  "patch_version": "3.0.1",
+  "target_folder": "rag_phase3",
+  "files": [
+    "eyecare_rag_gen/provider.py",
+    "eyecare_rag_gen/settings.py",
+    "eyecare_rag_gen/prompts.py",
+    "eyecare_rag_gen/validation.py",
+    "eyecare_rag_gen/service.py",
+    "tests/test_phase3.py",
+    "scripts/check_provider.py",
+    "scripts/check_setup.py",
+    ".env.groq.example",
+    "GROQ_RELIABILITY_FIX_README.txt"
+  ],
+  "validated": {
+    "python_compile": "PASS",
+    "unit_tests": "34/34 PASS",
+    "provider_mock_tests": "PASS",
+    "live_groq_request": "NOT RUN \u2014 requires user API key and Windows environment"
+  },
+  "safety": {
+    "citation_validation_retained": true,
+    "one_retry_only_for_grounding_errors": true,
+    "provider_http_errors_retried": false,
+    "strict_clinical_source_gate_changed": false,
+    "backend_frontend_database_modified": false,
+    "existing_rag_phase3_env_overwritten": false
+  }
+}

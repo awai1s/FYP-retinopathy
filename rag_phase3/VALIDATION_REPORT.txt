@@ -1,0 +1,18 @@
+EyeCare AI RAG Phase 3 — Package Validation Report
+Version: 3.0.0
+
+VALIDATION COMPLETED IN BUILD ENVIRONMENT
+- Python source compilation: PASS (all package Python files compiled).
+- Unit tests: PASS (24 tests).
+- Phase 3 source policy: strict mode blocks without clinician approval; draft mode permits only the two source IDs marked review_currentness_before_release and excludes the NIDDK source marked clinical_review_required_before_release.
+- Citation validation: unknown IDs, mismatched citation lists, uncited paragraphs/bullets, unapproved raw URLs and claims inside abstention responses are rejected.
+- Question guards: personal image/record requests, medicine/dose decisions, symptom interpretation, app navigation and Urdu-script questions are blocked/routed before LLM invocation.
+- Synthetic CLI smoke test against the Phase 2 retriever: PASS (draft dry-run, exclusion of clinically flagged source, provider-not-configured fail-closed response, strict approval block).
+- Live LLM provider request: NOT RUN (no user provider credentials were available in the build environment).
+- User's actual Windows corpus end-to-end generation: NOT RUN (must be executed on user's machine).
+
+LIMITATIONS
+- The synthetic smoke test is not a clinical or corpus-quality evaluation.
+- Citation validation establishes provenance IDs and formatting, not semantic entailment or medical correctness.
+- 25-query Phase 2 seed benchmark uses source-level labels rather than exact gold passages.
+- Patient-facing production use remains blocked pending qualified clinical review, privacy/security review, human answer evaluation, and backend authorization integration.

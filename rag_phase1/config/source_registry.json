@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "corpus_id": "eyecare_ai_medical_v1",
+  "description": "Trusted public medical information relevant to diabetic retinopathy and diabetes-related eye health.",
+  "default_chunking": {
+    "target_words": 190,
+    "overlap_words": 35,
+    "min_chunk_words": 35
+  },
+  "sources": [
+    {
+      "id": "nei_diabetic_retinopathy",
+      "title": "Diabetic Retinopathy",
+      "publisher": "National Eye Institute (NIH)",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy",
+      "allowed_domain": "www.nei.nih.gov",
+      "authority": "A",
+      "topics": [
+        "diabetic_retinopathy",
+        "symptoms",
+        "screening",
+        "diagnosis",
+        "treatment",
+        "prevention"
+      ],
+      "language": "en",
+      "source_type": "html",
+      "review_note": "Official U.S. National Institutes of Health eye-health information."
+    },
+    {
+      "id": "cdc_vision_loss_diabetes",
+      "title": "Vision Loss and Diabetes",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-vision-loss.html",
+      "allowed_domain": "www.cdc.gov",
+      "authority": "A",
+      "topics": [
+        "diabetic_retinopathy",
+        "symptoms",
+        "risk_factors",
+        "screening",
+        "prevention",
+        "urgent_symptoms"
+      ],
+      "language": "en",
+      "source_type": "html",
+      "review_note": "Official U.S. CDC diabetes and vision-loss information."
+    },
+    {
+      "id": "niddk_diabetic_eye_disease",
+      "title": "Diabetic Eye Disease",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease",
+      "allowed_domain": "www.niddk.nih.gov",
+      "authority": "A",
+      "topics": [
+        "diabetic_eye_disease",
+        "diabetic_retinopathy",
+        "diabetic_macular_edema",
+        "glaucoma",
+        "cataracts",
+        "screening",
+        "treatment",
+        "prevention"
+      ],
+      "language": "en",
+      "source_type": "html",
+      "review_note": "Official U.S. NIH NIDDK patient education page."
+    }
+  ]
+}

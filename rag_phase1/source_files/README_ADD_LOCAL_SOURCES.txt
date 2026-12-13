@@ -1,0 +1,1 @@
+Place reviewed, non-sensitive local public documents here (PDF/TXT/MD). Add a registry entry with source_type=local and a relative_path. Never place patient records, private hospital records, secrets or identifiable data in this folder.

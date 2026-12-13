@@ -1,0 +1,72 @@
+**********************
+PowerShell transcript start
+Start time: 20261211142604
+Username: DESKTOP-DQQQQBG\Hexagon
+RunAs User: DESKTOP-DQQQQBG\Hexagon
+Configuration Name: 
+Machine: DESKTOP-DQQQQBG (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -noexit -command try { . "c:\Users\Hexagon\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 13380
+PSVersion: 7.6.10
+PSEdition: Core
+GitCommitId: 7.6.10
+OS: Microsoft Windows 10.0.19045
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is F:\Fyp retinopathy\rag_phase4\artifacts\phase4_smoke_tests.txt
+
+========== 1. HOSPITAL: REPORT UPLOAD ==========
+
+
+========== 2. HOSPITAL: EQUIPMENT WORKFLOW ==========
+
+
+========== 3. HOSPITAL: DOCTOR CREDENTIAL RESTRICTION ==========
+
+
+========== 4. DOCTOR: COMPLETED CONSULTATION ADDENDUM ==========
+
+
+========== 5. DOCTOR: MEDICATION RECONCILIATION ==========
+
+
+========== 6. PATIENT: PERSONAL SCREENING RESULT ==========
+
+
+========== 7. DOCTOR: PATIENT PRIVATE RECORD ==========
+
+
+========== 8. PATIENT: MEDICAL QUESTION HANDOFF ==========
+
+
+========== 9. PATIENT: MEDICATION DOSAGE HANDOFF ==========
+
+
+========== 10. PATIENT: OUT-OF-SCOPE QUESTION ==========
+
+
+========== 11. PATIENT: SUPERADMIN ACCESS RESTRICTION ==========
+
+
+========== 12. DOCTOR: SUPERADMIN ACCESS RESTRICTION ==========
+
+
+========== 13. DOCTOR: UNVERIFIED ACCOUNT ==========
+
+
+========== 14. HOSPITAL: UNVERIFIED ACCOUNT ==========
+
+
+========== 15. DOCTOR: PROVIDER VERIFICATION HELP ==========
+
+
+========== 16. SUPERADMIN: ASSISTANT AVAILABILITY ==========
+
+**********************
+PowerShell transcript end
+End time: 20261211142608
+**********************

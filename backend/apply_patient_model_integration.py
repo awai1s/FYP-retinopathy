@@ -405,7 +405,6 @@ def main() -> None:
         help="Path to the backend directory (defaults to this script's directory).",
     )
     args = parser.parse_args()
-
     backend_dir = args.backend_dir.resolve()
     patient_path = backend_dir / "routers" / "patient.py"
     requirements_path = backend_dir / "requirements.txt"

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "models": {
+    "bge_small_en": {
+      "model_name": "BAAI/bge-small-en-v1.5",
+      "language_scope": "English",
+      "approximate_model_size_gb": 0.067,
+      "license": "MIT",
+      "purpose": "English semantic retrieval baseline."
+    },
+    "multilingual_minilm": {
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "language_scope": "Multilingual",
+      "approximate_model_size_gb": 0.22,
+      "license": "Apache-2.0",
+      "purpose": "Compact multilingual comparison model. Urdu capability must be evaluated later with reviewed Urdu corpus material and Urdu test queries."
+    }
+  },
+  "notes": [
+    "Model sizes are approximate upstream model-registry figures, not exact installed disk usage.",
+    "The current Phase 1 corpus contains English documents only; Phase 2 results do not establish Urdu retrieval quality.",
+    "The model IDs must exist in the installed FastEmbed release. The scripts verify the model registry before download."
+  ]
+}

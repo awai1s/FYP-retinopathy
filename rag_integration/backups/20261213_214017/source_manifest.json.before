@@ -1,0 +1,752 @@
+{
+  "schema_version": "2.0",
+  "snapshot_name": "digest(20261211-035119).txt",
+  "snapshot_date": "2026-12-11",
+  "hash_method": "SHA-256 of UTF-8 text after CRLF/CR normalization, BOM removal, and trailing-newline trimming.",
+  "local_reconciliation": "27 source files were supplied in rag_phase4_source_reconciliation.zip. Their raw file hashes match source_hashes.json, and their full normalized SHA-256 hashes and line counts match the complete local validator output previously supplied by the user. The remaining 47 source files retain full normalized SHA-256 hashes calculated from the 2026-12-11 project digest. The reconstructed 74-file snapshot validates with 74 full matches, 0 prefix-only matches, 0 drift and 0 missing files. This verifies the uploaded snapshot; the user must rerun validation on the installed working repository to confirm it has not changed since the archive was created.",
+  "sources": [
+    {
+      "source_id": "app_shell",
+      "path": "frontend/design/components/AppShell.tsx",
+      "sha256_normalized": "ce0e975ca4df61333991bbcad78e792f0a73275483e05e43d98a5a4a75a96f17",
+      "line_count": 207,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "mobile_sidebar",
+      "path": "frontend/design/components/MobileSidebar.tsx",
+      "sha256_normalized": "80e1aab731325427e6c8fcb339de3d545c3bd04f30c39b447b5e22f80488ff86",
+      "line_count": 204,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "role_navigation",
+      "path": "frontend/services/roleNavigation.ts",
+      "sha256_normalized": "9265c76e1d4fbd8aa0927fb1f706ea398802e7927423f9f7052a56f2d8b1dd6d",
+      "line_count": 67,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_dashboard",
+      "path": "frontend/app/tabs/dashboard.tsx",
+      "sha256_normalized": "d2ab6b3b0552ddad91838f18b3ae665c37add07da544e2c0474d10eafe22afe0",
+      "line_count": 364,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_upload",
+      "path": "frontend/app/upload.tsx",
+      "sha256_normalized": "196da8caac3758e18cd94a9eecbe9134fcb45d2d324c160ca12a38a7bab95adc",
+      "line_count": 463,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_history",
+      "path": "frontend/app/tabs/history.tsx",
+      "sha256_normalized": "8ba77c5016ce1767793f497bac3b1440157085fc3fa49187723ab8f56d1f77e9",
+      "line_count": 969,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_analytics",
+      "path": "frontend/app/analytics.tsx",
+      "sha256_normalized": "a1965fb37911784467a48454351898df778815f0b4634fd93634ff5ec9e1dd66",
+      "line_count": 772,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_appointments",
+      "path": "frontend/app/appointments.tsx",
+      "sha256_normalized": "df2eaf474a68086cf76b2ebc249ef4d14b1bde3a62fdfc9300ee590d8e72c703",
+      "line_count": 420,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_booking",
+      "path": "frontend/app/book-appointment.tsx",
+      "sha256_normalized": "27ee832319a7369ded0a9a14c32f6350ff6174a5e703c4d8cbb39eee766b29df",
+      "line_count": 553,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_prescriptions",
+      "path": "frontend/app/prescriptions.tsx",
+      "sha256_normalized": "272fb351f7bf7487f24c9ca13ef383b6ba3903360fe0db4acfbcd868958b6bf4",
+      "line_count": 236,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_vision_tests",
+      "path": "frontend/app/vision-tests.tsx",
+      "sha256_normalized": "51093972d954a92a17554e25d5fd3b7c62d48fde6c723ec158891a0f24fa4ace",
+      "line_count": 233,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_vision_simulator",
+      "path": "frontend/app/vision-simulator.tsx",
+      "sha256_normalized": "1d9d46b5fa92e559aff4524267f1c4265ff3ff63771c7015af7ed143132ef9d6",
+      "line_count": 349,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_vision_vault",
+      "path": "frontend/app/vision-vault/index.tsx",
+      "sha256_normalized": "bafe0c259812f289b6ee25943d6cbaf1bc5065c9f3f373ba0447960c5c74a5ac",
+      "line_count": 353,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_vision_vault_add",
+      "path": "frontend/app/vision-vault/add.tsx",
+      "sha256_normalized": "168ff742f9aae5b0d85e692db1c56e12c10c5124b3ecc09df2452a20d094af85",
+      "line_count": 341,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_vision_vault_detail",
+      "path": "frontend/app/vision-vault/[id].tsx",
+      "sha256_normalized": "5e4253906f5735f3f25a8dfe5177845a3b16cc28f722aa456ad205cd7cc22d04",
+      "line_count": 233,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_education",
+      "path": "frontend/app/education/index.tsx",
+      "sha256_normalized": "568c03cd24e72476eea6b0398cd3c6657c7835c6f0d3cdd8deca1071e4a9807a",
+      "line_count": 241,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_education_detail",
+      "path": "frontend/app/education/[id].tsx",
+      "sha256_normalized": "6af3e7f9601e2f63c5a00426069292beed16fd2fa4a8df0e029c1f1703a9d483",
+      "line_count": 153,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_clinic_locator",
+      "path": "frontend/app/clinic-locator.tsx",
+      "sha256_normalized": "131a113f0bd081e6ef40c41223b8df1fd35afcd9da73d550f49285dd26588f7f",
+      "line_count": 1055,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_connections_route",
+      "path": "frontend/app/connections.tsx",
+      "sha256_normalized": "7092f36fc2cb04603848de01e9de2e5c8cfd6cf2b1ee72cf7cb77643d785d94b",
+      "line_count": 7,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "doctor_connections_route",
+      "path": "frontend/app/doctor/connections.tsx",
+      "sha256_normalized": "49aaa68d238f04584ddebcd3dcba7b9fe50eb79cfaa5cc024c15acb0c5db70ce",
+      "line_count": 7,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "connection_screen",
+      "path": "frontend/components/ConnectionScreen.tsx",
+      "sha256_normalized": "f0db53f858b31ee14c2639b4e1fe53563d3db0436c80afd3ddb90fdec806d3e7",
+      "line_count": 446,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_privacy",
+      "path": "frontend/app/privacy.tsx",
+      "sha256_normalized": "1c48ee8860bc6c34965f84f9b16ae2b1c6dc1d58149f2208cce658d8f770229d",
+      "line_count": 353,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_health_card",
+      "path": "frontend/app/health-card/index.tsx",
+      "sha256_normalized": "f4220d26d6ba2abe744d26667d6d1dce00bcd886b2b870d2c6ba37003fa7e305",
+      "line_count": 463,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "patient_offline",
+      "path": "frontend/app/offline.tsx",
+      "sha256_normalized": "34164f5bd6041525125b11ffff766a8a9579f0fdb47891f04e2a1479679efa7e",
+      "line_count": 159,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "offline_banner",
+      "path": "frontend/components/offline/OfflineStatusBanner.tsx",
+      "sha256_normalized": "93a6214e086d7db2c8125e9733530df7a9c59e49920466400f3e3b3174250a8a",
+      "line_count": 38,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "network_provider",
+      "path": "frontend/providers/NetworkProvider.tsx",
+      "sha256_normalized": "c6e2fdb39b8ed9b4be29b7d8d90b67afdef6ae75c96d85bddc641c4a0640b315",
+      "line_count": 134,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_settings",
+      "path": "frontend/app/settings.tsx",
+      "sha256_normalized": "8dac6537f835c1a255e493f342fbd96f2919a89579fcc86440e800f23a7cb6a6",
+      "line_count": 329,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_notifications",
+      "path": "frontend/app/notifications.tsx",
+      "sha256_normalized": "78eceae11f1e1f48d4777563940ddcdff514693ca1bb827dcf1e9d2f1360a7e0",
+      "line_count": 463,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_messages",
+      "path": "frontend/app/messages.tsx",
+      "sha256_normalized": "b2dff0b626323eb880b3b1519e2d634eb708320ca94017f9bbf4e75314cf76fa",
+      "line_count": 397,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "assistant_widget",
+      "path": "frontend/components/AIAssistantWidget.tsx",
+      "sha256_normalized": "d569943f64bf53146e2dcf4f35748f6fb055b24c7f4730977f9ae4f251230b0f",
+      "line_count": 1073,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "assistant_service",
+      "path": "frontend/services/aiAssistant.ts",
+      "sha256_normalized": "5f835e4c553450f5dda9f02902ad7d8a88fa3406771e0f7b3e5219d8656ab151",
+      "line_count": 170,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "doctor_dashboard",
+      "path": "frontend/app/doctor/dashboard.tsx",
+      "sha256_normalized": "e1aa89ce4ec9df07f6866adfa04f954ef56b4aed591f10d52663ffffa708b2b2",
+      "line_count": 688,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "doctor_search_patient",
+      "path": "frontend/app/doctor/search-patient.tsx",
+      "sha256_normalized": "f30760049fa279651f787f769b26567113fcff480cdb2ecd155c7ffd511e8156",
+      "line_count": 11,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "doctor_appointments",
+      "path": "frontend/app/doctor/appointments.tsx",
+      "sha256_normalized": "babb8d493351ffd0af20d1705a0f25de552d3d3283d93875c67f840137b659b1",
+      "line_count": 191,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "doctor_consultations",
+      "path": "frontend/app/doctor/consultations.tsx",
+      "sha256_normalized": "bc09d3be74624a86fd27afe01910fb04b2793a5ffa6995eff675bb1362681fe7",
+      "line_count": 126,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "doctor_consultation_detail",
+      "path": "frontend/app/doctor/consultation/[id].tsx",
+      "sha256_normalized": "201f239ec0b66e7a277f06ea39b5b853f1aab5b9c0eee357717f1915eaa415b0",
+      "line_count": 554,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "doctor_medication_reconciliation",
+      "path": "frontend/app/doctor/medication-reconciliation/[id].tsx",
+      "sha256_normalized": "7b5bb6d4f5cd0bbcb80365e0207dfea0925d7be14c19c0755e20e1145b9c2e8f",
+      "line_count": 321,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "doctor_watchlist",
+      "path": "frontend/app/doctor/watchlist.tsx",
+      "sha256_normalized": "d70d9c79d84caeae366e407cf13b19fb42f081e0bf4bef560aae8bef3ea733be",
+      "line_count": 385,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "doctor_privileges",
+      "path": "frontend/app/doctor/privileges.tsx",
+      "sha256_normalized": "e38f3973eddd86302d3b2eb696e0512d34927bec828f5cce94cdfd44bbe662a7",
+      "line_count": 95,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_dashboard",
+      "path": "frontend/app/hospital/dashboard.tsx",
+      "sha256_normalized": "e80fcf58ceec002b6e8e96a255f4f83a2658243634bc261192a63e47ec340239",
+      "line_count": 488,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_report_upload",
+      "path": "frontend/app/hospital/upload-report.tsx",
+      "sha256_normalized": "f28ece1ea1cc60db59bf3c772080a7e6032ba4a1ac0779d295940f2ac4d23780",
+      "line_count": 252,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "hospital_reports",
+      "path": "frontend/app/hospital/reports.tsx",
+      "sha256_normalized": "a9aa00d59219907d837900d0c3c47b1be391414312bb656100cdc1f277a3a134",
+      "line_count": 267,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "hospital_overview",
+      "path": "frontend/app/hospital/overview.tsx",
+      "sha256_normalized": "75a6856191d02d249bc6b01b97d30aebea9a2e98309cf6bdc5820cab4e2333d4",
+      "line_count": 257,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "hospital_equipment",
+      "path": "frontend/app/hospital/equipment/index.tsx",
+      "sha256_normalized": "59987996d4e01812d1a2fa958b4c6d6661ed6fa4bf4af09656a421b753cb301a",
+      "line_count": 273,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_equipment_detail",
+      "path": "frontend/app/hospital/equipment/[id]/index.tsx",
+      "sha256_normalized": "81cdd2acf5e6623e6a5651d9436e814f511f80c3538f5dcac91562b6ecc2fee7",
+      "line_count": 274,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_equipment_event",
+      "path": "frontend/app/hospital/equipment/[id]/event.tsx",
+      "sha256_normalized": "4e83d48e673cb526d5f398ba995f237f45be84f74bb22cf36f2b1c7d1d62d3aa",
+      "line_count": 283,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_doctors",
+      "path": "frontend/app/hospital/doctors/index.tsx",
+      "sha256_normalized": "f2a91dbfa190a3e6d26fef9e096f3a047c5de25bfed17123093442efd4d75e39",
+      "line_count": 205,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_doctor_detail",
+      "path": "frontend/app/hospital/doctors/[doctorId]/index.tsx",
+      "sha256_normalized": "8ec278b30c4482bb8e34ce5d02a912b900ab207e24cabf98ddabe15580d53398",
+      "line_count": 258,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "hospital_audit_logs",
+      "path": "frontend/app/hospital/audit-logs.tsx",
+      "sha256_normalized": "a5852068671a2af7c610ec59aab8061f942c8c056c844d1995d48cbda956feaa",
+      "line_count": 210,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "superadmin_dashboard",
+      "path": "frontend/app/superadmin/dashboard.tsx",
+      "sha256_normalized": "db796a5055308c41283ba75764bf0414022d8064ce2720cc1e91058787b36cdd",
+      "line_count": 110,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "superadmin_verifications",
+      "path": "frontend/app/superadmin/verifications.tsx",
+      "sha256_normalized": "b0c58cf4a3f6856a35e5e958bd44d7f165b9f7c23f60d2d32ab7ea4d0f178d17",
+      "line_count": 119,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "superadmin_verification_detail",
+      "path": "frontend/app/superadmin/verification/[id].tsx",
+      "sha256_normalized": "61b6763ae89d14610c36c0457114f01a3a9fac744e063ecb2ff513f733d3b3f7",
+      "line_count": 221,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "superadmin_audit",
+      "path": "frontend/app/superadmin/audit.tsx",
+      "sha256_normalized": "bec4c7b5240d04ed0d39b22c9d482b0155395a77aeffd330cf9e1fd698bcf4c6",
+      "line_count": 54,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    },
+    {
+      "source_id": "backend_access_control",
+      "path": "backend/access_control.py",
+      "sha256_normalized": "344ee677f8f2e10423e6b06e3ca61cd36ca80aca64c63b3243c36f1ecd691c2d",
+      "line_count": 493,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "backend_dependencies",
+      "path": "backend/dependencies.py",
+      "sha256_normalized": "058c36345d4ce10b90032500440dc130f34796bfb015b92dbf40dce11e762abf",
+      "line_count": 55,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "connection_service",
+      "path": "backend/connection_service.py",
+      "sha256_normalized": "ec38c8cdb9cfa1cb02f16aa47fed71967ec561238a1e8975637c6b331182f82b",
+      "line_count": 158,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "credential_privilege_service",
+      "path": "backend/credential_privilege_service.py",
+      "sha256_normalized": "8f40a56a2af7c4c2825b96ec497b6ac3cf4137b630f1fc53d841fae2ff18984d",
+      "line_count": 312,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "equipment_service",
+      "path": "backend/equipment_service.py",
+      "sha256_normalized": "0d10a7a8453c20ad9ee360acba2254181b2c79f479a1dab5860ed740e37d316c",
+      "line_count": 336,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "privacy_service",
+      "path": "backend/privacy_service.py",
+      "sha256_normalized": "48c1130c6b6b7a7cce2af32f5a57adbc4e4fc7161eb360a453e6d8ebe6a53323",
+      "line_count": 514,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "connections_router",
+      "path": "backend/routers/connections.py",
+      "sha256_normalized": "d26329c29c09bcf20080e600435f7ab29096ac18797c90ad35da36f803ab2ee3",
+      "line_count": 625,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "consultations_router",
+      "path": "backend/routers/consultations.py",
+      "sha256_normalized": "a379a79c46cc71b43856719c97acc140975d83651bdc296df14fdde9d5486169",
+      "line_count": 623,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "medication_reconciliation_router",
+      "path": "backend/routers/medication_reconciliation.py",
+      "sha256_normalized": "bc2c0d441f768b6f8b89c958f8d14c4529c3ec842a214e3c70fdc9f125033625",
+      "line_count": 380,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "equipment_router",
+      "path": "backend/routers/equipment.py",
+      "sha256_normalized": "de36f780a329c9f54ad85f8ce3f1362ba4ecfe2d9a2873038de5a3b7d8bad681",
+      "line_count": 480,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "credentials_privileges_router",
+      "path": "backend/routers/credentials_privileges.py",
+      "sha256_normalized": "6e51deae5e26e17b72a2ebbd8bba18d9a8238b36ec3acf7508bf82d4dc117d09",
+      "line_count": 441,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "provider_verification_router",
+      "path": "backend/routers/provider_verification.py",
+      "sha256_normalized": "e2fe405a9b223d1e4720b9fa8abdba3c521fc75f6174aafa3b9021d38dbfbbfc",
+      "line_count": 253,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "privacy_router",
+      "path": "backend/routers/privacy.py",
+      "sha256_normalized": "4f8c980e3cad2327c44e9df26dd11f9039d6bcdbe41faa506a0b04e71dc47399",
+      "line_count": 466,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "assistant_router",
+      "path": "backend/routers/ai_assistant.py",
+      "sha256_normalized": "35c204df17d40a4376657d1be6a3b72851bb043d528504f19709c49342983b08",
+      "line_count": 409,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "patient_router",
+      "path": "backend/routers/patient.py",
+      "sha256_normalized": "a55c16419c18f6825cbd65268344716be06c9a9f52265d441ebfb14a9e61ec22",
+      "line_count": 2068,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "doctor_router",
+      "path": "backend/routers/doctor.py",
+      "sha256_normalized": "6f4728463c66d1993128d6204d2267e4f0af0570bf2b25fa0b2d2829e25bd79f",
+      "line_count": 232,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "hospital_router",
+      "path": "backend/routers/hospital.py",
+      "sha256_normalized": "a3b6b5eadae207767f7a906776a74523500ab401abd95ce3e2611c3afacd7c69",
+      "line_count": 318,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "appointments_router",
+      "path": "backend/routers/appointments.py",
+      "sha256_normalized": "f05941064221abde2e44a04638f87301da9b469a15dc59dbeb4bfa65e76f6315",
+      "line_count": 199,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "superadmin_router",
+      "path": "backend/routers/superadmin.py",
+      "sha256_normalized": "d97413a5cc4fc7bedda6286a4cc1df7b7a204fab59812bb197c7833eda129673",
+      "line_count": 366,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "watchlist_router",
+      "path": "backend/routers/watchlist.py",
+      "sha256_normalized": "24223f74e4930efa11f3340909c8584db832a13ece84545deb65e8e11a23c634",
+      "line_count": 253,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_digest_sha256",
+      "verification_note": "Hash is calculated from normalized text in the uploaded project digest."
+    },
+    {
+      "source_id": "vision_prescriptions_router",
+      "path": "backend/routers/vision_prescriptions.py",
+      "sha256_normalized": "6700eaf7aa73d7ebdf065e584ddb3c08b5266c42b3104f35a33b8972ceb4b95d",
+      "line_count": 357,
+      "snapshot": "digest(20261211-035119).txt",
+      "snapshot_date": "2026-12-11",
+      "verification_basis": "uploaded_source_reconciliation_zip_full_sha256",
+      "verification_note": "Full normalized SHA-256 and line count recomputed from the uploaded current-source reconciliation archive. Raw archive hash also matches source_hashes.json."
+    }
+  ],
+  "reconciliation_archive": "rag_phase4_source_reconciliation.zip",
+  "reconciliation_source_files": 27,
+  "full_hash_count_expected": 74
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "corpus_type": "public_medical_knowledge",
+  "allowed_content": [
+    "public health education",
+    "diabetic retinopathy information",
+    "diabetes-related eye health information",
+    "screening and diagnosis education",
+    "treatment options described by authoritative publishers",
+    "prevention and urgent symptom guidance"
+  ],
+  "excluded_content": [
+    "patient-identifiable records",
+    "private hospital records",
+    "unreviewed social media posts",
+    "commercial product marketing",
+    "unsupported diagnosis or treatment claims",
+    "unverified AI-generated summaries",
+    "credentials, API keys or secrets"
+  ],
+  "authority_tiers": {
+    "A": "Government health agency, national public health institute, or recognized official clinical organization.",
+    "B": "Peer-reviewed clinical guideline or professional society source; requires explicit human review.",
+    "C": "Other educational source; not enabled by default and requires manual approval."
+  },
+  "clinical_disclaimer": "Educational information only; not a diagnosis or individualized treatment plan.",
+  "no_automatic_translation": true,
+  "no_automatic_clinical_summarization": true
+}

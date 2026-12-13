@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "corpus_id": "eyecare_ai_medical_v1",
+  "generated_at": "2026-12-10T16:57:57.801731+00:00",
+  "registry_path": "config/source_registry.json",
+  "documents_succeeded": 3,
+  "chunks_created": 37,
+  "sources_attempted": 3,
+  "sources_failed": 0,
+  "errors": [],
+  "chunking": {
+    "target_words": 190,
+    "overlap_words": 35,
+    "min_chunk_words": 35
+  },
+  "corpus_sha256": "b9c7c071d8765846f6e18104888bd8cb4159bc2fa980f8202783a432fc77c042"
+}

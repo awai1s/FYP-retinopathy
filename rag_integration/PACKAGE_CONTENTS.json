@@ -1,0 +1,96 @@
+{
+  "package": "EyeCare AI Phase 3 + Phase 4 Integration",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "rag_integration/CHANGELOG.txt",
+      "size_bytes": 755,
+      "sha256": "61ac91de330c96c2ce123f52e074ff655455a02142ff877424f890e2cfad18c8"
+    },
+    {
+      "path": "rag_integration/README_INTEGRATION.txt",
+      "size_bytes": 7557,
+      "sha256": "5b40d783b182638e7f06c388fa288d507c4f3fb7c41504eba2aa168e6c6d4cee"
+    },
+    {
+      "path": "rag_integration/__init__.py",
+      "size_bytes": 94,
+      "sha256": "57257a16eb8937d221eb7b1eae02392cee81196dc4c809fd7aad4162e68580e9"
+    },
+    {
+      "path": "rag_integration/backend/rag_assistant_integration.py",
+      "size_bytes": 25387,
+      "sha256": "04d006eb740f081e5cf95abb13c4afe7291021818b528a8fdcc5d9c8f65e3f0d"
+    },
+    {
+      "path": "rag_integration/config/app_help_policy.json",
+      "size_bytes": 1380,
+      "sha256": "1219104e882fa23cb35b9c5ca9c3a8bb28b5e3a94c2f18c83fa176a30c3cab73"
+    },
+    {
+      "path": "rag_integration/config/app_help_release.json",
+      "size_bytes": 588,
+      "sha256": "87992652133dd84a44c3bb27ceb3470d560ec1060c95f02d7e61697dd994eff8"
+    },
+    {
+      "path": "rag_integration/config/phase4_corpus_reference.json",
+      "size_bytes": 592,
+      "sha256": "8ad7a66923d20575d293142fe5b63e80c5a978f4d5dd40ca0266c4f9b7cc72b0"
+    },
+    {
+      "path": "rag_integration/config/phase4_source_manifest_reference.json",
+      "size_bytes": 38657,
+      "sha256": "29c8f90a7fd72ace478a845c53419050ad6cb0d9a9baaee3544619ddb4764fcd"
+    },
+    {
+      "path": "rag_integration/docs/ARCHITECTURE.md",
+      "size_bytes": 1855,
+      "sha256": "a7b7657e783760a65fed1116fa024a05dac80adab74a2c5357657b23fbf16522"
+    },
+    {
+      "path": "rag_integration/docs/SECURITY_BOUNDARIES.md",
+      "size_bytes": 1746,
+      "sha256": "a22ba0cfbc864f55c684e4674e47676c5599694459dd831cf1cad94d49c2d821"
+    },
+    {
+      "path": "rag_integration/manifest.json",
+      "size_bytes": 945,
+      "sha256": "9edf41f3abbe45b15f58969367edc8acda0b4df07d6d2a915bdbc05113014693"
+    },
+    {
+      "path": "rag_integration/scripts/__init__.py",
+      "size_bytes": 72,
+      "sha256": "4dfb79db2d0f79785ebbf058aad1d579ea961f6c033f9f6ffa1a7f5aeaee4137"
+    },
+    {
+      "path": "rag_integration/scripts/apply_integration.py",
+      "size_bytes": 16066,
+      "sha256": "d5d890941e16f67f0cb435af518db6eb4cbb27146296aaf7c81e8d56534a334b"
+    },
+    {
+      "path": "rag_integration/scripts/check_medical_readiness.py",
+      "size_bytes": 2645,
+      "sha256": "581ebd8f9f3e8c6ad76859704d82cdedf07939a4cfcbe96a7cb9bf01ad619396"
+    },
+    {
+      "path": "rag_integration/scripts/rollback_integration.py",
+      "size_bytes": 2214,
+      "sha256": "29af78c8bf0182ae7f8ad1861cf7f542de4e9e6676b8678ec033aa255b123603"
+    },
+    {
+      "path": "rag_integration/tests/__init__.py",
+      "size_bytes": 64,
+      "sha256": "262b746b3c0d9c4aedceb929197aa667b50872017b8e6d474ca3cdadc9303d83"
+    },
+    {
+      "path": "rag_integration/tests/test_integration_router.py",
+      "size_bytes": 12359,
+      "sha256": "b64acad19ca4e74649c8be5bba64fabba2c78c66697741cb795e4253dd5304b9"
+    },
+    {
+      "path": "rag_integration/tests/test_live_router_patch.py",
+      "size_bytes": 3796,
+      "sha256": "22a4cdca5b87071cf9e5932f669862812751b8f13dd43420aaf4911848d08456"
+    }
+  ]
+}

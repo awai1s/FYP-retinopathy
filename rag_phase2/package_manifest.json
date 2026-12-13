@@ -1,0 +1,31 @@
+{
+  "package": "EyeCare AI RAG Phase 2",
+  "phase": 2,
+  "version": "2.0.0",
+  "runtime_integration": false,
+  "existing_files_replaced": [],
+  "python": "3.11 recommended; FastEmbed requires Python >=3.10",
+  "environment": "Dedicated rag_phase2/.venv; do not install into backend/.venv",
+  "dependencies_file": "requirements.txt",
+  "entrypoints": [
+    "scripts/validate_phase1.py",
+    "scripts/build_index.py",
+    "scripts/evaluate.py",
+    "scripts/query.py",
+    "scripts/audit_phase2.py"
+  ],
+  "retrieval_methods": [
+    "BM25",
+    "dense",
+    "hybrid_RRF"
+  ],
+  "embedding_models": [
+    "BAAI/bge-small-en-v1.5",
+    "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  ],
+  "evaluation_queries": 25,
+  "patient_data_indexed": false,
+  "llm_generation": false,
+  "embedding_runtime": "FastEmbed 0.8.0; ONNX Runtime; CPU-only; 2 threads",
+  "automated_unit_tests": 10
+}

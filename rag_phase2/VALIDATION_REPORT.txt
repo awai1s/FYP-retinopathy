@@ -1,0 +1,45 @@
+EYECARE AI RAG PHASE 2 — PACKAGE VALIDATION REPORT
+====================================================
+
+Package version: 2.0.0
+Validation date: 10 December 2026
+Validation environment: Python 3.13 in the package-authoring container
+
+PASSED CHECKS
+-------------
+1. Python compileall completed successfully for all Phase 2 Python files.
+2. Automated unit tests: 10 passed, 0 failed.
+   - Phase 1 audit-hash mismatch is rejected.
+   - Chunk/document ID mismatch is rejected.
+   - Chunk-text hash mismatch is rejected.
+   - Valid synthetic audited corpus is accepted.
+   - BM25 exact-match ranking and zero-overlap filtering pass.
+   - Reciprocal Rank Fusion and source-level metrics pass.
+   - Unicode tokenization and stable fingerprint tests pass.
+3. CLI help checks passed for build_index, evaluate, and query entry points.
+4. Synthetic end-to-end smoke test passed for Phase 1 input validation,
+   BM25 evaluation over the 25-question seed set, BM25 query output, and
+   Phase 2 dense-index audit using a synthetic normalized-vector fixture.
+5. ZIP integrity and package file-list checks are performed before release.
+
+IMPORTANT VALIDATION LIMITS
+---------------------------
+- The smoke test used synthetic documents and synthetic vectors. It did NOT
+  use the user's real EyeCare AI corpus and its results are NOT EyeCare medical
+  retrieval performance metrics.
+- Actual FastEmbed model weights were not downloaded or executed in the
+  authoring environment. The user's first dense-index build will download the
+  configured model files and must be validated on the user's Windows machine.
+- The package was not executed on the user's F: drive or Windows environment.
+- No clinical validation, patient testing, answer generation, Urdu-quality
+  evaluation, private-data integration, or live application integration has
+  been performed in Phase 2.
+
+RECOMMENDED USER-SIDE ACCEPTANCE
+-------------------------------
+1. Run scripts/validate_phase1 and confirm the real Phase 1 corpus passes.
+2. Build at least one dense model index.
+3. Run scripts/evaluate and inspect the CSV outputs manually.
+4. Run scripts/audit_phase2 and confirm status PASS.
+5. Share the resulting reports before selecting a retrieval model or moving
+   to LLM answer generation.

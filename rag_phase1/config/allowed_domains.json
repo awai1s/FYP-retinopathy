@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "allowed_domains": [
+    "www.nei.nih.gov",
+    "www.cdc.gov",
+    "www.niddk.nih.gov"
+  ],
+  "policy": "Exact-host allowlist. Add a host only after source governance review."
+}

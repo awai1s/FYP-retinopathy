@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "default_retrieval_mode": "bm25",
+  "default_dense_model": "bge_small_en",
+  "candidate_top_k": 15,
+  "max_evidence_chunks": 5,
+  "max_chunks_per_source": 2,
+  "max_evidence_chars_per_chunk": 1600,
+  "max_total_evidence_chars": 6500,
+  "draft_mode_allowed_source_statuses": [
+    "review_currentness_before_release"
+  ],
+  "always_block_source_statuses": [
+    "clinical_review_required_before_release",
+    "blocked",
+    "retired"
+  ],
+  "strict_release_requires_explicit_clinical_approval": true,
+  "require_citation_on_every_answer_paragraph": true,
+  "reject_raw_urls_in_generated_answer": true,
+  "max_question_chars": 1500,
+  "answer_language_policy": "Answer in the language of the question only when the retrieved evidence supports it. The current corpus is English-only; do not fabricate or auto-translate clinical evidence into Urdu.",
+  "medical_scope": "General educational information about diabetic retinopathy and diabetic eye disease only. No diagnosis, treatment selection, medication dosing, prognosis, or interpretation of an individual's image, report, symptoms, or personal health record.",
+  "notice": "Phase 3 is a development prototype. Draft answers are not for patient use. Clinical approval of sources and a separate clinical safety review are required before production release."
+}

@@ -11,13 +11,15 @@ from pydantic import BaseModel, Field
 
 from access_control import (
     list_authorized_patient_ids,
+    provider_verification_status,
     record_clinical_access,
     require_patient_access,
     require_verified_provider,
 )
 from database import get_db
 from dependencies import get_current_user
-from rag_service import build_patient_context, detect_language, generate_rag_answer, transcribe_audio
+from rag_service import build_patient_context, detect_language, transcribe_audio
+from rag_assistant_integration import route_assistant_message
 
 
 router = APIRouter(prefix="/api/ai-assistant", tags=["AI Assistant"])
@@ -74,6 +76,9 @@ def _serialize_message(doc: dict[str, Any]) -> dict[str, Any]:
         "language": str(doc.get("language") or detect_language(str(doc.get("content") or ""))),
         "mode": doc.get("mode"),
         "sources": list(doc.get("sources") or []),
+        "status": doc.get("ragStatus"),
+        "route": doc.get("ragRoute"),
+        "citations": list(doc.get("ragCitations") or []),
         "createdAt": _serialize_datetime(doc.get("createdAt")) or datetime.utcnow().isoformat(),
     }
 
@@ -307,41 +312,60 @@ def send_message(
         if doc.get("role") in {"user", "assistant"}
     ]
 
-    patient_context = None
-    patient_id = session.get("patientId")
-    if patient_id:
-        # Recheck authorization on every message. Relationships can change after
-        # a session was created.
+    def load_authorized_patient_context():
+        patient_id = session.get("patientId")
+        if not patient_id:
+            return None
+        # Recheck authorization only when a private-record question is routed.
+        # Public medical RAG and application help do not read patient data.
         validated_patient, _ = _validate_context_patient(
             db,
             current_user,
             str(patient_id),
         )
-        if validated_patient:
-            decision = require_patient_access(
+        if not validated_patient:
+            return None
+        decision = require_patient_access(
+            current_user=current_user,
+            patient_id=validated_patient,
+            scope="ai.patient_context.read",
+            db=db,
+        )
+        context = build_patient_context(db, validated_patient)
+        if str(current_user.get("role") or "Patient") != "Patient":
+            record_clinical_access(
                 current_user=current_user,
                 patient_id=validated_patient,
-                scope="ai.patient_context.read",
+                action="VIEW_AI_PATIENT_CONTEXT",
+                resource_type="ai_patient_context",
+                resource_id=session_id,
+                access_channel=decision.access_channel,
+                scope=decision.scope,
+                reason=decision.reason,
                 db=db,
             )
-            patient_context = build_patient_context(db, validated_patient)
-            if str(current_user.get("role") or "Patient") != "Patient":
-                record_clinical_access(
-                    current_user=current_user,
-                    patient_id=validated_patient,
-                    action="VIEW_AI_PATIENT_CONTEXT",
-                    resource_type="ai_patient_context",
-                    resource_id=session_id,
-                    access_channel=decision.access_channel,
-                    scope=decision.scope,
-                    reason=decision.reason,
-                    db=db,
-                )
+        return context
 
-    result = generate_rag_answer(
+    role = str(current_user.get("role") or "Patient")
+    account_status = str(
+        current_user.get("accountStatus")
+        or current_user.get("account_status")
+        or "active"
+    ).strip().casefold()
+    account_active = account_status in {"", "active", "verified", "approved"}
+    provider_verified = (
+        provider_verification_status(current_user, db) == "verified"
+        if role in {"Doctor", "Hospital"}
+        else False
+    )
+
+    result = route_assistant_message(
         question=content,
         requested_language=language,
-        patient_context=patient_context,
+        role=role,
+        provider_verified=provider_verified,
+        account_active=account_active,
+        patient_context_loader=load_authorized_patient_context if session.get("patientId") else None,
         conversation_history=history,
     )
 
@@ -352,6 +376,9 @@ def send_message(
         "language": result["language"],
         "mode": result["mode"],
         "sources": result["sources"],
+        "ragStatus": result.get("status"),
+        "ragRoute": result.get("route"),
+        "ragCitations": result.get("citations", []),
         "createdAt": datetime.utcnow(),
     }
     assistant_insert = db["ai_assistant_messages"].insert_one(assistant_doc)
@@ -371,6 +398,8 @@ def send_message(
         "sessionId": session_id,
         "language": result["language"],
         "mode": result["mode"],
+        "status": result.get("status"),
+        "route": result.get("route"),
         "userMessage": _serialize_message(user_doc),
         "assistantMessage": _serialize_message(assistant_doc),
     }

@@ -1,0 +1,18 @@
+{
+  "package": "EyeCare AI RAG Phase 1",
+  "phase": 1,
+  "version": "1.0.0",
+  "runtime_integration": false,
+  "existing_files_replaced": [],
+  "python": "3.11+",
+  "dependencies_file": "requirements.txt",
+  "entrypoints": [
+    "scripts/ingest_sources.py",
+    "scripts/audit_corpus.py"
+  ],
+  "corpus_outputs": [
+    "artifacts/documents.jsonl",
+    "artifacts/chunks.jsonl",
+    "artifacts/source_manifest.jsonl"
+  ]
+}

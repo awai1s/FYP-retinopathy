@@ -1,0 +1,1 @@
+Phase 1 validation is performed by scripts/audit_corpus.py after ingestion. Phase 2 adds retrieval benchmark tests and a labeled query set. Do not interpret successful ingestion as proof of retrieval quality or clinical correctness.

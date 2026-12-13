@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-10T17:00:19.960725+00:00",
+  "documents": 3,
+  "chunks": 37,
+  "manifest_entries": 3,
+  "languages": {
+    "en": 3
+  },
+  "sources": [
+    "cdc_vision_loss_diabetes",
+    "nei_diabetic_retinopathy",
+    "niddk_diabetic_eye_disease"
+  ],
+  "issues": [],
+  "status": "PASS",
+  "corpus_sha256": "b9c7c071d8765846f6e18104888bd8cb4159bc2fa980f8202783a432fc77c042"
+}

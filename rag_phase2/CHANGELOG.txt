@@ -1,0 +1,16 @@
+EyeCare AI RAG Phase 2 — version 2.0.0
+
+- Added Phase 1 corpus validation, current-audit hash verification, text-hash checks, source/document linkage checks and stable corpus fingerprinting.
+- Added dependency-light BM25 lexical retrieval.
+- Added local FastEmbed dense indexing for English and multilingual models.
+- Added Reciprocal Rank Fusion hybrid search.
+- Added a 25-query English seed benchmark with source-level relevance labels.
+- Added Hit@K, MRR@K, nDCG@K, source coverage and latency reporting.
+- Added CSV output for human relevance review.
+- Added dense index audit and automated unit tests.
+- Forced CPU-only ONNX execution with a conservative two-thread configuration.
+- Excluded zero-overlap BM25 passages from hybrid fusion to avoid arbitrary lexical ranks.
+- Kept all work isolated from the live EyeCare AI backend/frontend/MongoDB.
+- No LLM generation, Urdu quality claim, patient data, or runtime integration.
+- Added source recency register to distinguish Tier-A authority from page freshness.
+- Expanded the seed benchmark to 25 queries, including pregnancy nuance and diabetes-type-specific screening timing.

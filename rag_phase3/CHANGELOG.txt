@@ -1,0 +1,14 @@
+EyeCare AI RAG Phase 3 — version 3.0.0
+
+- Added provider-neutral OpenAI-compatible Chat Completions adapter.
+- Added grounded answer prompt and JSON output contract.
+- Added server-assigned evidence IDs and source metadata mapping.
+- Added post-generation citation allowlist, per-paragraph citation, abstention, and raw URL validation.
+- Added strict source approval gating tied to the exact Phase 2 corpus fingerprint.
+- Added draft-only mode allowing currentness-review NEI/CDC sources but excluding NIDDK clinical-review-required content.
+- Added fail-closed provider/format/citation behavior.
+- Added guards for personal patient data, image/report interpretation, medicine/dose decisions and application navigation.
+- Added evidence diversity limits to avoid repeated chunks from the same source.
+- Added local-only Phase 3 .env configuration; backend/.env is never read automatically.
+- Added setup check, unit tests, clinical release checklist and backend integration contract.
+- No live application, database, frontend, backend, or patient data modifications.

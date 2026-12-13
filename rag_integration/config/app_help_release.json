@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "review_complete": true,
+  "reviewer_role": "project_owner",
+  "reviewer_label": "EyeCare AI project owner",
+  "reviewed_on": "2026-12-11",
+  "approved_corpus_fingerprint": "84cce2b684a9a33257ff38dec9089e3c33b394b1cba779d92460961636628d78",
+  "review_basis": "Project owner explicitly confirmed the Phase 4 application-help content was correct and approved proceeding to integration in the conversation on 2026-12-11.",
+  "scope": "Application-help content only. This approval is not clinical source approval and does not unlock Phase 3 medical answers."
+}

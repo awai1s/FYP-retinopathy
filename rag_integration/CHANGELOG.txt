@@ -1,0 +1,13 @@
+EyeCare AI RAG Integration — Changelog
+======================================
+1.0.0 — 2026-12-11
+- Added authenticated Phase 3 + Phase 4 message router adapter.
+- Kept current FastAPI session/message/voice endpoints and Expo contract.
+- Deferred private patient retrieval until an authorized private-data intent.
+- Preserved Phase 3 strict clinical source approval; draft mode is never enabled.
+- Added explicit owner approval record for the already reviewed Phase 4 corpus.
+- Added source-hash/corpus fingerprint checks and fail-closed routing.
+- Added sanitized provider failure responses.
+- Added Urdu guards for urgent eye symptoms, personal-result interpretation,
+  and medication-dose decisions.
+- Added reversible install and rollback scripts.

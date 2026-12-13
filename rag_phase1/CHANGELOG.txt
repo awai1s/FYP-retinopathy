@@ -1,0 +1,6 @@
+2026-12-10 — Phase 1 initial package.
+- Added trusted-source registry and exact-host allowlist.
+- Added HTTPS-only ingestion for approved HTML/PDF and local TXT/MD/PDF sources.
+- Added paragraph-aware chunking, content hashes, provenance metadata, JSONL artifacts.
+- Added corpus audit and fail-closed checks for missing provenance / non-A sources.
+- No runtime assistant files modified.

@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "source_id": "app_shell",
+      "status": "MATCH",
+      "path": "frontend/design/components/AppShell.tsx",
+      "detail": "207 lines; full SHA256 ce0e975ca4df"
+    },
+    {
+      "source_id": "mobile_sidebar",
+      "status": "MATCH",
+      "path": "frontend/design/components/MobileSidebar.tsx",
+      "detail": "204 lines; full SHA256 80e1aab73132"
+    },
+    {
+      "source_id": "role_navigation",
+      "status": "MATCH",
+      "path": "frontend/services/roleNavigation.ts",
+      "detail": "67 lines; full SHA256 9265c76e1d4f"
+    },
+    {
+      "source_id": "patient_dashboard",
+      "status": "MATCH",
+      "path": "frontend/app/tabs/dashboard.tsx",
+      "detail": "364 lines; full SHA256 d2ab6b3b0552"
+    },
+    {
+      "source_id": "patient_upload",
+      "status": "MATCH",
+      "path": "frontend/app/upload.tsx",
+      "detail": "463 lines; full SHA256 196da8caac37"
+    },
+    {
+      "source_id": "patient_history",
+      "status": "MATCH",
+      "path": "frontend/app/tabs/history.tsx",
+      "detail": "969 lines; full SHA256 8ba77c5016ce"
+    },
+    {
+      "source_id": "patient_analytics",
+      "status": "MATCH",
+      "path": "frontend/app/analytics.tsx",
+      "detail": "772 lines; full SHA256 a1965fb37911"
+    },
+    {
+      "source_id": "patient_appointments",
+      "status": "MATCH",
+      "path": "frontend/app/appointments.tsx",
+      "detail": "420 lines; full SHA256 df2eaf474a68"
+    },
+    {
+      "source_id": "patient_booking",
+      "status": "MATCH",
+      "path": "frontend/app/book-appointment.tsx",
+      "detail": "553 lines; full SHA256 27ee832319a7"
+    },
+    {
+      "source_id": "patient_prescriptions",
+      "status": "MATCH",
+      "path": "frontend/app/prescriptions.tsx",
+      "detail": "236 lines; full SHA256 272fb351f7bf"
+    },
+    {
+      "source_id": "patient_vision_tests",
+      "status": "MATCH",
+      "path": "frontend/app/vision-tests.tsx",
+      "detail": "233 lines; full SHA256 51093972d954"
+    },
+    {
+      "source_id": "patient_vision_simulator",
+      "status": "MATCH",
+      "path": "frontend/app/vision-simulator.tsx",
+      "detail": "349 lines; full SHA256 1d9d46b5fa92"
+    },
+    {
+      "source_id": "patient_vision_vault",
+      "status": "MATCH",
+      "path": "frontend/app/vision-vault/index.tsx",
+      "detail": "353 lines; full SHA256 bafe0c259812"
+    },
+    {
+      "source_id": "patient_vision_vault_add",
+      "status": "MATCH",
+      "path": "frontend/app/vision-vault/add.tsx",
+      "detail": "341 lines; full SHA256 168ff742f9aa"
+    },
+    {
+      "source_id": "patient_vision_vault_detail",
+      "status": "MATCH",
+      "path": "frontend/app/vision-vault/[id].tsx",
+      "detail": "233 lines; full SHA256 5e4253906f57"
+    },
+    {
+      "source_id": "patient_education",
+      "status": "MATCH",
+      "path": "frontend/app/education/index.tsx",
+      "detail": "241 lines; full SHA256 568c03cd24e7"
+    },
+    {
+      "source_id": "patient_education_detail",
+      "status": "MATCH",
+      "path": "frontend/app/education/[id].tsx",
+      "detail": "153 lines; full SHA256 6af3e7f9601e"
+    },
+    {
+      "source_id": "patient_clinic_locator",
+      "status": "MATCH",
+      "path": "frontend/app/clinic-locator.tsx",
+      "detail": "1055 lines; full SHA256 131a113f0bd0"
+    },
+    {
+      "source_id": "patient_connections_route",
+      "status": "MATCH",
+      "path": "frontend/app/connections.tsx",
+      "detail": "7 lines; full SHA256 7092f36fc2cb"
+    },
+    {
+      "source_id": "doctor_connections_route",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/connections.tsx",
+      "detail": "7 lines; full SHA256 49aaa68d238f"
+    },
+    {
+      "source_id": "connection_screen",
+      "status": "MATCH",
+      "path": "frontend/components/ConnectionScreen.tsx",
+      "detail": "446 lines; full SHA256 f0db53f858b3"
+    },
+    {
+      "source_id": "patient_privacy",
+      "status": "MATCH",
+      "path": "frontend/app/privacy.tsx",
+      "detail": "353 lines; full SHA256 1c48ee8860bc"
+    },
+    {
+      "source_id": "patient_health_card",
+      "status": "MATCH",
+      "path": "frontend/app/health-card/index.tsx",
+      "detail": "463 lines; full SHA256 f4220d26d6ba"
+    },
+    {
+      "source_id": "patient_offline",
+      "status": "MATCH",
+      "path": "frontend/app/offline.tsx",
+      "detail": "159 lines; full SHA256 34164f5bd604"
+    },
+    {
+      "source_id": "offline_banner",
+      "status": "MATCH",
+      "path": "frontend/components/offline/OfflineStatusBanner.tsx",
+      "detail": "38 lines; full SHA256 93a6214e086d"
+    },
+    {
+      "source_id": "network_provider",
+      "status": "MATCH",
+      "path": "frontend/providers/NetworkProvider.tsx",
+      "detail": "134 lines; full SHA256 c6e2fdb39b8e"
+    },
+    {
+      "source_id": "patient_settings",
+      "status": "MATCH",
+      "path": "frontend/app/settings.tsx",
+      "detail": "329 lines; full SHA256 8dac6537f835"
+    },
+    {
+      "source_id": "patient_notifications",
+      "status": "MATCH",
+      "path": "frontend/app/notifications.tsx",
+      "detail": "463 lines; full SHA256 78eceae11f1e"
+    },
+    {
+      "source_id": "patient_messages",
+      "status": "MATCH",
+      "path": "frontend/app/messages.tsx",
+      "detail": "397 lines; full SHA256 b2dff0b62632"
+    },
+    {
+      "source_id": "assistant_widget",
+      "status": "MATCH",
+      "path": "frontend/components/AIAssistantWidget.tsx",
+      "detail": "1073 lines; full SHA256 d569943f64bf"
+    },
+    {
+      "source_id": "assistant_service",
+      "status": "MATCH",
+      "path": "frontend/services/aiAssistant.ts",
+      "detail": "170 lines; full SHA256 5f835e4c5534"
+    },
+    {
+      "source_id": "doctor_dashboard",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/dashboard.tsx",
+      "detail": "688 lines; full SHA256 e1aa89ce4ec9"
+    },
+    {
+      "source_id": "doctor_search_patient",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/search-patient.tsx",
+      "detail": "11 lines; full SHA256 f30760049fa2"
+    },
+    {
+      "source_id": "doctor_appointments",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/appointments.tsx",
+      "detail": "191 lines; full SHA256 babb8d493351"
+    },
+    {
+      "source_id": "doctor_consultations",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/consultations.tsx",
+      "detail": "126 lines; full SHA256 bc09d3be7462"
+    },
+    {
+      "source_id": "doctor_consultation_detail",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/consultation/[id].tsx",
+      "detail": "554 lines; full SHA256 201f239ec0b6"
+    },
+    {
+      "source_id": "doctor_medication_reconciliation",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/medication-reconciliation/[id].tsx",
+      "detail": "321 lines; full SHA256 7b5bb6d4f5cd"
+    },
+    {
+      "source_id": "doctor_watchlist",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/watchlist.tsx",
+      "detail": "385 lines; full SHA256 d70d9c79d84c"
+    },
+    {
+      "source_id": "doctor_privileges",
+      "status": "MATCH",
+      "path": "frontend/app/doctor/privileges.tsx",
+      "detail": "95 lines; full SHA256 e38f3973eddd"
+    },
+    {
+      "source_id": "hospital_dashboard",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/dashboard.tsx",
+      "detail": "488 lines; full SHA256 e80fcf58ceec"
+    },
+    {
+      "source_id": "hospital_report_upload",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/upload-report.tsx",
+      "detail": "252 lines; full SHA256 f28ece1ea1cc"
+    },
+    {
+      "source_id": "hospital_reports",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/reports.tsx",
+      "detail": "267 lines; full SHA256 a9aa00d59219"
+    },
+    {
+      "source_id": "hospital_overview",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/overview.tsx",
+      "detail": "257 lines; full SHA256 75a6856191d0"
+    },
+    {
+      "source_id": "hospital_equipment",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/equipment/index.tsx",
+      "detail": "273 lines; full SHA256 59987996d4e0"
+    },
+    {
+      "source_id": "hospital_equipment_detail",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/equipment/[id]/index.tsx",
+      "detail": "274 lines; full SHA256 81cdd2acf5e6"
+    },
+    {
+      "source_id": "hospital_equipment_event",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/equipment/[id]/event.tsx",
+      "detail": "283 lines; full SHA256 4e83d48e673c"
+    },
+    {
+      "source_id": "hospital_doctors",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/doctors/index.tsx",
+      "detail": "205 lines; full SHA256 f2a91dbfa190"
+    },
+    {
+      "source_id": "hospital_doctor_detail",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/doctors/[doctorId]/index.tsx",
+      "detail": "258 lines; full SHA256 8ec278b30c44"
+    },
+    {
+      "source_id": "hospital_audit_logs",
+      "status": "MATCH",
+      "path": "frontend/app/hospital/audit-logs.tsx",
+      "detail": "210 lines; full SHA256 a5852068671a"
+    },
+    {
+      "source_id": "superadmin_dashboard",
+      "status": "MATCH",
+      "path": "frontend/app/superadmin/dashboard.tsx",
+      "detail": "110 lines; full SHA256 db796a505530"
+    },
+    {
+      "source_id": "superadmin_verifications",
+      "status": "MATCH",
+      "path": "frontend/app/superadmin/verifications.tsx",
+      "detail": "119 lines; full SHA256 b0c58cf4a3f6"
+    },
+    {
+      "source_id": "superadmin_verification_detail",
+      "status": "MATCH",
+      "path": "frontend/app/superadmin/verification/[id].tsx",
+      "detail": "221 lines; full SHA256 61b6763ae89d"
+    },
+    {
+      "source_id": "superadmin_audit",
+      "status": "MATCH",
+      "path": "frontend/app/superadmin/audit.tsx",
+      "detail": "54 lines; full SHA256 bec4c7b5240d"
+    },
+    {
+      "source_id": "backend_access_control",
+      "status": "MATCH",
+      "path": "backend/access_control.py",
+      "detail": "493 lines; full SHA256 344ee677f8f2"
+    },
+    {
+      "source_id": "backend_dependencies",
+      "status": "MATCH",
+      "path": "backend/dependencies.py",
+      "detail": "55 lines; full SHA256 058c36345d4c"
+    },
+    {
+      "source_id": "connection_service",
+      "status": "MATCH",
+      "path": "backend/connection_service.py",
+      "detail": "158 lines; full SHA256 ec38c8cdb9cf"
+    },
+    {
+      "source_id": "credential_privilege_service",
+      "status": "MATCH",
+      "path": "backend/credential_privilege_service.py",
+      "detail": "312 lines; full SHA256 8f40a56a2af7"
+    },
+    {
+      "source_id": "equipment_service",
+      "status": "MATCH",
+      "path": "backend/equipment_service.py",
+      "detail": "336 lines; full SHA256 0d10a7a8453c"
+    },
+    {
+      "source_id": "privacy_service",
+      "status": "MATCH",
+      "path": "backend/privacy_service.py",
+      "detail": "514 lines; full SHA256 48c1130c6b6b"
+    },
+    {
+      "source_id": "connections_router",
+      "status": "MATCH",
+      "path": "backend/routers/connections.py",
+      "detail": "625 lines; full SHA256 d26329c29c09"
+    },
+    {
+      "source_id": "consultations_router",
+      "status": "MATCH",
+      "path": "backend/routers/consultations.py",
+      "detail": "623 lines; full SHA256 a379a79c46cc"
+    },
+    {
+      "source_id": "medication_reconciliation_router",
+      "status": "MATCH",
+      "path": "backend/routers/medication_reconciliation.py",
+      "detail": "380 lines; full SHA256 bc2c0d441f76"
+    },
+    {
+      "source_id": "equipment_router",
+      "status": "MATCH",
+      "path": "backend/routers/equipment.py",
+      "detail": "480 lines; full SHA256 de36f780a329"
+    },
+    {
+      "source_id": "credentials_privileges_router",
+      "status": "MATCH",
+      "path": "backend/routers/credentials_privileges.py",
+      "detail": "441 lines; full SHA256 6e51deae5e26"
+    },
+    {
+      "source_id": "provider_verification_router",
+      "status": "MATCH",
+      "path": "backend/routers/provider_verification.py",
+      "detail": "253 lines; full SHA256 e2fe405a9b22"
+    },
+    {
+      "source_id": "privacy_router",
+      "status": "MATCH",
+      "path": "backend/routers/privacy.py",
+      "detail": "466 lines; full SHA256 4f8c980e3cad"
+    },
+    {
+      "source_id": "assistant_router",
+      "status": "MATCH",
+      "path": "backend/routers/ai_assistant.py",
+      "detail": "409 lines; full SHA256 35c204df17d4"
+    },
+    {
+      "source_id": "patient_router",
+      "status": "MATCH",
+      "path": "backend/routers/patient.py",
+      "detail": "2068 lines; full SHA256 a55c16419c18"
+    },
+    {
+      "source_id": "doctor_router",
+      "status": "MATCH",
+      "path": "backend/routers/doctor.py",
+      "detail": "232 lines; full SHA256 6f4728463c66"
+    },
+    {
+      "source_id": "hospital_router",
+      "status": "MATCH",
+      "path": "backend/routers/hospital.py",
+      "detail": "318 lines; full SHA256 a3b6b5eadae2"
+    },
+    {
+      "source_id": "appointments_router",
+      "status": "MATCH",
+      "path": "backend/routers/appointments.py",
+      "detail": "199 lines; full SHA256 f05941064221"
+    },
+    {
+      "source_id": "superadmin_router",
+      "status": "MATCH",
+      "path": "backend/routers/superadmin.py",
+      "detail": "366 lines; full SHA256 d97413a5cc4f"
+    },
+    {
+      "source_id": "watchlist_router",
+      "status": "MATCH",
+      "path": "backend/routers/watchlist.py",
+      "detail": "253 lines; full SHA256 24223f74e493"
+    },
+    {
+      "source_id": "vision_prescriptions_router",
+      "status": "MATCH",
+      "path": "backend/routers/vision_prescriptions.py",
+      "detail": "357 lines; full SHA256 6700eaf7aa73"
+    }
+  ],
+  "counts": {
+    "MATCH": 74,
+    "MATCH_PREFIX": 0,
+    "DRIFT": 0,
+    "MISSING": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "validation": "PASS",
+  "documents": 3,
+  "chunks": 37,
+  "manifest_entries": 3,
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "cdc_vision_loss_diabetes",
+    "nei_diabetic_retinopathy",
+    "niddk_diabetic_eye_disease"
+  ],
+  "corpus_fingerprint": "027c3b12781e6944b0025a02dd24d799cb2a4875fe902df57c9375e034a51d51",
+  "phase1_audit_status": "PASS",
+  "phase1_audit_hash": "b9c7c071d8765846f6e18104888bd8cb4159bc2fa980f8202783a432fc77c042"
+}

@@ -1,0 +1,29 @@
+{
+  "protocol_id": "eyecare_medical_retrieval_seed_en_v1",
+  "protocol_version": "1.0",
+  "evaluation_scope": "Public English diabetic-eye-health knowledge retrieval only",
+  "query_count": 25,
+  "query_language": "en",
+  "gold_relevance_unit": "source_document",
+  "ranking_unit_for_metrics": "unique_source_document_first_seen_in_ranked_chunks",
+  "chunks_saved_for_manual_review": 5,
+  "default_source_k": 2,
+  "metrics": {
+    "source_hit_at_1": "Whether the first distinct source document is one of the labeled relevant sources.",
+    "source_hit_at_k": "Whether at least one of the top k distinct source documents is labeled relevant.",
+    "source_mrr_at_k": "Reciprocal rank of the first relevant distinct source document, averaged across queries.",
+    "source_ndcg_at_k": "Binary-relevance normalized discounted cumulative gain over the top k distinct source documents.",
+    "source_coverage_at_k": "Fraction of the query's labeled relevant source documents present in the top k distinct sources."
+  },
+  "limitations": [
+    "Source-level labels do not prove that every chunk from that source directly answers the query.",
+    "Exact answer-bearing chunk relevance requires human annotation of retrieved chunks.",
+    "This is a seed benchmark and not a validated clinical benchmark.",
+    "No Urdu performance claim is supported because no Urdu corpus or Urdu relevance set is included.",
+    "Retrieval metrics do not measure generated answer correctness or clinical safety."
+  ],
+  "notes": [
+    "EN024 intentionally tests a source-specific gestational-diabetes nuance stated on the NIDDK page; do not generalize this statement to people with pre-existing type 1 or type 2 diabetes who become pregnant.",
+    "EN025 tests the CDC page-specific screening timing for type 1 versus type 2 diabetes. This is source retrieval evaluation, not individualized clinical guidance."
+  ]
+}

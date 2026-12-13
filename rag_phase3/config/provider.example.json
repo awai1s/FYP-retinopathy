@@ -1,0 +1,16 @@
+{
+  "provider_type": "openai_compatible_chat_completions",
+  "endpoint_rule": "RAG_LLM_BASE_URL may be the provider base URL ending in /v1 or the full /chat/completions endpoint.",
+  "required_environment_variables": [
+    "RAG_LLM_BASE_URL",
+    "RAG_LLM_MODEL",
+    "RAG_LLM_API_KEY"
+  ],
+  "optional_environment_variables": [
+    "RAG_LLM_TIMEOUT_SECONDS",
+    "RAG_LLM_TEMPERATURE",
+    "RAG_LLM_MAX_TOKENS",
+    "RAG_LLM_JSON_MODE"
+  ],
+  "security": "The package does not read backend/.env, print credentials, or save prompts and answers unless --save-json is explicitly supplied."
+}
